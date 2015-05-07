@@ -8,7 +8,7 @@ You will need:
 *  libmotif-dev
 *  freetype6-dev
 
-    # apt install build-essential xorg-dev libmotif-dev freetype6-dev
+    apt install build-essential xorg-dev libmotif-dev freetype6-dev
 
 The folder structure you will need:
 
