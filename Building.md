@@ -27,6 +27,14 @@ Start by cloning down ViewTouch from the Github repo:
 
     git clone https://github.com/ViewTouch/viewtouch.git
 
+CD into the directory
+
+    cd viewtouch
+
+Copy build_number.h.in to build_number.h
+
+    cp build_number.h.in build_number.h
+
 Then run
 
     ./configure
