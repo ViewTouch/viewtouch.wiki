@@ -70,8 +70,17 @@ to
 Before running ViewTouch, download the ViewTouch Graphics Fileset, files for populating the /usr/viewtouch/dat directory (i.e., ViewTouch Graphics Fileset) from Viewtouch at <http://www.viewtouch.com/download.html>. The Graphics Fileset is a tar file which is to be copied to /usr/viewtouch and extracted with tar -xvf.  Contact information for ViewTouch is at <http://viewtouch.com/contact.html>.
 
 Start ViewTouch with
-    /usr/viewtouch/bin/vtpos
+
+    /usr/viewtouch/bin/runonce
+
 or
+
+    /usr/viewtouch/bin/vtpos
+
+or
+
     /usr/viewtouch/bin/vtrun
+
+Desktop Launchers and/or Panel Launchers for these commands make running ViewTouch simple when using touchscreens.  A launcher with runonce prevents multiple copies of ViewTouch from running simultaneously in a production setting.  A launcher with vtpos -p dirname allows multiple launchers to provide selection of any of various multiple alternative directories and Point of Sale menu filesets to the default fileset in /usr/viewtouch/dat.
 
 ViewTouch Point of Sale should start and you should find yourself at the Opening Page with the ViewTouch Logo and a tenkey logon.
