@@ -7,8 +7,10 @@ You need:
 *  xorg-dev
 *  libmotif-dev
 *  freetype6-dev
+*  cmake
 
-    apt install build-essential xorg-dev libmotif-dev freetype6-dev
+
+    apt install build-essential xorg-dev libmotif-dev freetype6-dev cmake
 
 The directories needed are:  (All owned by viewtouch)
 
