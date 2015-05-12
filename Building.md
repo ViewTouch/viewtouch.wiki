@@ -22,11 +22,17 @@ The directories needed are:  (All owned by viewtouch)
 
 as user
     cd ~
+
     git clone https://github.com/ViewTouch/viewtouch.git
+
     mkdir build && cd build
+
     cmake ..
+
     make
-    ln -s /usr/viewtouch/dat/ dat ..  
+
+    ln -s /usr/viewtouch/dat/ dat ..
+
     make install
 
 ##Building: Method 2
