@@ -1,4 +1,4 @@
-This assumes that you are building on a Debian 8 system.
+This assumes that you are building on a Debian 8 system. ViewTouch binary files are designed for 32 bit & 64 bit systems. X86 & ARM are the most common targets. 
 
 ## Before Building:
 You need:
@@ -44,16 +44,14 @@ Build binaries as a local user
 
     cd ~/viewtouch
 
-Copy build_number.h.in to build_number.h
-
     cp build_number.h.in build_number.h
 
     ./configure
 
     make
 
-This should compile ViewTouch and create Binaries in /usr/viewtouch/bin.
-If it fails due to missing ft2build.h, change the following line in Makefile.in
+Binary files are created in /usr/viewtouch/bin.
+Failure due to missing ft2build.h can be managed by changing this line in Makefile.in
 
     INCDIRS         = -I/usr/X11R6/include -I/usr/local/include -Imain/ -Izone/ -Iterm/ -I. \
                   -I/usr/include/g++-3/ -Iexternal/ -I/usr/local/mcve/include
@@ -65,13 +63,11 @@ to
 
 ##Preparing to Run ViewTouch:
 
-Before you can run ViewTouch, download the files for populating the dat directory (i.e., ViewTouch Graphics Fileset) from Viewtouch at <http://www.viewtouch.com/download.html>. The contact information is <http://viewtouch.com/contact.html>.
-
-The Graphics Fileset is a tar file which is to be copied to /usr/viewtouch and extracted with tar -xvf.
+Before running ViewTouch, download the ViewTouch Graphics Fileset, files for populating the /usr/viewtouch/dat directory (i.e., ViewTouch Graphics Fileset) from Viewtouch at <http://www.viewtouch.com/download.html>. The Graphics Fileset is a tar file which is to be copied to /usr/viewtouch and extracted with tar -xvf.  Contact information for ViewTouch is at <http://viewtouch.com/contact.html>.
 
 Start ViewTouch with
     /usr/viewtouch/bin/vtpos
 or
     /usr/viewtouch/bin/vtrun
 
-It should start and show you the signin page with the tenkey logon.
+ViewTouch Point of Sale should start and you should find yourself at the Opening Page with the ViewTouch Logo and a tenkey logon.
