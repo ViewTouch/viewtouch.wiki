@@ -40,10 +40,6 @@ Build binaries as a local user
 
     cd ~
 
-    mkdir viewtouch
-
-    cd ~/viewtouch
-
     git clone <https://github.com/ViewTouch/viewtouch.git>
 
     cd ~/viewtouch
