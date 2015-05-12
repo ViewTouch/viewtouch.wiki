@@ -18,9 +18,10 @@ The directories needed are:  (All owned by viewtouch)
 
 /usr/viewtouch/dat/
 
+Build binaries as a local user
+
 ##Building: Method 1
 
-as user
     cd ~
 
     git clone https://github.com/ViewTouch/viewtouch.git
@@ -38,13 +39,13 @@ as user
 ##Building: Method 2
 
     cd ~
+
     mkdir viewtouch
+
     cd ~/viewtouch
 
-Clone ViewTouch from the Github repo:
     git clone <https://github.com/ViewTouch/viewtouch.git>
 
-CD into the directory
     cd ~/viewtouch
 
 Copy build_number.h.in to build_number.h
