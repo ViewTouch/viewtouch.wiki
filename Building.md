@@ -25,7 +25,7 @@ as user
 	git clone https://github.com/ViewTouch/viewtouch.git
 	mkdir build && cd build
 	cmake ..
-	make                    (make = make all)
+	make
 	ln -s /usr/viewtouch/dat/ dat ..  
 	make install
 
@@ -36,18 +36,18 @@ as user
 	cd ~/viewtouch
 
 Clone ViewTouch from the Github repo:
-    git clone <https://github.com/ViewTouch/viewtouch.git>
+	git clone <https://github.com/ViewTouch/viewtouch.git>
 
 CD into the directory
-    cd ~/viewtouch
+	cd ~/viewtouch
 
 Copy build_number.h.in to build_number.h
 
-    cp build_number.h.in build_number.h
+	cp build_number.h.in build_number.h
 
-    ./configure
+	./configure
 
-    make
+	make
 
 This should compile ViewTouch and create Binaries in /usr/viewtouch/bin.
 If it fails due to missing ft2build.h, change the following line in Makefile.in
