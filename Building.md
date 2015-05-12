@@ -26,6 +26,8 @@ Build binaries as a local user
 
     git clone https://github.com/ViewTouch/viewtouch.git
 
+    cd viewtouch
+
     mkdir build
 
     cd build
