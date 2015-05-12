@@ -26,7 +26,9 @@ Build binaries as a local user
 
     git clone https://github.com/ViewTouch/viewtouch.git
 
-    mkdir build && cd build
+    mkdir build
+
+    cd build
 
     cmake ..
 
@@ -35,6 +37,8 @@ Build binaries as a local user
     ln -s /usr/viewtouch/dat/ dat ..
 
     make install
+
+Subsequent git pulls do not require repeating the commands to create either the build directory or the symbolic link to /usr/viewtouch/dat but the cmake .. make and make install commands are entered from the build directory.
 
 ##Building: Method 2
 
