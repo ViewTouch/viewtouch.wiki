@@ -4,5 +4,6 @@ With the availability of ViewTouch source code under the GPL and of the Raspberr
 
 Restaurateurs wishing training and 24/7 support need only contact the support staff at http://www.viewtouch.com.
 
-Running ViewTouch requires graphical data files which are available by contacting me viewtouch.com  
+Running ViewTouch requires the ViewTouch Graphics Starter Fileset, available for download at http://www.viewtouch.com/download.html
+
 --Gene Mosher
