@@ -6,4 +6,6 @@ Restaurateurs wishing training and 24/7 support need only contact the support st
 
 Running ViewTouch requires the ViewTouch Graphics Starter Fileset, available for download at http://www.viewtouch.com/download.html
 
+ViewTouch makes use of the bitmapped X11 100 dpi fonts which are found in the xfonts-base package.
+
 --Gene Mosher
