@@ -69,9 +69,9 @@ to
     INCDIRS         = -I/usr/X11R6/include -I/usr/local/include -Imain/ -Izone/ -Iterm/ -I. \
                   -I/usr/include/g++-3/ -Iexternal/ -I/usr/local/mcve/include -I/usr/include/freetype2
 
-##Preparing to Run ViewTouch:
+##Getting Graphics to Run ViewTouch:
 
-Before running ViewTouch, download the ViewTouch Graphics Fileset, files for populating the /usr/viewtouch/dat directory (i.e., ViewTouch Graphics Fileset) from Viewtouch at <http://www.viewtouch.com/download.html>. The Graphics Fileset is a tar file which is to be copied to /usr/viewtouch and extracted with tar -xvf.  Contact information for ViewTouch is at <http://viewtouch.com/contact.html>.
+Go to http://www.viewtouch.com/vt_updates and download vt_data to /usr/viewtouch/bin and download vt_graphics_fileset.tar to /usr/viewtouch.  The ViewTouch Graphics Fileset tar file is extracted with tar -xvf.  Contact information for ViewTouch is at <http://viewtouch.com/contact.html>.
 
 Start ViewTouch with
 
@@ -87,4 +87,6 @@ or
 
 Desktop Launchers and/or Panel Launchers for these commands make running ViewTouch simple when using touchscreens.  A launcher with runonce prevents multiple copies of ViewTouch from running simultaneously in a production setting.  A launcher with vtpos -p dirname allows multiple launchers to provide selection of any of various multiple alternative directories and Point of Sale menu filesets to the default fileset in /usr/viewtouch/dat.
 
-ViewTouch Point of Sale should start and you should find yourself at the Opening Page with the ViewTouch Logo and a tenkey logon.
+ViewTouch Point of Sale should start and you should find yourself at ViewTouch Page One with Gene Mosher's ViewTouch Logo and a tenkey logon.
+
+A ViewTouch pdf user manual by Alex Underwood can be found at http://www.viewtouch.com/vt_manuals
