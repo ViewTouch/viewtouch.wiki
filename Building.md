@@ -89,4 +89,6 @@ Desktop Launchers and/or Panel Launchers for these commands make running ViewTou
 
 ViewTouch Point of Sale should start and you should find yourself at ViewTouch Page One with Gene Mosher's ViewTouch Logo and a tenkey logon.
 
+On Debian ViewTouch automatically finds the fonts but on Ubuntu there is some kind of problem I don't yet understand.  The fonts which ViewTouch requires can be downloaded from http://www.viewtouch.com/vt_fonts
+
 A ViewTouch pdf user manual by Alex Underwood can be found at http://www.viewtouch.com/vt_manuals
