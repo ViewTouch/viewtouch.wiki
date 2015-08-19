@@ -3,22 +3,27 @@ This assumes that you are building on a Debian 8 system. ViewTouch binary files 
 ## Before Building:
 You need:
 
-*  build-essential
+*  G++
 *  xorg-dev
 *  libmotif-dev
-*  freetype6-dev
+*  libfreetype6-dev
 *  cmake
+*  git
+*  build-essential (optional)
+*  (see expanded list at bottom)
 
+    apt install xorg-dev libmotif-dev freetype6-dev cmake git
+    apt install build-essential (optional)
 
-    apt install build-essential xorg-dev libmotif-dev freetype6-dev cmake
+As root, create /usr/viewtouch, then give ownership of this directory to user viewtouch
+	mkdir /usr/viewtouch && chown viewtouch.viewtouch /usr/viewtouch
 
-The directories needed are:  (All owned by viewtouch)
+Switch to user viewtouch
+	su viewtouch
 
-/usr/viewtouch
-
-/usr/viewtouch/bin/
-
-/usr/viewtouch/dat/
+create binary and data directories for ViewTouch files
+	mkdir /usr/viewtouch/bin
+	mkdir /usr/viewtouch/dat
 
 Build binaries as a local user
 
@@ -75,11 +80,11 @@ Go to http://www.viewtouch.com/vt_updates and download vt_data to /usr/viewtouch
 
 Start ViewTouch with
 
-    /usr/viewtouch/bin/runonce
+    /usr/viewtouch/bin/runonce (prevents users from running more than one copy of viewtouch)
 
 or
 
-    /usr/viewtouch/bin/vtpos
+    /usr/viewtouch/bin/vtpos (allows data sets from other directories than /usr/dat)
 
 or
 
@@ -92,3 +97,14 @@ ViewTouch Point of Sale should start and you should find yourself at ViewTouch P
 On Debian ViewTouch automatically finds the fonts but on Ubuntu there is some kind of problem I don't yet understand.  The fonts which ViewTouch requires can be downloaded from http://www.viewtouch.com/vt_fonts
 
 A ViewTouch pdf user manual by Alex Underwood can be found at http://www.viewtouch.com/vt_manuals
+
+The following development libraries may be useful or necessary.
+	libX11-dev
+	libfontconfig1-dev
+	libxrender-dev
+	libxt-dev
+	libxft-dev
+	libxmu-dev
+	libxpm-dev
+	curl
+	libZlib1g-dev
