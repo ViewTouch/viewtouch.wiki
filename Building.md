@@ -83,18 +83,26 @@ to
     INCDIRS         = -I/usr/X11R6/include -I/usr/local/include -Imain/ -Izone/ -Iterm/ -I. \
                   -I/usr/include/g++-3/ -Iexternal/ -I/usr/local/mcve/include -I/usr/include/freetype2
 
-##Getting Graphics to Run ViewTouch:
+##Getting the Graphical files to run ViewTouch:
 
-There are two types of graphics files in ViewTouch.  vt_data resides in /usr/viewtouch/bin and provides graphics 'pages' which are common to all users.  All other graphics files reside in /usr/viewtouch/dat and provide graphics pages which are unique for each user.  The graphics files in /usr/viewtouch/dat are:
+There are two types of graphics files in ViewTouch.  The first type is a solitary file, vt_data.  It resides in /usr/viewtouch/bin and provides graphical 'pages' which are needed by and are common to all users.  All of the remaining graphics files are of the second type and reside in /usr/viewtouch/dat.  They provide graphical pages which are unique for each user.  
+
+The data files in /usr/viewtouch/dat which are also graphical files and are unique to each user are:
 *  menu.dat
 *  zone_db.dat
 *  tables.dat
+
+The data files which are not graphical files but which, instead, populate the graphical vt_data are:
 *  employee.dat
-*  settings.dat  
+*  settings.dat
+*  exception.dat
+*  inventory.dat
+*  locale.dat
+*  media.dat
 
-(settings.dat is not really a graphical file.  Its purpose is to hold custom user settings which populate the vt_data graphical pages.  Ditto for employee.dat.  It holds the list of employees which also populates vt_data.)
+(settings.dat holds custom user settings which populate the vt_data graphical pages.  employee.dat holds the list of employees which also populates vt_data.)
 
-Go to http://www.viewtouch.com/vt_updates and download vt_graphics_fileset.tar to /usr/viewtouch.  The ViewTouch Graphics Fileset tar file is extracted with tar -xvf.
+Go to http://www.viewtouch.com/vt_updates and download vt_graphics_fileset.tar to /usr/viewtouch.  The ViewTouch Graphics Fileset tar file which holds a starting set of graphical pages for tables and menu is extracted with tar -xvf.
 
 Contact information for ViewTouch is at <http://viewtouch.com/contact.html>.  Anyone may also call me, Gene Mosher, with comments or questions.
 
