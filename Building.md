@@ -1,4 +1,4 @@
-This assumes that you are building on a Debian 8 system. ViewTouch binary files are designed for 32 bit & 64 bit systems. X86 & ARM are the most common targets. 
+This assumes that you are building on a Debian 8 system. ViewTouch binary files are designed for 32 bit & 64 bit systems. X86 & ARM are the most common targets. On Debian, the name for X86_64 is AMD64 and it refers to both Intel and AMD.
 
 ## Before Building:
 You need:
@@ -12,8 +12,10 @@ You need:
 *  build-essential (optional)
 *  (see expanded list at bottom)
 
+(apt refers to either apt-get or aptitude)
+
     apt install xorg-dev libmotif-dev freetype6-dev cmake git
-    apt install build-essential (optional)
+    apt install build-essential (optional: If you are not building Debian packages, you don't need this)
 
 As root, create /usr/viewtouch, then give ownership of this directory to user viewtouch
 	mkdir /usr/viewtouch && chown viewtouch.viewtouch /usr/viewtouch
@@ -21,9 +23,10 @@ As root, create /usr/viewtouch, then give ownership of this directory to user vi
 Switch to user viewtouch
 	su viewtouch
 
-create binary and data directories for ViewTouch files
+create the binary directory for ViewTouch files
 	mkdir /usr/viewtouch/bin
-	mkdir /usr/viewtouch/dat
+
+(When ViewTouch runs, the data directory, /usr/viewtouch/dat is automatically be created if it doesn't exist.)
 
 Build binaries as a local user
 
@@ -76,7 +79,18 @@ to
 
 ##Getting Graphics to Run ViewTouch:
 
-Go to http://www.viewtouch.com/vt_updates and download vt_data to /usr/viewtouch/bin and download vt_graphics_fileset.tar to /usr/viewtouch.  The ViewTouch Graphics Fileset tar file is extracted with tar -xvf.  Contact information for ViewTouch is at <http://viewtouch.com/contact.html>.
+There are two types of graphics files in ViewTouch.  vt_data resides in /usr/viewtouch/bin and provides graphics 'pages' which are common to all users.  All other graphics files reside in /usr/viewtouch/dat and provide graphics pages which are unique for each user.  The graphics files in /usr/viewtouch/dat are:
+*  menu.dat
+*  zone_db.dat
+*  tables.dat
+*  employee.dat
+*  settings.dat  
+
+(settings.dat is not really a graphical file.  Its purpose is to hold custom user settings which populate the vt_data graphical pages.  Ditto for employee.dat.  It holds the list of employees which also populates vt_data.)
+
+Go to http://www.viewtouch.com/vt_updates and download vt_graphics_fileset.tar to /usr/viewtouch.  The ViewTouch Graphics Fileset tar file is extracted with tar -xvf.
+
+Contact information for ViewTouch is at <http://viewtouch.com/contact.html>.  Anyone may also call me, Gene Mosher, with comments or questions.
 
 Start ViewTouch with
 
@@ -94,11 +108,11 @@ Desktop Launchers and/or Panel Launchers for these commands make running ViewTou
 
 ViewTouch Point of Sale should start and you should find yourself at ViewTouch Page One with Gene Mosher's ViewTouch Logo and a tenkey logon.
 
-On Debian ViewTouch automatically finds the fonts but on Ubuntu there is some kind of problem I don't yet understand.  The fonts which ViewTouch requires can be downloaded from http://www.viewtouch.com/vt_fonts
+On Debian ViewTouch automatically finds the core fonts it requires.  These are shown (and are downloadable) at http://viewtouch.com/vt_fonts/
 
 A ViewTouch pdf user manual by Alex Underwood can be found at http://www.viewtouch.com/vt_manuals
 
-The following development libraries may be useful or necessary.
+The following development libraries will be installed with the above development packages.
 	libX11-dev
 	libfontconfig1-dev
 	libxrender-dev
@@ -106,5 +120,4 @@ The following development libraries may be useful or necessary.
 	libxft-dev
 	libxmu-dev
 	libxpm-dev
-	curl
-	libZlib1g-dev
+	libzlib1g-dev
