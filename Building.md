@@ -27,6 +27,9 @@ Switch to user viewtouch
 create the binary directory for ViewTouch files
 	mkdir /usr/viewtouch/bin
 
+create the data directory for ViewTouch files
+	mkdir /usr/viewtouch/dat
+
 (When ViewTouch runs, the data directory, /usr/viewtouch/dat is automatically be created if it doesn't exist.)
 
 Build binaries as a local user
@@ -51,7 +54,9 @@ Build binaries as a local user
 
     make install
 
-Subsequent git pulls do not require repeating the commands to create either the build directory or the symbolic link to /usr/viewtouch/dat but the cmake .. make and make install commands are entered from the build directory.
+Subsequent git pulls do not require repeating the commands to create either the build directory or the symbolic link to /usr/viewtouch/dat.
+
+Note that the cmake .., make, and make install commands are entered from the ~/viewtouch/build directory.
 
 ##Building: Method 2
 
