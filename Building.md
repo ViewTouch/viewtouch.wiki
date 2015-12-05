@@ -4,6 +4,7 @@ This assumes that you are building on a Debian 8 system. ViewTouch binary files 
 You need:
 
 *  G++
+*  G++-5 
 *  xorg-dev
 *  libmotif-dev
 *  libfreetype6-dev
