@@ -56,7 +56,12 @@ Build binaries as a local user
 
 Subsequent git pulls do not require repeating the commands to create either the build directory or the symbolic link to /usr/viewtouch/dat.
 
-Note that the cmake .., make, and make install commands are entered from the ~/viewtouch/build directory.
+###Note:
+The cmake .., make, and make install commands are entered from the ~/viewtouch/build directory.
+
+If it is necessary to do a make clean in cmake, remove ~/viewtouch/build/CMakeCache.txt 
+
+cmake . will regenerate the cmake files. This is necessary if you add a new file to source folder that is selected by *.cc, for example.  While this isn't a "clean" per se, it does "clean" up the cmake files by regenerating the caches.
 
 ##Building: Method 2
 
