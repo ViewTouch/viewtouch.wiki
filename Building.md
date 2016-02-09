@@ -6,6 +6,7 @@ You need:
 *  G++
 *  G++-5 
 *  xorg-dev
+*  xfonts-base
 *  libmotif-dev
 *  libfreetype6-dev
 *  cmake
@@ -15,7 +16,7 @@ You need:
 
 (apt refers to either apt-get or aptitude)
 
-    apt install xorg-dev libmotif-dev freetype6-dev cmake git
+    apt install xorg-dev libmotif-dev freetype6-dev cmake git xfonts-base
     apt install build-essential (optional: If you are not building Debian packages, you don't need this)
 
 As root, create /usr/viewtouch, then give ownership of this directory to user viewtouch
