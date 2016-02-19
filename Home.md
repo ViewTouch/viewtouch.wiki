@@ -1,10 +1,12 @@
 Welcome to the ViewTouch wiki!
 
-With the availability of ViewTouch source code under the GPL and of the Raspberry Pi computer it is now possible for a restaurateur to automate a restaurant of small to moderate size for about an hour's worth of sales revenue, or for a single day's profit.  ViewTouch allows multiple touchscreen terminals, each powered by a Raspberry Pi.  ViewTouch also allows Android tablets to be used as mobile POS terminals, making use of the ViewTouch X Server apk, downloadable from the ViewTouch web site.
+With the availability of ViewTouch point of sale source code under the GPL a restaurant can be automated using Linux, Debian and X. ViewTouch allows multiple touchscreen terminals using the remote display capabilities (i.e., network transparency) of The X Window System.
 
-Restaurateurs wishing training and 24/7 support need only contact the support staff at http://www.viewtouch.com/contact.html
+ViewTouch allows Android tablets to be used as mobile Point of Sale display terminals.  The ViewTouch X Server apk for Android is downloadable at http://www.viewtouch.com/download.html
 
-Running ViewTouch requires the ViewTouch Graphics Starter Fileset, available for download at http://www.viewtouch.com/download.html
+Restaurateurs wishing training and 24/7 support should contact me through the information at http://www.viewtouch.com/contact.html
+
+Running ViewTouch requires the ViewTouch Graphics Starter Fileset, available by contacting me.
 
 ViewTouch makes use of the bitmapped X11 100 dpi fonts which are found in the xfonts-base package.
 
