@@ -6,7 +6,7 @@ ViewTouch allows Android tablets to be used as mobile Point of Sale display term
 
 Restaurateurs wishing training and 24/7 support should contact me through the information at http://www.viewtouch.com/contact.html
 
-Running ViewTouch requires the ViewTouch Graphics Starter Fileset, available by contacting me.
+Running ViewTouch requires the ViewTouch Graphics Starter Fileset, available at http://www.viewtouch.com/vt_updates
 
 ViewTouch makes use of the bitmapped X11 100 dpi fonts which are found in the xfonts-base package.
 
