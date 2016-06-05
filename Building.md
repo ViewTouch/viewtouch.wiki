@@ -1,4 +1,4 @@
-This assumes that you are building on a Debian 8 system. ViewTouch binary files are designed for 32 bit & 64 bit systems. X86 & ARM are the most common targets. On Debian, the name for X86_64 is AMD64 and it refers to both Intel and AMD.
+This assumes that you are building on a Debian 8 system. ViewTouch binary files are designed for both 32 bit and 64 bit systems. X86 & ARM are the most common targets. On Debian the name for X86_64 is AMD64 and refers to both Intel and AMD.
 
 ## Before Building:
 You need:
@@ -11,7 +11,6 @@ You need:
 *  libfreetype6-dev
 *  cmake
 *  git
-*  build-essential (optional)
 *  (see expanded list at bottom)
 
 (apt refers to either apt-get or aptitude)
@@ -25,17 +24,17 @@ As root, create /usr/viewtouch, then give ownership of this directory to user vi
 Switch to user viewtouch
 	su viewtouch
 
-create the binary directory for ViewTouch files
+create the binary directory for ViewTouch
 	mkdir /usr/viewtouch/bin
 
-create the data directory for ViewTouch files
+create the data directory for ViewTouch
 	mkdir /usr/viewtouch/dat
 
 (When ViewTouch runs, the data directory, /usr/viewtouch/dat is automatically be created if it doesn't exist.)
 
 Build binaries as a local user
 
-##Building: Method 1
+##Building:
 
     cd ~
 
@@ -64,7 +63,7 @@ If it is necessary to do a make clean in cmake, remove ~/viewtouch/build/CMakeCa
 
 cmake . will regenerate the cmake files. This is necessary if you add a new file to source folder that is selected by *.cc, for example.  While this isn't a "clean" per se, it does "clean" up the cmake files by regenerating the caches.
 
-##Building: Method 2
+##Building: (alternative option)
 
     cd ~
 
@@ -91,14 +90,14 @@ to
 
 ##Getting the Graphical files to run ViewTouch:
 
-There are two types of graphics files in ViewTouch.  The first type is a solitary file, vt_data.  It resides in /usr/viewtouch/bin and provides graphical 'pages' which are needed by and are common to all users.  All of the remaining graphics files are of the second type and reside in /usr/viewtouch/dat.  They provide graphical pages which are unique for each user.  
+There are two types of graphics files in ViewTouch.  The first type is a single file, vt_data.  It resides in /usr/viewtouch/bin and provides graphical 'pages' which are needed by and common to all users.  All of the remaining graphics files are of the second type and reside in /usr/viewtouch/dat.  They provide graphical pages which are unique for each user's restaurant's menu pages.
 
-The data files in /usr/viewtouch/dat which are also graphical files and are unique to each user are:
+There are key data files in /usr/viewtouch/dat which are graphical files and are unique to each user's menu:
 *  menu.dat
 *  zone_db.dat
 *  tables.dat
 
-The data files which are not graphical files but which, instead, populate the graphical vt_data are:
+The data files which are not graphical files but which populate the graphical vt_data graphics file are:
 *  employee.dat
 *  settings.dat
 *  exception.dat
@@ -106,9 +105,12 @@ The data files which are not graphical files but which, instead, populate the gr
 *  locale.dat
 *  media.dat
 
-(settings.dat holds custom user settings which populate the vt_data graphical pages.  employee.dat holds the list of employees which also populates vt_data.)
+(settings.dat holds custom user settings which populate the vt_data graphical file.  employee.dat holds the list of employees which also populates vt_data.)
 
 Go to http://www.viewtouch.com/vt_updates and download vt_graphics_fileset.tar to /usr/viewtouch.  The ViewTouch Graphics Fileset tar file which holds a starting set of graphical pages for tables and menu is extracted with tar -xvf.
+
+The /usr/viewtouch directory can hold other viewtouch data directories other than the default /usr/viewtouch/dat directory.  To run ViewTouch with different menus than the menu in /dat use this format to launch them:
+`/usr/viewtouch/bin/vtpos path /usr/viewtouch/your.directory` 
 
 Contact information for ViewTouch is at <http://viewtouch.com/contact.html>.  Anyone may also call me, Gene Mosher, with comments or questions.
 
