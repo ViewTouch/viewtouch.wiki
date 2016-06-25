@@ -1,6 +1,6 @@
-#Installing Viewtouch on Android Devices
+#Installing Viewtouch on Android & Chrome Devices
 
-This assumes that you already have Viewtouch functioning on a machine and acting as a server.
+Using Android and Chrome devices as terminals assumes that you already have Viewtouch functioning on a host machine.
 
 First, you must download the apk from the Viewtouch website [here](http://viewtouch.com/download.html).
 
