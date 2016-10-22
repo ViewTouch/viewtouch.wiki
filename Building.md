@@ -97,16 +97,18 @@ to
     INCDIRS         = -I/usr/X11R6/include -I/usr/local/include -Imain/ -Izone/ -Iterm/ -I. \
                   -I/usr/include/g++-3/ -Iexternal/ -I/usr/local/mcve/include -I/usr/include/freetype2
 
-##Getting the data files to run ViewTouch:
+##Getting the user interface files to run ViewTouch
 
-There are two types of data files in ViewTouch.  The first type is a single file, vt_data.  It resides in /usr/viewtouch/bin and provides graphical 'pages' which are needed by and common to all users.  All of the remaining data files are of the second type and reside in /usr/viewtouch/dat.  They provide graphical pages which are unique for each user's restaurant's menu pages.
+There are two types of user interface (UI) data files in ViewTouch.  The first type is a single file, vt_data.  It resides in /usr/viewtouch/bin and provides system 'pages' which are needed by and common to all users. This file should not be modified when customising the application; instead the following files provide the ability to customise it for the specific installation.
 
-There are key data files in /usr/viewtouch/dat which are graphical files and are unique to each user's menu:
+These customisation files reside in /usr/viewtouch/dat.  They provide user interface pages which are unique for each user's restaurant's menu pages.
+
+There are key data files in /usr/viewtouch/dat which are user interface files and are unique to each user's menu:
 *  menu.dat
 *  zone_db.dat
 *  tables.dat
 
-The data files which are not graphical files but which populate the system in other areas are:
+The data files which are not user interface files but which populate the system in other areas are:
 *  employee.dat
 *  settings.dat
 *  exception.dat
