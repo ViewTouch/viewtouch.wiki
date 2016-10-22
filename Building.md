@@ -16,7 +16,10 @@ The following must be installed and working on your system before proceeding:
 In the examples below, apt-get can be replaced with aptitude, depending on which package manager is available on your system.
 
     apt-get install xorg-dev libmotif-dev libfreetype6-dev cmake git xfonts-base xfonts-50dpi xfonts-100dpi
-    apt-get install build-essential    _optional: if you are not building Debian packages, you don't need this_
+    
+If you are building Debian packages for distribution, you will also need the following:
+
+    apt-get install build-essential
 
 It is important for security reasons on a running POS system that a dedicated user is set up for the application that does not have admin privileges, and that it is given a secure password. This is helpful also should remote access to the POS terminal be required as this account can also then be used for SSH. From an account with `sudo` privileges, create the directory structure for ViewTouch:
 
