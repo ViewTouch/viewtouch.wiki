@@ -14,6 +14,7 @@ The following must be installed and working on your system before proceeding:
 *  (see expanded list at bottom)
 
 In the examples below, apt-get can be replaced with aptitude, depending on which package manager is available on your system.
+
     apt-get install xorg-dev libmotif-dev libfreetype6-dev cmake git xfonts-base xfonts-50dpi xfonts-100dpi
     apt-get install build-essential    _optional: if you are not building Debian packages, you don't need this_
 
