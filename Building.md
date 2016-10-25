@@ -72,31 +72,6 @@ If it is necessary to do a make clean in cmake, remove viewtouch/build/CMakeCach
 
 cmake . will regenerate the cmake files. This is necessary if you add a new file to source folder that is selected by *.cc, for example.  While this isn't a "clean" per se, it does "clean" up the cmake files by regenerating the caches.
 
-##Building: (alternative option)
-
-    cd ~
-
-    git clone <https://github.com/ViewTouch/viewtouch.git>
-
-    cd ~/viewtouch
-
-    cp build_number.h.in build_number.h
-
-    ./configure
-
-    make
-
-Binary files are created in /usr/viewtouch/bin.
-Failure due to missing ft2build.h can be managed by changing this line in Makefile.in
-
-    INCDIRS         = -I/usr/X11R6/include -I/usr/local/include -Imain/ -Izone/ -Iterm/ -I. \
-                  -I/usr/include/g++-3/ -Iexternal/ -I/usr/local/mcve/include
-
-to
-
-    INCDIRS         = -I/usr/X11R6/include -I/usr/local/include -Imain/ -Izone/ -Iterm/ -I. \
-                  -I/usr/include/g++-3/ -Iexternal/ -I/usr/local/mcve/include -I/usr/include/freetype2
-
 ##Getting the user interface files to run ViewTouch
 
 There are two types of user interface (UI) data files in ViewTouch.  The first type is a single file, vt_data.  It resides in /usr/viewtouch/bin and provides system 'pages' which are needed by and common to all users. This file should not be modified when customising the application; instead the following files provide the ability to customise it for the specific installation.
