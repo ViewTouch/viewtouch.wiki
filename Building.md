@@ -43,7 +43,7 @@ Build and install the binaries as the new user by switching to it as follows:
         
     sudo su viewtouch
 
-##Building:
+##The Initial Build: Cloning the entire source tree to your computer.
 
     cd /usr/viewtouch/src
 
@@ -63,7 +63,19 @@ Build and install the binaries as the new user by switching to it as follows:
 
     make install
 
-Subsequent git pulls do not require repeating the commands to create either the build directory or the symbolic link to /usr/viewtouch/dat.
+##Subsequent Builds: Pulling only files which have been changed since first cloning the code.
+
+    cd /usr/viewtouch/src
+
+    git pull
+
+    cd build
+
+    cmake ..
+
+    make
+
+    make install
 
 ###Note:
 The cmake .., make, and make install commands are entered from the viewtouch/build directory.
