@@ -5,9 +5,9 @@ The first step in getting your Point of Sale (PoS) printers working in ViewTouch
 
 **CUPS.org   Home   Administration   Classes   Help Jobs   Printers**
 
-Under 'Administration' you'll be able to find and/or add printers.  The important thing when adding printers is to pay attention to the 'Name' field, referred to as the 'Queue Name' in the ViewTouch interface. Suggested 'Names' for PoS printers are: receipt, kitchen, bar, receipt1, kitchen1, bar1, etc..
+In your browser, under 'Administration' you'll be able to find and/or add printers.  The important thing when adding printers is to pay attention to the 'Name' field, referred to as the 'Queue Name' in the ViewTouch interface. Suggested 'Names' for PoS printers are: receipt, kitchen, bar, receipt1, kitchen1, bar1, etc..
 
-ViewTouch knows precious little about what CUPS knows about your printers but it does know the 'Names' of the printers you have added and defined. If you have tested your printers in the CUPS interface and if ViewTouch knows the names of your printers as you have given them names in CUPS then everything will work as it should.
+ViewTouch doesn't need to know what CUPS knows about managing your printers but ViewTouch does need to know the 'Names' of the printers you have added and defined. If you have tested your printers in the CUPS interface and if ViewTouch knows the names of your printers as they are named in CUPS then everything will work as it should. [This is the page](https://www.viewtouch.com/configure_display.html) in ViewTouch where the Cups Name (aka **Printer Queue Name**) of your printers are entered. Receipt printers are defined when the terminal they are associated with is defined while all other printers are not associated with any specific terminal and are therefore defined independently of any terminal.
 
 The second step in having your PoS printers work as they should is to download the PPD files from your printer manufacturer and install them on your ViewTouch computer.  If you received your ViewTouch computer from Gene then these files are already installed.  Bixolon is the default PoS printer and Bixolon provides an excellent set of PPD files for all of its PoS printers.
 
