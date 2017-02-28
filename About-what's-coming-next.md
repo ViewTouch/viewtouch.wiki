@@ -1,6 +1,0 @@
-# News
-There will soon be a new multi-threaded version of ViewTouch. This new version is the result of a major refactoring of ViewTouch by Nicholas Turnbull.  The new version has some bug fixes and will be even more stable than the current version.  Nicholas is working under what will be the new default Integrated Development Environment (IDE) for developing and debugging ViewTouch, IBM's Eclipse IDE.  Even the low end hardware platform for ViewTouch, the Raspberry Pi Model 3 has a four core Broadcom processor so it makes all kinds of sense to unlock the quad core power of the Broadcom processor rather than to treat it as a single core processor.  
-
-A reminder that the default resolution for ViewTouch is 1920 x 1080, also known as 1080p.  There are some very nice new 1080p touchscreens for Point of Sale available from [Liliput](http://www.lilliputweb.com/index.php/products/hdmi-capacitive-touch-monitor.html).
-
-The best way to get the vt_data file that everyone needs, as well as pre-built restaurant and bar menus, is to simply contact me, [Gene](mailto:gene@viewtouch.com).
