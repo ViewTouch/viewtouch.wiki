@@ -9,6 +9,7 @@ The following must be installed and working on your system before proceeding:
 *  `xfonts-base`
 *  `libmotif-dev`
 *  `libfreetype6-dev`
+*  `libgtk-3-dev` (and all of the libgtk-3 files)
 *  `cmake`
 *  `git`
 *  (see expanded list at bottom)
@@ -21,16 +22,16 @@ If you are building Debian packages for distribution, you will also need the fol
 
     apt-get install build-essential
 
-It is important for security reasons on a running POS system that a dedicated user is set up for the application that does not have admin privileges, and that it is given a secure password. This is helpful also should remote access to the POS terminal be required as this account can also then be used for SSH. From an account with `sudo` privileges, create the directory structure for ViewTouch:
+It is important for security reasons on a running POS system that a dedicated user (eg. 'viewtouch') is set up for the application who does not have admin privileges, and that this user is given a secure password. This is helpful when remote access to the POS terminal occurs as this account can be used for SSH. From an account with `sudo` privileges, create the directory structure for ViewTouch:
 
     sudo mkdir /usr/viewtouch
+    sudo mkdir /usr/viewtouch/src
     sudo mkdir /usr/viewtouch/bin
     sudo mkdir /usr/viewtouch/dat
+    sudo mkdir /usr/viewtouch/css
     sudo mkdir /usr/viewtouch/src
 
 When ViewTouch runs, the data directory, /usr/viewtouch/dat is automatically be created if it doesn't exist.
-
-Now give ownership of these directories to a new, dedicated user `viewtouch` and set the appropriate permissions:
 
     sudo useradd viewtouch
     sudo passwd viewtouch
@@ -86,11 +87,13 @@ cmake . will regenerate the cmake files. This is necessary if you add a new file
 
 ##Getting the user interface files to run ViewTouch
 
-There are two types of user interface (UI) data files in ViewTouch.  The first type is a single file, vt_data.  It resides in /usr/viewtouch/bin and provides system 'pages' which are needed by and common to all users. This file should not be modified when customising the application; instead the following files provide the ability to customise it for the specific installation.
+There are two types of user interface (UI) data files in ViewTouch.  The first type is a single file, vt_data.  It resides in /usr/viewtouch/bin and provides system 'pages' which are needed by and common to all users, but not editable by users. This file should not be modified when customising the application; instead the following files provide the ability to customise it for the specific installation.
 
-These customisation files reside in /usr/viewtouch/dat.  They provide user interface pages which are unique for each user's restaurant's menu pages.
+These customizable files reside in /usr/viewtouch/dat.  They provide user interface pages which are unique for each user's restaurant's menu pages.
 
-There are key data files in /usr/viewtouch/dat which are user interface files and are unique to each user's menu:
+In the near future all of the loadable .css files will reside in /usr/viewtouch/css.
+
+The key customizable data files in /usr/viewtouch/dat are unique to each user's hospitality menu:
 *  menu.dat
 *  zone_db.dat
 *  tables.dat
@@ -103,20 +106,20 @@ The data files which are not user interface files but which populate the system 
 *  locale.dat
 *  media.dat
 
-(settings.dat holds custom user settings which populate the vt_data graphical file.  employee.dat holds the list of employees which also populates vt_data.)
+(settings.dat holds custom user editable settings which populate the vt_data interface. employee.dat holds the list of employees which also populates vt_data.)
 
 Go to http://www.viewtouch.com/vt_updates and download vt_graphics_fileset.tar to /usr/viewtouch.  The ViewTouch Graphics Fileset tar file which holds a starting set of pages for tables and menu is extracted with tar -xvf.
 
 The /usr/viewtouch directory can hold other viewtouch data directories other than the default /usr/viewtouch/dat directory.  To run ViewTouch with different menus than the menu in /dat use this format to launch them:
-`/usr/viewtouch/bin/vtpos path /usr/viewtouch/your.directory` 
+`/usr/viewtouch/bin/vtpos path /usr/viewtouch/your.directory`.  You may also set up a desktop icon to launch /usr/viewtouch/runonce, which launches the vtpos loader and prevents more than one copy of ViewTouch from running at one time.
 
 Contact information for ViewTouch is at <http://viewtouch.com/contact.html>.  Anyone may also call me, Gene Mosher, with comments or questions.
 
-Start ViewTouch with
+Start ViewTouch with the command or with a desktop (or panel) icon which contains the command.
 
     /usr/viewtouch/bin/runonce (prevents users from running more than one copy of viewtouch)
 
-or
+The command
 
     /usr/viewtouch/bin/vtpos (allows data sets from other directories than /usr/dat)
 
