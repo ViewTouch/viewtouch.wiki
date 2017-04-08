@@ -14,25 +14,20 @@ The following must be installed and working on your system before proceeding:
 *  `git`
 *  (see expanded list at bottom)
 
-In the examples below, apt-get can be replaced with aptitude, depending on which package manager is available on your system.
-
-    apt-get install xorg-dev libmotif-dev libfreetype6-dev cmake git xfonts-base xfonts-50dpi xfonts-100dpi
+    apt install xorg-dev libmotif-dev libfreetype6-dev cmake git xfonts-base xfonts-50dpi xfonts-100dpi
     
-If you are building Debian packages for distribution, you will also need the following:
+If you are building Debian packages for distribution, you will also need
 
-    apt-get install build-essential
+    apt install build-essential
 
-It is important for security reasons on a running POS system that a dedicated user (eg. 'viewtouch') is set up for the application who does not have admin privileges, and that this user is given a secure password. This is helpful when remote access to the POS terminal occurs as this account can be used for SSH. From an account with `sudo` privileges, create the directory structure for ViewTouch:
+It is important for security reasons on a running POS system that a dedicated user (eg. 'viewtouch') is set up for the application who does not have admin privileges, and that this user is given a secure password. This is helpful when remote access to the POS terminal occurs as this account can be used for SSH. From an account with `sudo` privileges, create an initial directory structure for ViewTouch:
 
     sudo mkdir /usr/viewtouch
     sudo mkdir /usr/viewtouch/src
     sudo mkdir /usr/viewtouch/bin
     sudo mkdir /usr/viewtouch/dat
-    sudo mkdir /usr/viewtouch/css
-    sudo mkdir /usr/viewtouch/src
 
-When ViewTouch runs, the data directory, /usr/viewtouch/dat is automatically be created if it doesn't exist.
-
+When ViewTouch runs, directories /usr/viewtouch/dat, /usr/viewtouch/css and /usr/viewtouch/graphics are automatically be created if they don't exist.
     sudo useradd viewtouch
     sudo passwd viewtouch
     sudo chown -R viewtouch.viewtouch /usr/viewtouch
@@ -41,11 +36,9 @@ When ViewTouch runs, the data directory, /usr/viewtouch/dat is automatically be 
 It may seem tempting to set the `/usr/viewtouch` directory as the `viewtouch` user's home directory, but this is inadvisable as it may be necessary to delete and recreate it.
 
 Build and install the binaries as the new user by switching to it as follows:
-        
     sudo su viewtouch
 
 ##The Initial Build: Cloning the entire source tree to your computer.
-
     cd /usr/viewtouch/src
 
     git clone https://github.com/ViewTouch/viewtouch.git
@@ -64,7 +57,7 @@ Build and install the binaries as the new user by switching to it as follows:
 
     make install
 
-##Subsequent Builds: Pulling only files which have been changed since first cloning the code.
+##Subsequent Builds: Pulling files which have been changed since first cloning:
 
     cd /usr/viewtouch/src
 
@@ -79,15 +72,16 @@ Build and install the binaries as the new user by switching to it as follows:
     make install
 
 ###Note:
-The cmake .., make, and make install commands are entered from the viewtouch/build directory.
+
+cmake .., make, and make install commands are entered from the viewtouch/build directory.
 
 If it is necessary to do a make clean in cmake, remove viewtouch/build/CMakeCache.txt 
 
-cmake . will regenerate the cmake files. This is necessary if you add a new file to source folder that is selected by *.cc, for example.  While this isn't a "clean" per se, it does "clean" up the cmake files by regenerating the caches.
+cmake .. will regenerate the cmake files. This is necessary if you add a new file to source folder that is selected by *.cc, for example.  While this isn't a "clean" per se, it does "clean" up the cmake files by regenerating the caches.
 
-##Getting the user interface files to run ViewTouch
+##ViewTouch user interface files
 
-There are two types of user interface (UI) data files in ViewTouch.  The first type is a single file, vt_data.  It resides in /usr/viewtouch/bin and provides system 'pages' which are needed by and common to all users, but not editable by users. This file should not be modified when customising the application; instead the following files provide the ability to customise it for the specific installation.
+There are two types of user interface (UI) data files in ViewTouch.  The first type is a single file, vt_data.  It resides in /usr/viewtouch/bin and provides system 'pages' which are needed by and common to all users, but which are not normally intended to be editable by users  An exception to this is when other languages than English come into play and translations are needed. Normally, however, this file is not modified when customising the application; instead the following files provide the ability to customise it for the specific installation.
 
 These customizable files reside in /usr/viewtouch/dat.  They provide user interface pages which are unique for each user's restaurant's menu pages.
 
