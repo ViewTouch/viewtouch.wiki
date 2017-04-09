@@ -28,6 +28,7 @@ It is important for security reasons on a running POS system that a dedicated us
     sudo mkdir /usr/viewtouch/dat
 
 When ViewTouch runs, directories /usr/viewtouch/dat, /usr/viewtouch/css and /usr/viewtouch/graphics are automatically be created if they don't exist.
+
     sudo useradd viewtouch
     sudo passwd viewtouch
     sudo chown -R viewtouch.viewtouch /usr/viewtouch
