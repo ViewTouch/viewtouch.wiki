@@ -139,3 +139,7 @@ The following development libraries will be installed with the above development
 	libxmu-dev
 	libxpm-dev
 	libzlib1g-dev
+
+Other important or useful files or packages, but not required:
+*  fonts-liberation
+*  fonts-liberation2
