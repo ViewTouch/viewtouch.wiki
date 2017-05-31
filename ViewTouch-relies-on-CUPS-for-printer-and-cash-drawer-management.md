@@ -1,7 +1,9 @@
 The interface for the CUPS printer management software is a web browser with the URL set to localhost:631  
 This is the designated port for the Internet Printing Protocol.
 
-The first step in getting your Point of Sale (PoS) printers working in ViewTouch is to use the CUPS browser interface to add and define your printers. Set your browser's URL to localhost:631 and familiarize yourself with the tabs at the top of the page.
+The first step in getting your Point of Sale (PoS) printers working in ViewTouch is to ensure that your computer has the PPD files which your PoS printer needs. In the case of Bixolon, my preferred PoS printer manufacturer, these can be located at [Bixolon's web site](http://www.bixolon.com/html/en/download/download_list.xhtml?all_yn=Y;).
+
+Once you have the latest PPD files to support your printer, use the CUPS browser interface to add and define your printers. Set your browser's URL to localhost:631 and familiarize yourself with the tabs at the top of the page.
 
 **CUPS.org   Home   Administration   Classes   Help Jobs   Printers**
 
@@ -9,7 +11,7 @@ In your browser, under 'Administration' you'll be able to find and/or add printe
 
 ViewTouch doesn't need to know what CUPS knows about managing your printers but ViewTouch does need to know the 'Names' of the printers you have added and defined. If you have tested your printers in the CUPS interface and if ViewTouch knows the names of your printers as they are named in CUPS then everything will work as it should. [This is the page](http://www.viewtouch.com/configure_display.html) in ViewTouch where the Cups Name (aka **Printer Queue Name**) of your printers are entered. Receipt printers are defined when the terminal they are associated with is defined while all other printers are not associated with any specific terminal and are therefore defined independently of any terminal.
 
-The second step in having your PoS printers work as they should is to download the PPD files from your printer manufacturer and install them on your ViewTouch computer.  If you received your ViewTouch computer from Gene then these files are already installed.  Bixolon is the default PoS printer and Bixolon provides an excellent set of PPD files for all of its PoS printers.
+If you received your ViewTouch computer from Gene then these files are already installed.  Bixolon is the default PoS printer and Bixolon provides an excellent set of PPD files for all of its PoS printers.
 
 If you are located remotely to the ViewTouch PoS printer then you can still access the CUPS interface and do most everything as a local user can.  The ssh command with a port redirection argument makes it a simple matter to monitor and administer the Point of Sale printers at locations which are remote to you. The ssh command for this is `ssh -L 6310:localhost:631 ipaddress`.  After you have established your ssh connection, set your local browser URL to localhost:6310.
 
