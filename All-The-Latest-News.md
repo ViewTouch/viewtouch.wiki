@@ -1,4 +1,4 @@
-# News
+# The Latest News
 July 10, 2017: I have devised a new method of building hospitality menus which makes it much easier to establish uniform '_Tabs_' on _Index_ and _Item_ pages. Tabs are essential in a hospitality interface because they make it possible to reach any Item page with a single touch. Tabs **must, however, be positioned consistently** across all Index and Item pages.  This new method automatically builds all the Tabs for these pages and positions them consistently across all Index and Item pages, significantly reducing the time it takes to build an interface while substantially improving it! Send me an email and I'll explain how to do activate this feature in your menu.
 
 March 1, 2017: I have finished working on the new pages in the vt_data file to make things more intuitive for end users. I'd like to welcome anyone who wants to make advancements in the code to get in touch with me so I can coordinate my efforts with your own. In the Summer of this year I am planning to offer some bounties for specific advancements which I feel are needed.
