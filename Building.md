@@ -14,7 +14,7 @@ The following must be installed and working on your system before proceeding:
 *  `git`
 *  (see expanded list at bottom)
 
-    apt install xorg-dev libmotif-dev libfreetype6-dev cmake git xfonts-base xfonts-50dpi xfonts-100dpi
+    apt install xorg-dev libmotif-dev libfreetype6-dev cmake git xfonts-base xfonts-75dpi xfonts-100dpi
     
 If you are building Debian packages for distribution, you will also need
 
