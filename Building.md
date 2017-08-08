@@ -4,7 +4,7 @@ This assumes that you are building on a Debian 8 or Ubuntu system. ViewTouch bin
 The following must be installed and working on your system before proceeding:
 
 *  `G++`
-*  `G++-5` or `G++-6`
+*  `G++-5` or `G++-6` or `G++-7`
 *  `xorg-dev`
 *  `xfonts-base`
 *  `libmotif-dev`
