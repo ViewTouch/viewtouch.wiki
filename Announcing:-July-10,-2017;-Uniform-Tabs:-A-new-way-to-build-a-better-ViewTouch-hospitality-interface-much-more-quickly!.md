@@ -1,3 +1,6 @@
+# Win a ViewTouch Bounty!
+August 9, 2017: I will pay $1,000 to anyone who designs a new ViewTouch touch screen 'button' based on GTK+ 3 with the following features: button has a shadow, button can display a shaded surface, button can simultaneously display an image and text, button can toggle to indicate selection.  Button must be displayed within the ViewTouch application. I will pay an additional $500 for the gel button effect and an additional $300 for the implementation of a color selector feature.  email me, gene@viewtouch.com if you're interested.
+
 # The Latest News
 July 10, 2017: I have devised a new method of building hospitality menus which makes it much easier to establish uniform '_Tabs_' on _Index_ and _Item_ pages. Tabs are essential in a hospitality interface because they make it possible to reach any Item page with a single touch. Tabs **must, however, be positioned consistently** across all Index and Item pages.  This new method automatically builds all the Tabs for these pages and positions them consistently across all Index and Item pages, significantly reducing the time it takes to build an interface while substantially improving it! Send me an email and I'll explain how to do activate this feature in your menu.
 
