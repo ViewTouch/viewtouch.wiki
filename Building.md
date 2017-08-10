@@ -83,11 +83,9 @@ cmake .. will regenerate the cmake files. This is necessary if you add a new fil
 
 ##ViewTouch user interface files
 
-There are two types of user interface (UI) data files in ViewTouch.  The first type is a single file, vt_data.  It resides in /usr/viewtouch/bin and provides system 'pages' which are needed by and common to all users, but which are not normally intended to be editable by users  An exception to this is when other languages than English come into play and translations are needed. Normally, however, this file is not modified when customising the application; instead the following files provide the ability to customise it for the specific installation.
+There are two types of user interface (UI) data files in ViewTouch.  The first type is a single file, vt_data.  It resides in /usr/viewtouch/bin and provides system 'pages' which are needed by and common to all users, but which are not normally intended to be editable by users.  An exception to this is when other languages than English come into play and translations are needed. Normally, however, vt_data is not modified when customising the application.
 
-These customizable files reside in /usr/viewtouch/dat.  They provide user interface pages which are unique for each user's restaurant's menu pages.
-
-In the near future all of the loadable .css files will reside in /usr/viewtouch/css.
+The following files reside in /usr/viewtouch/dat and provide the ability to customize ViewTouch for your specific hospitality site, the user interface pages which are unique for a restaurant's menu pages.
 
 The key customizable data files in /usr/viewtouch/dat are unique to each user's hospitality menu:
 *  menu.dat
@@ -109,21 +107,23 @@ Go to http://www.viewtouch.com/vt_updates and download vt_graphics_fileset.tar t
 The /usr/viewtouch directory can hold other viewtouch data directories other than the default /usr/viewtouch/dat directory.  To run ViewTouch with different menus than the menu in /dat use this format to launch them:
 `/usr/viewtouch/bin/vtpos path /usr/viewtouch/your.directory`.  You may also set up a desktop icon to launch /usr/viewtouch/runonce, which launches the vtpos loader and prevents more than one copy of ViewTouch from running at one time.
 
-Contact information for ViewTouch is at <http://viewtouch.com/contact.html>.  Anyone may also call me, Gene Mosher, with comments or questions.
+In the future all of the loadable .css files will reside in /usr/viewtouch/css.
 
-Start ViewTouch with the command or with a desktop (or panel) icon which contains the command.
+Contact information for ViewTouch is at <http://viewtouch.com/contact.html>.  Anyone may also call me, Gene Mosher, with comments or questions. Send me an email and I'll give you my phone number.
+
+Start ViewTouch with this command or with a desktop (or panel) icon which contains the command.
 
     /usr/viewtouch/bin/runonce (prevents users from running more than one copy of viewtouch)
 
-The command
+This advanced command allows your choice of multiple data sets from other directories than the default /usr/dat directory
 
-    /usr/viewtouch/bin/vtpos (allows data sets from other directories than /usr/dat)
+    /usr/viewtouch/bin/vtpos
 
-or
+If you want terminal feedback when launching ViewTouch then use this command.
 
     /usr/viewtouch/bin/vtrun
 
-Desktop Launchers and/or Panel Launchers for these commands make running ViewTouch simple when using touchscreens.  A launcher with runonce prevents multiple copies of ViewTouch from running simultaneously in a production setting.  A launcher with vtpos -p dirname allows multiple launchers to provide selection of any of various multiple alternative directories and Point of Sale menu filesets to the default fileset in /usr/viewtouch/dat.
+Desktop Launchers and/or Panel Launchers for these commands make running ViewTouch simple when using touchscreens.  A launcher with runonce prevents multiple copies of ViewTouch from running simultaneously in a production setting.  As noted above, multiple launchers with vtpos -p /usr/viewtouch/dirname allows any number of alternative directories (i.e., Point of Sale menu filesets) to the default fileset in /usr/viewtouch/dat.
 
 ViewTouch Point of Sale should start and you should find yourself at ViewTouch Page One with Gene Mosher's ViewTouch Logo and a tenkey logon.
 
