@@ -12,6 +12,7 @@ The following must be installed and working on your system before proceeding:
 *  `libgtk-3-dev` (and all of the libgtk-3 files)
 *  `cmake`
 *  `git`
+*  `xwit`
 *  (see expanded list at bottom)
 
     apt install xorg-dev libmotif-dev libfreetype6-dev cmake git xfonts-base xfonts-75dpi xfonts-100dpi
