@@ -1,3 +1,6 @@
+# The ViewTouch Raspberry Pi Image has been updated
+August 25, 2017: Visitors to the [ViewTouch web site](http://www.viewtouch.com) will notice that the new Raspberry Pi image which can be downloaded there is now based on Raspbian 'Stretch'. This image works well on both the Raspberry Pi 3 Model B and the Raspberry Pi Zero W.
+
 # Win a ViewTouch Bounty!
 August 9, 2017: I will pay $1,000 to anyone who designs a new ViewTouch touch screen 'button' based on GTK+ 3 with the following features: button has a shadow, button can display a shaded surface, button can simultaneously display an image & text in freetype, and button can toggle to indicate selection.  Button must be displayed within the ViewTouch application. I will pay an additional $500 for the gel button effect and an additional $300 for the implementation of a color selector feature.  email me, gene@viewtouch.com if you're interested.
 
