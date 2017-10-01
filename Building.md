@@ -1,4 +1,4 @@
-This assumes that you are building on a Debian 8 or Ubuntu system. ViewTouch binary files are designed for both 32 bit and 64 bit systems. X86 & ARM are the most common targets. On Debian the name for X86_64 is AMD64 and refers to both Intel and AMD.
+This assumes that you are building on a Debian 9 (Stretch) or Ubuntu system based on Debian 9.  ViewTouch binary files are designed for both 32 bit and 64 bit systems. X86 & ARM are the most common targets. On Debian the name for X86_64 is AMD64 and refers to both Intel and AMD.
 
 ## Before Building:
 The following must be installed and working on your system before proceeding:
@@ -15,29 +15,29 @@ The following must be installed and working on your system before proceeding:
 *  `xwit`
 *  (see expanded list at bottom)
 
-    apt install xorg-dev libmotif-dev libfreetype6-dev cmake git xfonts-base xfonts-75dpi xfonts-100dpi
+    apt install xorg-dev libmotif-dev libfreetype6-dev libgtk-3-dev cmake git xwit xfonts-base xfonts-75dpi xfonts-100dpi
     
 If you are building Debian packages for distribution, you will also need
 
     apt install build-essential
 
-It is important for security reasons on a running POS system that a dedicated user (eg. 'viewtouch') is set up for the application who does not have admin privileges, and that this user is given a secure password. This is helpful when remote access to the POS terminal occurs as this account can be used for SSH. From an account with `sudo` privileges, create an initial directory structure for ViewTouch:
+It is important for security reasons on a running POS system that a dedicated user (eg. 'viewtouch') is set up for the application who does not have admin privileges, and that this user is given a secure password. This is helpful when remote access to the POS terminal occurs as this account can be used for SSH. From an account with `sudo` privileges, or as root, create an initial directory structure for ViewTouch:
 
-    sudo mkdir /usr/viewtouch
-    sudo mkdir /usr/viewtouch/src
-    sudo mkdir /usr/viewtouch/bin
-    sudo mkdir /usr/viewtouch/dat
+    useradd viewtouch
+    passwd viewtouch
+    mkdir /usr/viewtouch
+    chown -R viewtouch.viewtouch /usr/viewtouch
+    they don't exist.
+    chmod -R o+rw /usr/viewtouch
+    su viewtouch
+    mkdir /usr/viewtouch/src
+    mkdir /usr/viewtouch/bin
 
-When ViewTouch runs, directories /usr/viewtouch/dat, /usr/viewtouch/css and /usr/viewtouch/graphics are automatically be created if they don't exist.
-
-    sudo useradd viewtouch
-    sudo passwd viewtouch
-    sudo chown -R viewtouch.viewtouch /usr/viewtouch
-    sudo chmod -R o+rw /usr/viewtouch
-
+When ViewTouch runs, additional directories: /usr/viewtouch/dat, /usr/viewtouch/css and /usr/viewtouch/graphics are automatically created
+.
 It may seem tempting to set the `/usr/viewtouch` directory as the `viewtouch` user's home directory, but this is inadvisable as it may be necessary to delete and recreate it.
 
-Build and install the binaries as the new user by switching to it as follows:
+Build and install the binaries as the new user by switching to it as user viewtouch:
     sudo su viewtouch
 
 ##The Initial Build: Cloning the entire source tree to your computer.
@@ -72,6 +72,8 @@ Build and install the binaries as the new user by switching to it as follows:
     make
 
     make install
+
+Download http://www.viewtouch.com/vt_data.html to /usr/viewtouch/bin
 
 ###Note:
 
