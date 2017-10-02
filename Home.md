@@ -2,7 +2,9 @@ Welcome to the ViewTouch wiki!
 
 The availability of ViewTouch source code at GitHub is intended for the benefit of those who are clients or customers of Gene Mosher and for the benefit of developers working with Gene.
 
-**IMPORTANT !** Download the file from http://www.viewtouch.com/vt_data.html. This file belongs in /usr/viewtouch/bin. Something else that's very important is to use a touchscreen monitor which displays 1080p.
+**IMPORTANT ! Download the files from http://www.viewtouch.com/vt_data.html.**
+
+Your touchscreen monitor must display 1080p. If your display is not a touchscreen then you can use a mouse, but there is currently a problem with some installations where reaction of ViewTouch to operation by the mouse is very slow.
 
 ViewTouch is a 'World Class' restaurant point of sale (PoS) solution based on Linux, Debian, The X Window System, CUPS and Xfce.  ViewTouch includes a PoS Window Manager and an integral Graphics Toolkit so you can build a touchscreen interface with your own unique menu and table layout. There is also a [custom Xfce desktop](http://www.viewtouch.com/desktop.html) providing scripts and links to various useful userland packages: Browser, Documentation, Office software suite and system status information. Everything you need, quite literally at your fingertips!
 
