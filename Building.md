@@ -4,7 +4,7 @@ This assumes that you are building on a Debian 9 (Stretch) or Ubuntu system base
 The following must be installed and working on your system before proceeding:
 
 *  `G++`
-*  `G++-5` or `G++-6` or `G++-7`
+*  `G++-5` or `G++-6` or `G++-7` or `G++-8`
 *  `xorg-dev`
 *  `xfonts-base`
 *  `libmotif-dev`
@@ -21,17 +21,17 @@ This command will install all of the above components:
     
 It is important for security reasons on a running POS system that a dedicated user (eg. 'viewtouch') is set up for the application who does not have admin privileges, and that this user is given a secure password. This is helpful when remote access to the POS host occurs as this account can be used for SSH.  From an account with `sudo` privileges, or as root, create an initial directory structure for ViewTouch:
 
-    useradd viewtouch
-    passwd viewtouch
-    mkdir /usr/viewtouch
-    chown -R viewtouch.viewtouch /usr/viewtouch
-    chmod -R o+rw /usr/viewtouch
-    su viewtouch
-    mkdir /usr/viewtouch/src
-    mkdir /usr/viewtouch/bin
+    `useradd viewtouch`
+    `passwd viewtouch`
+    `mkdir /usr/viewtouch`
+    `chown -R viewtouch.viewtouch /usr/viewtouch`
+    `chmod -R o+rw /usr/viewtouch`
+    `su viewtouch`
+    `mkdir /usr/viewtouch/src`
+    `mkdir /usr/viewtouch/bin`
 
-When ViewTouch runs, additional directories: /usr/viewtouch/dat, /usr/viewtouch/css and /usr/viewtouch/graphics are automatically created
-.
+When ViewTouch runs, additional directories: /usr/viewtouch/dat, /usr/viewtouch/css and /usr/viewtouch/graphics are automatically created.
+
 It may seem tempting to set the `/usr/viewtouch` directory as the `viewtouch` user's home directory, but this is inadvisable as it may be necessary to delete and recreate it.
 
 Build and install the binaries as the new user by switching to it as user viewtouch:
@@ -60,15 +60,11 @@ Build and install the binaries as the new user by switching to it as user viewto
 
     cd /usr/viewtouch/src
 
-    git pull
-
-    cd build
-
-    cmake ..
-
-    make
-
-    make install
+    `git pull`
+    `cd build`
+    `cmake ..`
+    `make`
+    `make install`
 
 Download http://www.viewtouch.com/vt_data.html to /usr/viewtouch/bin
 
@@ -115,11 +111,11 @@ Start ViewTouch with this command or with a desktop (or panel) icon containing i
 
 This advanced command shows arguments available when running ViewTouch, including -p which allows a choice from multiple data sets in other directories than the default /usr/viewtouch/dat:
 
-` /usr/viewtouch/bin/vtpos -h`
+    ` /usr/viewtouch/bin/vtpos -h`
 
 For terminal feedback when launching ViewTouch:
 
-`/usr/viewtouch/bin/vtrun`
+    `/usr/viewtouch/bin/vtrun`
 
 Desktop and/or Panel Launchers make running ViewTouch simple when using touchscreens. As noted, `vtpos -p /usr/viewtouch/dirname` allows any number of alternative directories (i.e., Point of Sale menu filesets) to the default fileset in /usr/viewtouch/dat.
 
