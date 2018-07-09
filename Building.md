@@ -44,7 +44,9 @@ It may seem tempting to set the `/usr/viewtouch` directory as the `viewtouch` us
 Build and install the binaries as the new user by switching to it as user viewtouch:
     sudo su viewtouch
 
-##The Initial Build: Cloning the entire source tree to your computer.
+## The Initial Build:
+Cloning the entire source tree to your computer:
+
     cd /usr/viewtouch/src
 
     git clone https://github.com/ViewTouch/viewtouch.git
@@ -63,7 +65,8 @@ Build and install the binaries as the new user by switching to it as user viewto
 
     make install
 
-##Subsequent Builds: Pulling files which have been changed since first cloning:
+## Subsequent Builds:
+Pulling files which have been changed since first cloning:
 
     cd /usr/viewtouch/src
 
@@ -79,7 +82,7 @@ Build and install the binaries as the new user by switching to it as user viewto
 
 Download http://www.viewtouch.com/vt_data.html to /usr/viewtouch/bin
 
-###Note:
+### Note:
 
 cmake .., make, and make install commands are entered from the viewtouch/build directory.
 
@@ -87,7 +90,7 @@ If it is necessary to do a make clean in cmake, remove viewtouch/build/CMakeCach
 
 cmake .. will regenerate the cmake files. This is necessary if you add a new file to source folder that is selected by *.cc, for example.  While this isn't a "clean" per se, it does "clean" up the cmake files by regenerating the caches.
 
-##ViewTouch user interface files
+## ViewTouch user interface files
 
 There are two types of user interface (UI) data files in ViewTouch.  The first type is a single file, vt_data.  It resides in /usr/viewtouch/bin and provides system 'pages' which are needed by and common to all users, but which are not normally intended to be editable by users.  An exception to this is when other languages than English come into play and translations are needed. Normally, however, vt_data is not modified when customising the application.
 
