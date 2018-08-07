@@ -1,5 +1,7 @@
 Welcome to the ViewTouch wiki!
 
+(Click on 'Pages' at right to see all of the pages)
+
 The availability of ViewTouch source code at GitHub is intended for the benefit of those who are clients or customers of Gene Mosher and for the benefit of developers working with Gene.
 
 **IMPORTANT ! Download the files from http://www.viewtouch.com/vt_data.html.**
