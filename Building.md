@@ -61,8 +61,6 @@ Cloning the entire source tree to your computer:
 
     make
 
-    ln -s /usr/viewtouch/dat/ dat ..
-
     make install
 
 ## Subsequent Builds:
@@ -92,32 +90,27 @@ cmake .. will regenerate the cmake files. This is necessary if you add a new fil
 
 ## ViewTouch user interface files
 
-There are two types of user interface (UI) data files in ViewTouch.  The first type is a single file, vt_data.  It resides in /usr/viewtouch/bin and provides system 'pages' which are needed by and common to all users, but which are not normally intended to be editable by users.  An exception to this is when other languages than English come into play and translations are needed. Normally, however, vt_data is not modified when customising the application.
+There are two types of user interface (UI) data files in ViewTouch.  The first type is /usr/viewtouch/bin/vt_data.  It cannot be customized because it provides system graphical 'pages' needed by and common to all users.
 
-The default directory for restaurant filesets (i.e., the user interface pages which are made to be unique to any restaurant) is /usr/viewtouch/dat. The specific data files in /usr/viewtouch/dat are unique to a hospitality menu (Graphical User Interface) are:
+The second type is a large number of files in the default directory for restaurant filesets (i.e., all of the user interface pages unique to any restaurant), /usr/viewtouch/dat. The specific data files in /usr/viewtouch/dat unique to a hospitality menu (Graphical User Interface) are:
 *  menu.dat
 *  zone_db.dat
 *  tables.dat
-
-Other data files which populate the system are:
-*  employee.dat
 *  settings.dat
+*  employee.dat
 *  exception.dat
 *  inventory.dat
 *  locale.dat
 *  media.dat
-* settings.dat
 
-Some pages and/or aspects of the Graphical User Interface are contained in /usr/viewtouch/bin/vt_data.  These cannot be edited by users in a restaurant context.  This file is updated on a regular basis and can be downloaded from http://www.viewtouch.com/vt_updates.
-
-Also on this page one can get the latest version of vt_graphics_fileset.tar.  This creates a sample data directory and will overwrite any existing data directory in /usr/viewtouch.  This ViewTouch Graphics fileset is tar file which holds a starting set of pages for tables and menu is extracted with tar -xvf.  If one has a fileset which needs to be retained, rename /usr/viewtouch/dat to /usr/viewtouch/your.directory.
+At http://www.viewtouch.com/vt_updates one can get the latest version of vt_graphics_fileset.tar.  This creates a sample data directory in /usr/viewtouch/dat and will overwrite any existing data directory in /usr/viewtouch.  This ViewTouch Graphics fileset is tar file which holds a starting set of pages for tables and menu is extracted with tar -xvf.  If one has a fileset which needs to be retained, rename /usr/viewtouch/dat to /usr/viewtouch/your.directory.
 
 The /usr/viewtouch directory can hold other viewtouch data directories other than the default /usr/viewtouch/dat directory.  To run ViewTouch with different menus than the menu in /dat use this format to launch them:
 `/usr/viewtouch/bin/vtpos path /usr/viewtouch/your.directory`.  You may also set up a desktop icon to launch /usr/viewtouch/runonce, which launches the vtpos loader and prevents more than one copy of ViewTouch from running at one time.
 
 In the future all of the loadable .css files will reside in /usr/viewtouch/css.
 
-Contact information for ViewTouch is at <http://viewtouch.com/contact.html>.  Anyone may also call me, Gene Mosher, with comments or questions. Send me an email and I'll give you my phone number.
+Contact information for ViewTouch is at <http://viewtouch.com/contact.html>.  Anyone may also call me, Gene Mosher, with comments or questions at 541-515-5913.
 
 Start ViewTouch with this command or with a desktop (or panel) icon containing it:
 
