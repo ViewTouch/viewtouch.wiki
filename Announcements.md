@@ -1,3 +1,7 @@
+# A reworking of time & date code has been merged into ViewTouch's GitHub Master branch.
+
+August 27, 2018: Once again, I want to express my gratitude to NeroBurner on behalf of the ViewTouch community, resulting in the integration of [Howard Hinnant's tz.h library](https://github.com/HowardHinnant/date) as a replacement for the custom time/date handling code which ViewTouch relied upon until now.  This is a major step forward in many ways I don't have time at the moment to even mention. The tz.h library is a date and time library based on the C++11/14/17 [<chrono>](http://www.cplusplus.com/reference/chrono/) header.  This enhancement heralds the arrival of a very much modernized and standardized version of a key foundational component of the ViewTouch source code.  The tz.h library is a complete parser of the IANA (Internet Assigned Numbers Authority) Time Zone Database.  
+
 # ViewTouch development has been made easier across different platforms and compilers
 August 1, 2018: This refinement is the result of recent contributions of the CMake based configuring system by NeroBurner.  CMake provides and manages the ViewTouch software compilation process using simple platform and compiler independent configuration files.  It generates native makefiles and workspaces that can be used in the development environment of one's choice.
 
