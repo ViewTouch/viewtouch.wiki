@@ -13,11 +13,12 @@ The following must be installed and working on your system before proceeding:
 *  `cmake`
 *  `git`
 *  `xwit`
+*  `tzdata` (Timezone information used by [date.h](https://github.com/HowardHinnant/date))
 *  (see expanded list at bottom)
 
 This command will install all of the above components:
 
-      apt install xorg-dev libmotif-dev libfreetype6-dev libgtk-3-dev cmake git xwit xfonts-base xfonts-75dpi xfonts-100dpi
+      apt install xorg-dev libmotif-dev libfreetype6-dev libgtk-3-dev cmake git xwit xfonts-base xfonts-75dpi xfonts-100dpi tzdata
     
 It is important for security reasons on a running POS system that a dedicated user (eg. 'viewtouch') is set up for the application who does not have admin privileges, and that this user is given a secure password. This is helpful when remote access to the POS host occurs as this account can be used for SSH.  From an account with `sudo` privileges, or as root, create an initial directory structure for ViewTouch:
 
