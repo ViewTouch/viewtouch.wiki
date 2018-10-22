@@ -1,4 +1,4 @@
-This assumes that you are building on a Debian 9 (Stretch) or Ubuntu system based on Debian 9.  ViewTouch binary files are designed for both 32 bit and 64 bit systems. X86 & ARM are the most common targets. On Debian the name for X86_64 is AMD64 and refers to both Intel and AMD.
+This assumes that one is building on a Debian 9 (Stretch) or Ubuntu system based on Debian 9.  ViewTouch binary files are designed for both 32 bit and 64 bit systems. X86 & ARM are the most common targets. On Debian the name for X86_64 is AMD64 and refers to both Intel and AMD.
 
 ## Before Building:
 The following must be installed and working on your system before proceeding:
@@ -16,7 +16,7 @@ The following must be installed and working on your system before proceeding:
 *  `tzdata` (Timezone information used by [date.h](https://github.com/HowardHinnant/date))
 *  (see expanded list at bottom)
 
-This command will install all of the above components:
+This command installs all of the above components:
 
       apt install xorg-dev libmotif-dev libfreetype6-dev libgtk-3-dev cmake git xwit xfonts-base xfonts-75dpi xfonts-100dpi tzdata
     
@@ -111,21 +111,17 @@ At http://www.viewtouch.com/vt_updates one can get the latest version of vt_grap
 The /usr/viewtouch directory can hold other viewtouch data directories other than the default /usr/viewtouch/dat directory.  To run ViewTouch with different menus than the menu in /dat use this format to launch them:
 `/usr/viewtouch/bin/vtpos path /usr/viewtouch/your.directory`.  You may also set up a desktop icon to launch /usr/viewtouch/runonce, which launches the vtpos loader and prevents more than one copy of ViewTouch from running at one time.
 
-In the future all of the loadable .css files will reside in /usr/viewtouch/css.
+All loadable .css files reside in /usr/viewtouch/css.
 
 Contact information for ViewTouch is at <http://viewtouch.com/contact.html>.  Anyone may also call me, Gene Mosher, with comments or questions at 541-515-5913.
 
 Start ViewTouch with this command or with a desktop (or panel) icon containing it:
 
-`/usr/viewtouch/bin/runonce` (checks whether viewtouch is already running)
+`/usr/viewtouch/bin/runonce` (checks whether viewtouch is already running, then runs the vtpos loader if not yet running)
 
-This advanced command shows arguments available when running ViewTouch, including -p which allows a choice from multiple data sets in other directories than the default /usr/viewtouch/dat:
+The vtpos loader allows arguments and provides terminal feedback when running ViewTouch.  The argument -p allows a choice from multiple data sets in other directories than the default /usr/viewtouch/dat.  Available arguments are shown when the -h argument is passed: 
 
     ` /usr/viewtouch/bin/vtpos -h`
-
-For terminal feedback when launching ViewTouch:
-
-    `/usr/viewtouch/bin/vtrun`
 
 Desktop and/or Panel Launchers make running ViewTouch simple when using touchscreens. As noted, `vtpos -p /usr/viewtouch/dirname` allows any number of alternative directories (i.e., Point of Sale menu filesets) to the default fileset in /usr/viewtouch/dat.
 
