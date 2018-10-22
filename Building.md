@@ -83,7 +83,9 @@ Download http://www.viewtouch.com/vt_data.html to /usr/viewtouch/bin
 
 ### Note:
 
-cmake .., make, and make install commands are entered from the viewtouch/build directory.
+cmake .., make, and make install commands are entered from the ~/viewtouch/build directory.
+
+Make uses the -j argument to speed its completion by launching jobs in all available processor cores.  Without the -j argument make uses one processor core.  To use all available cores on small project such as ViewTouch, one can use make -j, instructing make to launch an unlimited number of jobs.  To specifiy (i.e., limit) the number of jobs make can launch, use -j(n) where n is the number of processor cores.  The number of CPU processor cores is displayed with the nproc --all command.
 
 If it is necessary to do a make clean in cmake, remove viewtouch/build/CMakeCache.txt 
 
