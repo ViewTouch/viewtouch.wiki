@@ -1,4 +1,6 @@
-# The Newest Raspberry Pi, Model 3 A+, is smaller and costs a mere $25.  It differs from the Model 3 B+ in three ways: it has 512Mb Ram instead of 1 Gb, it has one USB port instead of four, and it does not have wired ethernet.  It does have the same WiFi as the Model 3 B+, however.  It must be noted that when ViewTouch is running on the Model 3 B+ the TOP utility reports that ViewTouch is using 1.6% of RAM and 570 Mb is available so ViewTouch has no difficulty running on the RAM which the Model 3 A+ has.  By buying touchscreens which have integrated USB hubs the single USB port on the Model 3 A+ is fully adequate.
+# A New, smaller, lower cost Raspberry Pi is available as of November 15, 2018 !
+
+The Newest Raspberry Pi, Model 3 A+, is smaller and costs a mere $25.  It differs from the Model 3 B+ in three ways: it has 512Mb Ram instead of 1 Gb, it has one USB port instead of four, and it does not have wired ethernet.  It does have the same WiFi as the Model 3 B+, however.  It must be noted that when ViewTouch is running on the Model 3 B+ the TOP utility reports that ViewTouch is using 1.6% of RAM and 570 Mb is available so ViewTouch has no difficulty running on the RAM which the Model 3 A+ has.  By buying touchscreens which have integrated USB hubs the single USB port on the Model 3 A+ is fully adequate.
 
 # A reworking of time & date code has been merged into ViewTouch's GitHub Master branch.
 
