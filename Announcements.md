@@ -1,6 +1,12 @@
-# A New, smaller, lower cost Raspberry Pi is available as of November 15, 2018 !
+# 2018 has seen a refactoring and updating of much of the ViewTouch code base.
 
-The Newest Raspberry Pi, Model 3 A+, is smaller and costs a mere $25.  It differs from the Model 3 B+ in three ways: it has 512Mb Ram instead of 1 Gb, it has one USB port instead of four, and it does not have wired ethernet.  It does have the same WiFi as the Model 3 B+, however.  It must be noted that when ViewTouch is running on the Model 3 B+ the TOP utility reports that ViewTouch is using 1.6% of RAM and 570 Mb is available so ViewTouch has no difficulty running on the RAM which the Model 3 A+ has.  By buying touchscreens which have integrated USB hubs the single USB port on the Model 3 A+ is fully adequate.
+The bulk of the work has been accomplished through the efforts of NeroBurner and I traveled to Vienna in October to meet and work with him for a day.  There are not enough talented, hard working free software developers like him in this world.  His contribution to free software is unique because he understands the need for comprehensive solutions in specific use cases.  The vertical market ViewTouch plays in is, of course, the world's largest vertical market - Point of Sale.  What I also regard to be especially fortunate is that his contributions are of specific value to all who would contribute to the ViewTouch code base.  His approach to the ViewTouch code base shows the way forward is characterized by a mastery of modern day development tools: Qt Creator, SourceTrail, and Git debugging itself.
+
+# A New, smaller, lower cost Raspberry Pi !
+
+The Newest Raspberry Pi, Model 3 A+, is smaller and costs a mere $25.  It differs from the Model 3 B+ in three ways: it has 512Mb Ram instead of 1 Gb, it has one USB 2.0 port instead of four and it has no wired Ethernet interface.  It has the same WiFi as the Model 3 B+, however.  Note that when ViewTouch is running on the Model 3 B+ the TOP utility reports that ViewTouch is using 1.6% of RAM and 570 Mb is available so ViewTouch has no difficulty running on the Model 3 A+'s 512 Mb RAM.  By buying touchscreens which have integrated USB hubs the single USB port on the Model 3 A+ is fully adequate.
+
+_Edit: January 10: I am working with Mark Chin on an addon to the A+ and the Zero W - a USB Type-C port which will allow these Raspberry Pi computers to be integrated, CABLE FREE, into the back side of touchscreen monitors which have Type-C interfaces, such as the Acer UT 1.  The aesthetic improvement and the cost reduction from this improvement will be undeniable. _
 
 # A reworking of time & date code has been merged into ViewTouch's GitHub Master branch.
 
