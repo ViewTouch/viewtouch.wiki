@@ -141,6 +141,9 @@ The following development libraries will be installed with the above development
 	libxpm-dev
 	libzlib1g-dev
 
+For debugging the following development library may be required
+	libcurl4-gnutls-dev
+
 Other important or useful files or packages, but not required:
 *  fonts-liberation
 *  fonts-liberation2
