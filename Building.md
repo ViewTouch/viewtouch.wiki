@@ -18,7 +18,7 @@ The following must be installed and working on your system before proceeding:
 
 This command installs all of the above components:
 
-      apt install gcc xorg-dev libmotif-dev libfreetype6-dev libgtk-3-dev cmake git xwit xfonts-base xfonts-75dpi xfonts-100dpi tzdata
+      apt install g++ xorg-dev libmotif-dev libfreetype6-dev libgtk-3-dev cmake git xwit xfonts-base xfonts-75dpi xfonts-100dpi tzdata
     
 It is important for security reasons on a running POS system that a dedicated user (eg. 'viewtouch') is set up for the application who does not have admin privileges, and that this user is given a secure password. This is helpful when remote access to the POS host occurs as this account can be used for SSH.  From an account with `sudo` privileges, or as root, create an initial directory structure for ViewTouch.  If using sudo privileges, each following command is prepended with sudo, (ex. sudo useradd viewtouch).
 
@@ -42,7 +42,7 @@ When ViewTouch runs, additional directories: /usr/viewtouch/dat, /usr/viewtouch/
 
 It may seem tempting to set the `/usr/viewtouch` directory as the `viewtouch` user's home directory, but this is inadvisable as it may be necessary to delete and recreate it.
 
-Build and install the binaries as the new user by switching to it as user viewtouch:
+Build and install the binaries as the new user by switching to user viewtouch:
     sudo su viewtouch
 
 ## The Initial Build:
