@@ -1,7 +1,10 @@
 This assumes that one is building on a Debian 9 (Stretch) or Ubuntu system based on Debian 9.  ViewTouch binary files are designed for both 32 bit and 64 bit systems. X86 & ARM are the most common targets. On Debian the name for X86_64 is AMD64 and refers to both Intel and AMD.
 
+On the Raspberry Pi and Linaro Rock Pi a user becomes root user without a password by using this command:
+    sudo su
+
 ## Before Building:
-The following must be installed and working on your system before proceeding:
+The following must be installed:
 
 *  `G++`
 *  `G++-5` or `G++-6` or `G++-7` or `G++-8`
@@ -18,15 +21,19 @@ The following must be installed and working on your system before proceeding:
 *  (see expanded list at bottom)
 
 This command installs all of the above components:
-
+as root (or prefaced with sudo):
       apt install g++ xorg-dev libmotif-dev libfreetype6-dev libgtk-3-dev make cmake git xwit xfonts-base xfonts-75dpi xfonts-100dpi tzdata
     
 It is important for security reasons on a running POS system that a dedicated user (eg. 'viewtouch') is set up for the application who does not have admin privileges, and that this user is given a secure password. This is helpful when remote access to the POS host occurs as this account can be used for SSH.  From an account with `sudo` privileges, or as root, create an initial directory structure for ViewTouch.  If using sudo privileges, each following command is prepended with sudo, (ex. sudo useradd viewtouch).
-
+as root (or prefaced with sudo):
     useradd viewtouch
 
     passwd viewtouch
 
+Add user viewtouch to the sudoers file
+    adduser <username> sudo
+
+Set up the ViewTouch directories with proper ownership and permissions    
     mkdir /usr/viewtouch
 
     chown -R viewtouch.viewtouch /usr/viewtouch
@@ -43,15 +50,17 @@ When ViewTouch runs, additional directories: /usr/viewtouch/dat, /usr/viewtouch/
 
 It may seem tempting to set the `/usr/viewtouch` directory as the `viewtouch` user's home directory, but this is inadvisable as it may be necessary to delete and recreate it.
 
+Add user viewtouch to the sudoers file
+    
 Build and install the binaries as the new user by switching to user viewtouch:
-    sudo su viewtouch
+    su viewtouch
 
 ## The Initial Build:
 Cloning the entire source tree to your computer:
-
+as user viewtouch
     cd /usr/viewtouch/src
 
-    git clone https://github.com/ViewTouch/viewtouch.git
+    sudo git clone https://github.com/ViewTouch/viewtouch.git
 
     cd viewtouch
 
