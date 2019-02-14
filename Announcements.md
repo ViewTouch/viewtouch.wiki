@@ -1,6 +1,18 @@
-# 2018 has seen a refactoring and updating of much of the ViewTouch code base.
+# New versions of the ViewTouch image for the Raspberry Pi will soon be available  !
 
-The bulk of the work has been accomplished through the efforts of NeroBurner and I traveled to Vienna in October to meet and work with him for a day.  There are not enough talented, hard working free software developers like him in this world.  His contribution to free software is unique because he understands the need for comprehensive solutions in specific use cases.  The vertical market ViewTouch plays in is, of course, the world's largest vertical market - Point of Sale.  What I also regard to be especially fortunate is that his contributions are of specific value to all who would contribute to the ViewTouch code base.  His approach to the ViewTouch code base shows the way forward is characterized by a mastery of modern day development tools: Qt Creator, SourceTrail, and Git debugging itself.
+The new images will feature a binary all of the refactored code which NeoBurner has contributed since June, 2018.  The details of his vast contributions are too comprehensive to even begin to mention here. Select 'Insights' > 'Network' to see them!
+
+# Best tablet recommendation for February, 2019 is the [Huawei M5 10.8" tablet](https://mynexttablet.com/huawei-mediapad-m5-10-review/)  !
+
+Android Tablets make great ViewTouch terminals.  The soon-to-be-available new images include an enhanced ViewTouch desktop with a QR code tablets can read to automatically install the ViewTouch X Server software on the tablet.
+
+# The Rock Pi 4B might be the Raspberry Pi you have been waiting for !
+
+[Rock Pi 4 web site](http://rockpi.org/)  The Rock Pi 4B can offers certain advantages: HDMI 2.0 up to 4k@60, 64bit dual channel LPDDR4@3200Mb/s, 1GB/2GB/4GB optional, Mali T860MP4 gpu, supports OpenGL ES 1.1 /2.0 /3.0 /3.1 /3.2, Vulkan 1.0, Open CL 1.1 1.2, DX11, Bluetooth 5.0, USB 3.0 otg host, Gigabit Ethernet, USB Type C PD 2.0, 9V/2A, 12V/2A, 15V/2A, 20V/2A.
+
+# 2018-19 will be known as the year of The Great Refactoring !
+
+99% of the refactoring has been accomplished through the efforts of NeroBurner.  I traveled to Vienna in October to meet and work with him for a day.  There are not enough talented, hard working free software developers like him in this world.  His contribution to free software is unique because he understands the need for comprehensive solutions in specific use cases such as Point of Sale.  The vertical market ViewTouch plays in is, of course, the world's largest vertical market - Point of Sale.  What I also regard to be especially fortunate is that his contributions are of specific value to all who would contribute to the ViewTouch code base.  His approach to the ViewTouch code base shows the way forward is characterized by a mastery of modern day development tools: C++, Qt Creator, SourceTrail, and Git debugging itself.
 
 # A New, smaller, lower cost Raspberry Pi !
 
