@@ -1,3 +1,7 @@
+# ViewTouch now builds with Clang!
+
+Clang, of course, is a C++ compiler which compares very favorably with the only compiler we have been using until now, GNU C++.  Each of these compilers has its strengths and advantages over the other.  For this reason it is very good news and a noteworthy achievement that ViewTouch will now compile under Clang.  [Here's the output from this first successful build using Clang](https://travis-ci.org/NeroBurner/viewtouch/jobs/493450874).  
+
 # New versions of the ViewTouch image for the Raspberry Pi will soon be available  !
 
 The new images will feature a binary all of the refactored code which NeoBurner has contributed since June, 2018.  The details of his vast contributions are too comprehensive to even begin to mention here. Select 'Insights' > 'Network' to see them!
