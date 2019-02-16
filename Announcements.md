@@ -1,4 +1,4 @@
-# ViewTouch now builds with Clang!
+# ViewTouch now builds with Clang C++17!
 
 Clang, of course, is a C++ compiler which compares very favorably with the only compiler we have been using until now, GNU C++.  Each of these compilers has its strengths and advantages over the other.  For this reason it is very good news and a noteworthy achievement that ViewTouch will now compile under Clang.  [Here's the output from this first successful build using Clang](https://travis-ci.org/NeroBurner/viewtouch/jobs/493450874).  
 
@@ -14,7 +14,7 @@ Android Tablets make great ViewTouch terminals.  The soon-to-be-available new im
 
 [Rock Pi 4 web site](http://rockpi.org/)  The Rock Pi 4B can offers certain advantages: HDMI 2.0 up to 4k@60, 64bit dual channel LPDDR4@3200Mb/s, 1GB/2GB/4GB optional, Mali T860MP4 gpu, supports OpenGL ES 1.1 /2.0 /3.0 /3.1 /3.2, Vulkan 1.0, Open CL 1.1 1.2, DX11, Bluetooth 5.0, USB 3.0 otg host, Gigabit Ethernet, USB Type C PD 2.0, 9V/2A, 12V/2A, 15V/2A, 20V/2A.
 
-# 2018-19 will be known as the year of The Great Refactoring !
+# 2018-19 will be remembered as the time of NeroBurner's Great Refactoring !
 
 99% of the refactoring has been accomplished through the efforts of NeroBurner.  I traveled to Vienna in October to meet and work with him for a day.  There are not enough talented, hard working free software developers like him in this world.  His contribution to free software is unique because he understands the need for comprehensive solutions in specific use cases such as Point of Sale.  The vertical market ViewTouch plays in is, of course, the world's largest vertical market - Point of Sale.  What I also regard to be especially fortunate is that his contributions are of specific value to all who would contribute to the ViewTouch code base.  His approach to the ViewTouch code base shows the way forward is characterized by a mastery of modern day development tools: C++, Qt Creator, SourceTrail, and Git debugging itself.
 
