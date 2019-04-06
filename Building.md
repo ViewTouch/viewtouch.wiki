@@ -133,7 +133,7 @@ Other important or useful files or packages, but not required:
 *  fonts-liberation
 *  fonts-liberation2
 
-**OK, you've downloaded and compiled the code. what next?
+## OK, you've downloaded and compiled the code. what next?
 When one first runs ViewTouch there are several directories and files which are automatically created, but there are some files one needs which are not automatically created. Here's how to copy them from the ViewTouch web site to the proper directories in one's file system
 
 curl -O http://www.viewtouch.com/vt_data /usr/viewtouch/bin
