@@ -175,10 +175,10 @@ The process of traversing ViewTouch Pages and selecting Buttons on Pages is a se
 
 My phone number is available, as is my email and the tools here at github for everyone who has questions. Thank You for your interest in ViewTouch and for your appreciation for software and user interface ideas which will soon be in its Sixth Decade!
 
-**Contact Me For Answers and Help
+## Contact Me For Answers and Help
 Contact information for ViewTouch is at <http://viewtouch.com/contact.html>.  Anyone may call me, Gene Mosher, with comments, suggestions, questions or help at 541-515-5913.
 
-**Start ViewTouch with this command
+## Start ViewTouch with this command
 or with a desktop (or panel) icon containing this command:
 
 `/usr/viewtouch/bin/runonce` (checks whether viewtouch is already running, then runs the vtpos loader if not yet running)
@@ -187,7 +187,7 @@ The vtpos loader allows arguments and provides terminal feedback when running Vi
 
     ` /usr/viewtouch/bin/vtpos -h`
 
-**Optional
+## Other notes
 The /usr/viewtouch directory can hold other viewtouch data directories other than the default /usr/viewtouch/dat directory.  To run ViewTouch with different menus than the menu in /dat use this format to launch them:
 `/usr/viewtouch/bin/vtpos path /usr/viewtouch/your.directory`.  You may also set up a desktop icon to launch /usr/viewtouch/runonce, which launches the vtpos loader and prevents more than one copy of ViewTouch from running at one time.
 
