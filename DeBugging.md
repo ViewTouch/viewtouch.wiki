@@ -1,4 +1,4 @@
-Some debugging tips from Jack:
+Some debugging tips from Jack Morrison:
 
 Some Linux versions require configuration changes to allow gdb to attach. Try changing ptrace_scope to "0" in /etc/sysctl.d/10-ptrace.conf
 
@@ -20,3 +20,5 @@ window 2: (within a few seconds of previous step):
 run /tmp/vtmain
 
 Launching vt_main from GDB in a second terminal and skipping the system call in vtpos is the way to approach debugging ViewTouch while watching it run. If you're not doing it this way, or some other way that works (and which you'd like to share with us) then you're doing it the hard way.
+
+Thanks, Jack.  Over the years Jack, who had nothing to do with actually creating ViewTouch, has been able to go into the code and fix bugs which not even the engineers who created ViewTouch were able to find.  I ascribe his success to his raw talent, his vast knowledge of and experience with C++ but also to his mastery of debugging.  Thanks, Jack.  You're a real pro and you have my utmost respect!
