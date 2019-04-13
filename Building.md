@@ -141,12 +141,12 @@ curl -O http://www.viewtouch.com/tables.dat /usr/viewtouch/dat
 curl -O http://www.viewtouch.com/menu.dat /usr/viewtouch/dat
 curl -O http://www.viewtouch.com/zone_db.dat /usr/viewtouch/dat
 
-The file sizes for these files should be:
+Updated as of April 13, 2019, the file sizes for these files should be:
 
-    65127 vt_data
-    239 tables.dat
-    5305 menu.dat
-    1713 zone_db.dat
+    65170 vt_data
+    271 tables.dat
+    2266 menu.dat
+    1477 zone_db.dat
 
 If one doesn't get these file sizes, try these curl commands
 
@@ -197,4 +197,4 @@ Desktop and/or Panel Launchers make running ViewTouch simple when using touchscr
 
 ViewTouch automatically finds the core fonts it requires.  These are shown (and are downloadable) at http://viewtouch.com/vt_fonts/
 
-A ViewTouch pdf user manual by Alex Underwood can be found at http://www.viewtouch.com/vt_manuals.  This file is also found on the ViewTouch Raspberry Pi image.
+A ViewTouch pdf user manual by Alex Underwood can be found at http://www.viewtouch.com/ViewTouchManual.pdf.  This file is also found on the ViewTouch Raspberry Pi image.
