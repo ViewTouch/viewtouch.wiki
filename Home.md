@@ -6,4 +6,6 @@ ViewTouch includes a Point of Sale Window Manager and an integrated Graphical To
 
 There is [a Raspberry Pi image available for download](http://www.viewtouch.com/download.html) from the ViewTouch web site.  It is current to April 11, 2019.  This download includes [the ViewTouch Point of Sale desktop](http://www.viewtouch.com/Desktop.png), providing scripts and links to various useful userland packages explained in the DeskTop section of the Wiki. Everything one needs, quite literally at one's fingertips!
 
+There is an icon (a blue sphere) on the ViewTouch RPi desktop which runs a bash script to pull the most recent code from GitHub, compile it and install it.
+
 Restaurateurs wishing training and 24/7 support should contact Gene through the information at http://www.viewtouch.com/contact.html
