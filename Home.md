@@ -4,7 +4,7 @@ In 1986 ViewTouch was the world's first, original restaurant point of sale (PoS)
 
 ViewTouch includes a Point of Sale Window Manager and an integrated Graphical Toolkit so anyone can build a touchscreen interface with one's own unique menu and table layout.  Standard graphical resolution is 1080p.
 
-There is [a Raspberry Pi image available for download from the ViewTouch web site](http://www.viewtouch.com/RPi.viewtouch.zst).
+There is [a Raspberry Pi image available for download from the ViewTouch web site](http://www.viewtouch.com/RPi.viewtouch.img.zst).
 
 There are [instructions for writing the image file to a microSDHC card](http://www.viewtouch.com/nc.html).
 
