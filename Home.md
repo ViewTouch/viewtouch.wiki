@@ -12,6 +12,6 @@ This download includes [the ViewTouch Point of Sale desktop](http://www.viewtouc
 
 There is an icon (a blue sphere) on the ViewTouch RPi desktop which runs a bash script to pull the most recent code from GitHub, compile it and install it.
 
-ViewTouch leverages the remote display capabilities of 'X'; multiple Android and Chrome devices can be ViewTouch terminals, thanks to the network transparency of The X Window System on which ViewTouch is built. This is achieved by downloading [the ViewTouch X Server apk](http://www.viewtouch.com/ViewTouch-1.11.40.apk) to any Android or Chrome device.  On the ViewTouch Raspberry Pi desktop there is a QR Code which will automatically install the ViewTouch X Server apk on any Android or Chrome device which scans [this same QR Code]http://www.viewtouch.com/qrcode.
+ViewTouch leverages the remote display capabilities of 'X'; multiple Android and Chrome devices can be ViewTouch terminals, thanks to the network transparency of The X Window System on which ViewTouch is built. This is achieved by downloading [the ViewTouch X Server apk](http://www.viewtouch.com/ViewTouch-1.11.40.apk) to any Android or Chrome device.  On the ViewTouch Raspberry Pi desktop there is a QR Code which will automatically install the ViewTouch X Server apk on any Android or Chrome device which scans [this QR Code](http://www.viewtouch.com/qrcode).
 
 Restaurateurs wishing training and 24/7 support should contact Gene through the information at http://www.viewtouch.com/contact.html
