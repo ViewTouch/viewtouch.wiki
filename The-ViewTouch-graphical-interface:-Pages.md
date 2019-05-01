@@ -14,8 +14,8 @@ The ViewTouch GUI is completed when users create a collection of 'Table', 'Tab L
 ViewTouch documentation is largely internal. A System page is provided which explains [the integral editing tools](http://www.viewtouch.com/editing.html) ViewTouch offers. I typically provide the first iteration of a restaurant's table layout and menu, then provide an hour or so of personal tutoring on the use of these tools and upon completion of such a session or two a user has learned how to build and refine further pages and buttons for their own needs.
 
 ### Remote Viewing of ViewTouch Pages
-ViewTouch pages can be 'pulled' and viewed across any local network or wide area (i.e., Intertet) connection with the ssh command and the X forwarding argument: 
-`ssh -X ipaddress /usr/viewtouch/openterm`  
+ViewTouch pages can be 'pulled' and viewed across any local network or wide area (i.e., Internet) connection with the ssh command and the X forwarding argument: 
+`ssh -X ipaddress /usr/viewtouch/openterm`
 I myself use this command to bring displays from all of the ViewTouch users whom I support right to my own desktop.  I also use the ssh command to redirect the output to the official Internet Printing Protocol port 631 to my browser to monitor and administer the Point of Sale printers which are handled by the CUPS printer management software.  The command for this is
 `ssh -L 6310:localhost:631 ipaddress`
 The browser URL must be then set to localhost:6310
