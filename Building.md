@@ -24,14 +24,14 @@ This command installs all of the above components:
 as root (or prefaced with sudo):
       apt install g++ xorg-dev libmotif-dev libfreetype6-dev libgtk-3-dev make cmake git xwit xfonts-base xfonts-75dpi xfonts-100dpi tzdata
     
-It is important for security reasons on a running POS system that a dedicated user (eg. 'viewtouch') is set up for the application who does not have admin privileges, and that this user is given a secure password. This is helpful when remote access to the POS host occurs as this account can be used for SSH.  From an account with `sudo` privileges, or as root, create an initial directory structure for ViewTouch.  If using sudo privileges, each following command is prepended with sudo, (ex. sudo useradd viewtouch).
-as root (or prefaced with sudo):
+It is important for security reasons on a running POS system that 1) a dedicated user (eg. 'viewtouch') is set up for the application who does not have admin privileges, 2) this user is given a secure password and 3) this user is added to the sudoers file. This is helpful when remote access to the POS host occurs as this account can be used for SSH.  From an account with `sudo` privileges, or as root, create an initial directory structure for ViewTouch.  If using sudo privileges, each following command is prepended with sudo, (ex. sudo useradd viewtouch).
+as root (or preface each command with sudo):
     useradd viewtouch
 
     passwd viewtouch
 
 Add user viewtouch to the sudoers file
-    adduser <username> sudo
+    usermod -aG sudo viewtouch
 
 Set up the ViewTouch directories with proper ownership and permissions    
     mkdir /usr/viewtouch
@@ -40,20 +40,20 @@ Set up the ViewTouch directories with proper ownership and permissions
 
     chmod -R o+rw /usr/viewtouch
 
+Switch back to user viewtouch for these commands.  Do not preface with sudo.
     su viewtouch
 
     mkdir /usr/viewtouch/src
 
     mkdir /usr/viewtouch/bin
 
-When ViewTouch runs, additional directories: /usr/viewtouch/dat, /usr/viewtouch/css and /usr/viewtouch/graphics are automatically created.
+    mkdir /usr/viewtouch/dat
+
+When ViewTouch runs, additional directories: /usr/viewtouch/css and /usr/viewtouch/graphics are automatically created.
 
 It may seem tempting to set the `/usr/viewtouch` directory as the `viewtouch` user's home directory, but this is inadvisable as it may be necessary to delete and recreate it.
-
-Add user viewtouch to the sudoers file
     
-Build and install the binaries as the new user by switching to user viewtouch:
-    su viewtouch
+Build and install the binaries as user viewtouch:
 
 ## The Initial Build:
 Cloning the entire source tree to your computer:
