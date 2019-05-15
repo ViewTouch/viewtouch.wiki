@@ -25,30 +25,32 @@ This command installs all of the above components:
 as root (or prefaced with sudo):
       apt install g++ xorg-dev libmotif-dev libfreetype6-dev libgtk-3-dev make cmake git xwit xfonts-base xfonts-75dpi xfonts-100dpi tzdata
     
-It is important for security reasons on a running POS system that 1) a dedicated user (eg. 'viewtouch') is set up for the application who does not have admin privileges, 2) this user is given a secure password and 3) this user is added to the sudoers file. This is helpful when remote access to the POS host occurs as this account can be used for SSH.  From an account with `sudo` privileges, or as root, create an initial directory structure for ViewTouch.  If using sudo privileges, each following command is prepended with sudo, (ex. sudo useradd viewtouch).
-as root (or preface each command with sudo):
-    useradd viewtouch
+It is important for security reasons on a running POS system that 1) a dedicated user (eg. 'viewtouch') is set up for the application who does not have admin privileges, 2) this user is given a secure password and 3) this user is added to the sudoers file. This is helpful when remote access to the POS host occurs as this account can be used for SSH.  From an account with `sudo` privileges, or as root, create an initial directory structure for ViewTouch.  # is the root user prompt.  $ is viewtouch user prompt.
 
-    passwd viewtouch
+as root (or preface each command with sudo):
+    # useradd viewtouch
+
+    # passwd viewtouch
 
 Add user viewtouch to the sudoers file
-    usermod -aG sudo viewtouch
+    # usermod -aG sudo viewtouch
 
 Set up the ViewTouch directories with proper ownership and permissions    
-    mkdir /usr/viewtouch
+    # mkdir /usr/viewtouch
 
-    chown -R viewtouch.viewtouch /usr/viewtouch
+    # chown -R viewtouch.viewtouch /usr/viewtouch
 
-    chmod -R o+rw /usr/viewtouch
+    # chmod -R o+rw /usr/viewtouch
 
-Switch back to user viewtouch for these commands.  Do not preface with sudo.
-    su viewtouch
+Switch back to user viewtouch.  Do not preface with sudo.
 
-    mkdir /usr/viewtouch/src
+    $ su viewtouch
 
-    mkdir /usr/viewtouch/bin
+    $ mkdir /usr/viewtouch/src
 
-    mkdir /usr/viewtouch/dat
+    $ mkdir /usr/viewtouch/bin
+
+    $ mkdir /usr/viewtouch/dat
 
 When ViewTouch runs, additional directories: /usr/viewtouch/css and /usr/viewtouch/graphics are automatically created.
 
@@ -58,37 +60,39 @@ Build and install the binaries as user viewtouch:
 
 ## The Initial Build:
 Cloning the entire source tree to your computer:
-as user viewtouch
-    cd /usr/viewtouch/src
 
-    sudo git clone https://github.com/ViewTouch/viewtouch.git
+    $ cd /usr/viewtouch/src
 
-    cd viewtouch
+    $ git clone https://github.com/ViewTouch/viewtouch.git
 
-    mkdir build
+    $ cd viewtouch
 
-    cd build
+    $ mkdir build
 
-    cmake ..
+    $ cd build
 
-    make
+    $ cmake ..
 
-    make install
+    $ make
+
+    $  ln -s /usr/viewtouch/dat/ dat
+
+    $ make install
 
 ## Subsequent Builds:
 Pulling files which have been changed since first cloning:
 
-    cd /usr/viewtouch/src
+    $ cd /usr/viewtouch/src
 
-    git pull
+    $ git pull
 
-    cd build
+    $ cd build
 
-    cmake ..
+    $ cmake ..
 
-    make
+    $ make
 
-    make install
+    $ make install
 
 Download http://www.viewtouch.com/vt_data.html to /usr/viewtouch/bin
 
@@ -137,10 +141,10 @@ Other important or useful files or packages, but not required:
 ## OK, you've downloaded and compiled the code. what next?
 When one first runs ViewTouch there are several directories and files which are automatically created, but there are some files one needs which are not automatically created. Here's how to copy them from the ViewTouch web site to the proper directories in one's file system
 
-curl -O http://www.viewtouch.com/vt_data /usr/viewtouch/bin
-curl -O http://www.viewtouch.com/tables.dat /usr/viewtouch/dat
-curl -O http://www.viewtouch.com/menu.dat /usr/viewtouch/dat
-curl -O http://www.viewtouch.com/zone_db.dat /usr/viewtouch/dat
+$ curl -O http://www.viewtouch.com/vt_data /usr/viewtouch/bin
+$ curl -O http://www.viewtouch.com/tables.dat /usr/viewtouch/dat
+$ curl -O http://www.viewtouch.com/menu.dat /usr/viewtouch/dat
+$ curl -O http://www.viewtouch.com/zone_db.dat /usr/viewtouch/dat
 
 Updated as of April 13, 2019, the file sizes for these files should be:
 
@@ -151,10 +155,10 @@ Updated as of April 13, 2019, the file sizes for these files should be:
 
 If one doesn't get these file sizes, try these curl commands
 
-curl -O http://www.viewtouch.com/viewtouch.com/vt_data /usr/viewtouch/bin
-curl -O http://www.viewtouch.com/viewtouch.com/tables.dat /usr/viewtouch/dat
-curl -O http://www.viewtouch.com/viewtouch.com/menu.dat /usr/viewtouch/dat
-curl -O http://www.viewtouch.com/viewtouch.com/zone_db.dat /usr/viewtouch/dat
+$ curl -O http://www.viewtouch.com/viewtouch.com/vt_data /usr/viewtouch/bin
+$ curl -O http://www.viewtouch.com/viewtouch.com/tables.dat /usr/viewtouch/dat
+$ curl -O http://www.viewtouch.com/viewtouch.com/menu.dat /usr/viewtouch/dat
+$ curl -O http://www.viewtouch.com/viewtouch.com/zone_db.dat /usr/viewtouch/dat
 
 ViewTouch has internal documentation which is accessible from a 'Documentation' button in the upper right corner of Page One. Without vt_data Page One, where everything begins, cannot be reached. Page One is the 'Home Page' for ViewTouch.
 
