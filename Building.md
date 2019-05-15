@@ -1,6 +1,7 @@
 This assumes that one is building on a Debian 9 (Stretch) or Ubuntu system based on Debian 9.  ViewTouch binary files are designed for both 32 bit and 64 bit systems. X86 & ARM are the most common targets. On Debian the name for X86_64 is AMD64 and refers to both Intel and AMD.
 
 On the Raspberry Pi and Linaro Rock Pi a user becomes root user without a password by using this command:
+
     sudo su
 
 ## Before Building:
