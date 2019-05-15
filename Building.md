@@ -35,7 +35,8 @@ as root (or preface each command with sudo):
 Add user viewtouch to the sudoers file
     # usermod -aG sudo viewtouch
 
-Set up the ViewTouch directories with proper ownership and permissions    
+Set up the ViewTouch directories with proper ownership and permissions
+  
     # mkdir /usr/viewtouch
 
     # chown -R viewtouch.viewtouch /usr/viewtouch
