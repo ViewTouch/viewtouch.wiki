@@ -71,6 +71,8 @@ These files are automatically created during the use of the program if needed.
 <li>cdustrings.dat</li>
 <li>employee.dat</li>
 <li>exception.dat</li>
-<li>inventory.dat  inventory.dat.bak  inventory.dat.bak2</li>
-<li>media.dat  media.dat.bak  media.dat.bak2</li>
+<li>inventory.dat</li>
+<li>media.dat</li>
 </ul>
+
+All .dat files have two backups, .dat.bak and .dat.bak2
