@@ -1,0 +1,18 @@
+# Building Custom Pages and Buttons
+When one has the binary running the first page one sees is 'Page One', a logon page.  Page One is but one of scores of pre-built 'System Pages' which are common to all users.  One next faces the task of building one's unique, customized restaurant or hospitality pages.  To do this one must logon with the numerical ID of the user - Developer/Editor.  This ID is typically either 42 or 123456789.  It can be changed to any ID.  Upon logon, the next page is the 'Table Page'.  The table page forks either to the 'GateWay', the back end of ViewTouch, or to one's custom menu pages. To enter 'Edit Mode', press the F1 key.  To exit 'Edit Mode' and save one's changes, press F1 again.  To exit 'Edit Mode' and revert to the previously saved changes (i.e., to erase a mistake), press the F11 key.
+
+Every menu must have a Table Page, an Index Page, a Menu Page and a Modifier/Scripted Page.  Typically there are several Menu and Scripted Pages. Scripted Pages can properly be thought of as Modifier Pages, too.
+
+Every page must have Buttons.  Typically these are Menu Item Buttons - placed on Menu Item Pages and on Scripted Pages.
+
+A Menu Item Button can be one of several 'Item Types': Normal, Modifier, Non-Tracking Modifier, Substitute, By the Pound and Admission.  A Normal Item Type might be: Hamburger, Macaroni & Cheese, Spaghetti, Pepsi, Cheesecake.  A Modifier Item Type might be: Italian Dressing, Mustard, Cheddar, Well Done.  A Non-Tracking Modifier might be: Salt, Pepper, Napkin.  A Substitute Item Type might be any food or drink which can be served either as a Normal or as a Modifier Item Type: English Muffin, Polish Sausage or, typically in a bar, Premium/Top Shelf liquor which makes possible an upcharge when Premium/Top Shelf liquor is used in a cocktail instead of the cheap stuff in the Well.
+
+From this point on Normal Item Type Buttons are referred to as 'Menu Items' and Modifier Item Type Buttons are referred to as 'Modifiers'.  One can properly thing of Menu Items as Nouns and of Modifiers as Adjectives.
+
+Let me make a VERY important point here.  ViewTouch has serial (i.e., procedural) flow control built into both pages and buttons.  The flow control built into the pages is hardcoded with one exception I will mention later.  The flow control built into the buttons is more versatile in that one can choose the flow control a button will feature (i.e., will control how the menu behaves).  Before getting into how this all works, which most have found to be quite intuitive, I want to make a very important point - Menu Items belong on Menu Pages and Modifier Buttons belong on Scripted Pages.  The one exception to this is that Modifiers can be placed on Menu Pages if they do not contain any flow control.  Such buttons have their 'Jump Option' set to 'No Jump'.
+
+The key to a great custom menu is the layout of the buttons on the pages and the effective use of flow control  (Jump Options) assigned to Modifiers.  If the ViewTouch Program is not stable then one can be certain that the custom menu has buttons which violate the rules of building a custom menu.  This is the inevitable effect of the vast amount of freedom ViewTouch allows in the building of one's custom menu with item and modifier buttons.  Other POS systems don't suffer the risk of instability because they simply don't allow users nearly as much freedom for a versatile layout as ViewTouch does.  Anyone building a menu should know that my help is always available.  My email is gene@viewtouch.com.  My phone is 541-515-5913.
+
+I will greatly expand on this in the next weeks.
+
+August 18, 2020
