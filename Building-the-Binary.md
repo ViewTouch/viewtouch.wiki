@@ -8,7 +8,7 @@ On the Raspberry Pi and Linaro Rock Pi a user becomes root user without a passwo
 The following must be installed:
 
 *  `G++`
-*  `G++-5` or `G++-6` or `G++-7` or `G++-8`
+* `G++-8`, `G++-9`, `G++-10`
 *  `xorg-dev`
 *  `xfonts-base`
 *  `libmotif-dev`
