@@ -1,8 +1,14 @@
-To get the most out of ViewTouch Point of Sale ***one must have high expectations for what ViewTouch PoS can offer !!***  Tablets displaying ViewTouch orders in kitchens and bars takes PoS to the next level, creating a two-way communication link between the customer front and the remote preparation sites.  Kitchen/Bar Video displays allow the kitchen and bar prep staff an enhanced view of customer orders and allow them to alert the service staff when orders are ready for service !
-
 In 2000, ViewTouch pioneered the first Point of Sale solution featuring **Interactive Kitchen Video and Bar Video**, a greatly enhanced alternative to sending 'orders' (*guest check detail*) to food and beverage preparation sites via printers.  Interactive K/BV (*Kitchen/Bar Video*) displays bring the 'Prep' staff into the Point of Sale 'loop' by giving a 'voice' to Prep staff.
 
-***The implementation of ViewTouch Kitchen/Bar Video and K/BV is astonishingly simple*** because ViewTouch buttons can be programmed to do anything !  ViewTouch K/BV is completely software based - no special hardware is needed other than an Android tablet or a touchscreen monitor !
+Kitchen and Bar video (K/BV) pages feature buttons of the *ButtonType*: 'Report', and *Report Type* 'Check' .  The popular name for this button is the '**Guest Check**' button.
+
+Guest Check buttons show the same information that has long been sent to Kitchen and Bar printers - **ViewTouch Guest Check** buttons are a visual representation of an 'order' (the transaction data) required by the food and beverage preparation staff to fulfill each customer's  .
+
+Guest Check buttons offer many advantages over printed 'requisition tickets'.  A Guest Check button can be updated and alerts the entire hospitality workgroup when orders are  'plated' (ready for the service staff to present to customers).
+
+Tablets displaying ViewTouch orders in kitchens and bars establishes two-way communication between the customer front and the remote preparation sites.  The kitchen and bar prep staff have an enhanced view of customer orders and can alert the service staff when orders are ready for service !
+
+***The implementation of ViewTouch Kitchen/Bar Video and K/BV is astonishingly simple***  ViewTouch K/BV is completely software based - no special hardware is needed other than an Android tablet or a touchscreen monitor !
 
 A collection of ViewTouch buttons show the order detail which would have otherwise been sent to a printer at a prep site.  Interacting with K/BV displays enables the Prep staff to inform the service staff when orders are ready for service, increasing the the efficiency of Point of Sale.
 
