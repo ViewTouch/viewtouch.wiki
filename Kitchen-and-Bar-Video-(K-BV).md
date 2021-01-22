@@ -1,6 +1,6 @@
-In 2000, ViewTouch pioneered the first Point of Sale solution featuring **Interactive Kitchen Video and Bar Video**, a greatly enhanced alternative to sending 'orders' (*guest check detail*) to food and beverage preparation sites via printers.  Interactive K/BV (*Kitchen/Bar Video*) displays bring the 'Prep' staff into the Point of Sale 'loop' by giving a 'voice' to Prep staff.
+In 2000, ViewTouch pioneered the first Point of Sale solution featuring **Interactive Kitchen Video and Bar Video**, a greatly enhanced alternative to sending 'orders' (*transaction or 'guest check' detail*) to food and beverage preparation sites via printers.  Interactive K/BV (*Kitchen/Bar Video*) displays bring the 'Prep' staff into the Point of Sale 'loop' by giving a 'voice' to Prep staff, the people who prepare food and beverage 'orders' for customers.
 
-Kitchen and Bar video (K/BV) pages feature buttons of the *ButtonType*: 'Report', and *Report Type* 'Check' .  The popular name for this button is the '**Guest Check**' button.
+Kitchen and Bar video (K/BV) pages feature buttons of the *ButtonType*: 'Report', and *Report Type* 'Check' .  The popular name for this button is the '**Guest Check**' button.  Prep staffs receive their instructions on ViewTouch pages created to enable them to see and to interact with graphical touchscreen representations of Guest Checks.
 
 Guest Check buttons show the same information that has long been sent to Kitchen and Bar printers - **ViewTouch Guest Check** buttons are a visual representation of an 'order' (the transaction data) required by the food and beverage preparation staff to fulfill each customer's  .
 
