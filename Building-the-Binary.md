@@ -95,7 +95,7 @@ Pulling files which have been changed since first cloning:
 
     $ make install
 
-Download http://www.viewtouch.com/vt_data.html to /usr/viewtouch/bin
+Download http://www.viewtouch.com/vt_data to /usr/viewtouch/bin
 
 ### Note:
 
@@ -109,9 +109,9 @@ cmake .. will regenerate the cmake files. This is necessary if you add a new fil
 
 ## ViewTouch user interface files
 
-There are two types of user interface (UI) data files in ViewTouch.  The first type is /usr/viewtouch/bin/vt_data.  It cannot be customized because it provides system graphical 'pages' needed by and common to all users.
+There are two types of user interface (UI) data files in ViewTouch.  The first type is /usr/viewtouch/bin/vt_data.  It cannot be customized because it provides system graphical 'pages' needed by and common to all users. [Download vt_data](http://www.viewtouch.com/vt_data) and copy it to /usr/viewtouch/bin.
 
-The second type is a large number of files in the default directory for restaurant filesets (i.e., all of the user interface pages unique to any restaurant), /usr/viewtouch/dat. The specific data files in /usr/viewtouch/dat unique to a hospitality menu (Graphical User Interface) are:
+The second type are files residing in the default directory for restaurant filesets (i.e., all of the user interface pages unique to any restaurant), /usr/viewtouch/dat. These files are created automatically if they don't already exist.  The specific data files in /usr/viewtouch/dat unique to a hospitality menu (Graphical User Interface) are:
 *  menu.dat
 *  zone_db.dat
 *  tables.dat
@@ -147,14 +147,7 @@ $ curl -O http://www.viewtouch.com/tables.dat /usr/viewtouch/dat
 $ curl -O http://www.viewtouch.com/menu.dat /usr/viewtouch/dat
 $ curl -O http://www.viewtouch.com/zone_db.dat /usr/viewtouch/dat
 
-Updated as of April 13, 2019, the file sizes for these files should be:
-
-    65170 vt_data
-    271 tables.dat
-    2266 menu.dat
-    1477 zone_db.dat
-
-If one doesn't get these file sizes, try these curl commands
+Or, try these curl commands
 
 $ curl -O http://www.viewtouch.com/viewtouch.com/vt_data /usr/viewtouch/bin
 $ curl -O http://www.viewtouch.com/viewtouch.com/tables.dat /usr/viewtouch/dat
