@@ -23,7 +23,8 @@ The following must be installed:
 
 This command installs all of the above components:
 as root (or prefaced with sudo):
-      apt install g++ xorg-dev libmotif-dev libfreetype6-dev libgtk-3-dev make cmake git xwit xfonts-base xfonts-75dpi xfonts-100dpi tzdata
+
+`apt install g++ xorg-dev libmotif-dev libfreetype6-dev libgtk-3-dev make cmake git xwit xfonts-base xfonts-75dpi xfonts-100dpi tzdata`
     
 It is important for security reasons on a running POS system that 1) a dedicated user (eg. 'viewtouch') is set up for the application who does not have admin privileges, 2) this user is given a secure password and 3) this user is added to the sudoers file. This is helpful when remote access to the POS host occurs as this account can be used for SSH.  From an account with `sudo` privileges, or as root, create an initial directory structure for ViewTouch.  # is the root user prompt.  $ is viewtouch user prompt.
 
