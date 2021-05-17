@@ -13,7 +13,7 @@ Required Packages
 *  `libmotif-dev`
 *  `libfreetype6-dev`
 *  `libgtk-3-dev` (and all of the libgtk-3 files)
-*  `libcurlpp-dev` (required May 16, 2021)
+*  `libcurlpp-dev` (required May 16, 2021.  There are 3 candidates in this development library.  We're using libcurl4-gnutls-dev)
 *  `make`
 *  `cmake`
 *  `git`
