@@ -1,7 +1,8 @@
-This assumes that one is building on a Debian 10 (Buster), Ubuntu 20.04 LTS or Raspian.  ViewTouch binary files are designed for both 32 bit and 64 bit systems.
-AMD64 is the popular name for X86_64 and refers to both AMD and Intel microprocessor architectures.
+The Network graph is at https://github.com/ViewTouch/viewtouch/network
+***
+Building has been tested on on a Debian 10 (Buster) AMD64, Ubuntu 20.04 LTS AMD64 and Raspian ARM.  ViewTouch binary files are designed for both 32 bit and 64 bit systems.
 
-On the Raspberry Pi and Linaro Rock Pi a user becomes root user without a password by using the command `sudo su`.
+On the Raspberry Pi users can issue root user commands by using the command prefix`sudo`.  Users can switch to root user with the command `sudo su`.
 
 ## Building:
 Required Packages
