@@ -2,6 +2,8 @@ The Network graph is at https://github.com/ViewTouch/viewtouch/network
 ***
 Building has been tested on on a Debian 10 (Buster) AMD64, Ubuntu 20.04 LTS AMD64 and Raspian ARM.  ViewTouch binary files are designed for both 32 bit and 64 bit systems.
 
+_**This build, as of May 16, 2021, has a couple of additions to the previous build !!!**_
+
 On the Raspberry Pi users can issue root user commands by using the command prefix`sudo`.  Users can switch to root user with the command `sudo su`.
 
 ## Building:
@@ -14,7 +16,8 @@ Required Packages
 *  `libmotif-dev`
 *  `libfreetype6-dev`
 *  `libgtk-3-dev` (and all of the libgtk-3 files)
-*  `libcurlpp-dev` (required May 16, 2021.  There are 3 candidates in this development library.  We're using libcurl4-gnutls-dev)
+*  `libcurl4-gnutls-dev` _**(required May 16, 2021)**_
+*  `libcurlpp-dev`  _**(required May 16, 2021)**_
 *  `make`
 *  `cmake`
 *  `git`
@@ -25,7 +28,7 @@ This command installs all of the above components and required development libra
 
 as root (or prefaced with sudo)
 
-    `apt install g++ xorg-dev libmotif-dev libfreetype6-dev libgtk-3-dev libcurl-dev make cmake git xwit xfonts-base xfonts-75dpi xfonts-100dpi tzdata`
+    `apt install g++ xorg-dev libmotif-dev libfreetype6-dev libgtk-3-dev libcurl4-gnutls-dev libcurlpp-dev make cmake git xwit xfonts-base xfonts-75dpi xfonts-100dpi tzdata`
 
 Required development libraries are automatically installed with the above packages.
 
