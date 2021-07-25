@@ -1,6 +1,8 @@
+# Update: July, 2021 - New image files
+July 25, '21: The latest ViewTouch image file is available.  A second new image file is also available - an auxiliary support image file meant to reside on a USB Flashdrive.  This turns a USB FlashDrive into a device which can transfer a user's data files and data history to another Raspberry Pi computer.  [Download Page](http://www.viewtouch.com/nc.html)
+
 # Update: June, 2021 - The ViewTouch Desktop
 June 6, '21: Since the arrival of the [Raspberry Pi (RPi)](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/) computers a new era has unfolded for ViewTouch point of sale users.  The 'hardware' has become universally affordable and available; what was once merely a dream and a hope is now a very satisfactory reality.  ViewTouch Point of Sale, the hardware and the software ViewTouch runs on is 100% either focused on or based upon Linux and GNU-licensed Free Software.  A relatively recent development benefiting ViewTouch users is the [ViewTouch Desktop](http://www.viewtouch.com/desktop.html) !  The ViewTouch Desktop is part of the ViewTouch bootable image file which is downloadable from the ViewTouch Web site.  A score ( 20 ! ) of icons on the ViewTouch Desktop make it a very easy matter to refresh (i.e. reboot), update all of the software, access extensive documentation, safely preserve and restore one's data when upgrading a computer, configure network connections and printers, and to do much more. 
-
 
 # ViewTouch builds with GCC C++20 and Clang C++20 !
 **May 16, '21:  ViewTouch builds on G++ 8, 9, 10 C++17, on Clang 6, 7, 8, 9, 10 C++17, on G++ 10 C++20, on Clang 10  C++20, 
