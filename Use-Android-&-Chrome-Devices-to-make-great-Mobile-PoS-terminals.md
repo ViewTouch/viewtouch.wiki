@@ -1,5 +1,7 @@
 #Installing Viewtouch on Android & Chrome Devices
 
+The sourcecode for running ViewTouch remote displays on Android devices is [here](https://sourceforge.net/projects/libsdl-android/files/apk/XServer-XSDL/).
+
 Using Android and Chrome devices as terminals assumes that you already have Viewtouch functioning on a host machine.
 
 First, you must download the apk from the Viewtouch website [here](http://viewtouch.com/download.html).
