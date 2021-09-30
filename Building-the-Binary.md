@@ -9,8 +9,7 @@ On the Raspberry Pi users can issue root user commands by using the command pref
 ## Building:
 Required Packages
 
-*  `G++`
-*  `G++-8`, `G++-9`, `G++-10`
+*  `G++`  (G++-8, G++-9, G++-10) or Clang
 *  `xorg-dev`
 *  `xfonts-base`
 *  `libmotif-dev`
@@ -104,12 +103,17 @@ Cloning the entire source tree
 ## Subsequent Builds:
 Pulling files which have been changed since first cloning:
 
-    `cd /usr/viewtouch/src`
-    `git pull`
-    `cd build`
-    `cmake ..`
-    `make`
-    `make install`
+`cd /usr/viewtouch/src`
+
+`git pull`
+
+`cd build`
+
+`cmake ..`
+
+`make`
+
+`make install`
 
 Download http://www.viewtouch.com/vt_data to /usr/viewtouch/bin
 
@@ -166,16 +170,16 @@ My phone number is 541-515-5913, my email is gene@viewtouch.com.  The ViewTouch 
 
 ## Start ViewTouch with this command or with a desktop (or panel) icon containing this command:
 
-    `/usr/viewtouch/bin/runonce` (checks whether viewtouch is already running, then runs the vtpos loader if not yet running)
+`/usr/viewtouch/bin/runonce` (checks whether viewtouch is already running, then runs the vtpos loader if not yet running)
 
 The vtpos loader allows arguments and provides terminal feedback when running ViewTouch.  The argument -p allows a choice from multiple data sets in other directories than the default /usr/viewtouch/dat.  Available arguments are shown when the -h argument is passed: 
 
-    `/usr/viewtouch/bin/vtpos -h`
+`/usr/viewtouch/bin/vtpos -h`
 
 ## Miscellaneous
 `/usr/viewtouch` directory can hold multiple viewtouch data directories other than the default `/usr/viewtouch/dat`.  To run ViewTouch with different menus than the menu in `/usr/viewtouch/dat` use this command to launch them:
 
-    `/usr/viewtouch/bin/vtpos path /usr/viewtouch/your.directory`
+`/usr/viewtouch/bin/vtpos path /usr/viewtouch/your.directory`
 
 All loadable .css files reside in /usr/viewtouch/css.
 
