@@ -39,7 +39,7 @@ Required development libraries are automatically installed with the above packag
 *	libxft-dev
 *	libxmu-dev
 *	libxpm-dev
-*	libzlib1g-dev
+*	zlib1g-dev
     
 A dedicated user (eg. 'viewtouch') is set up for the application who does not have admin privileges. This user is given a secure password and user is added to the sudoers file. This is helpful when remote access to the POS host occurs as this account can be used for SSH.  From an account with `sudo` privileges, or as root, create an initial directory structure for ViewTouch.  # is the root user prompt.  $ is viewtouch user prompt.
 
