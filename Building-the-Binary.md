@@ -45,25 +45,33 @@ A dedicated user (eg. 'viewtouch') is set up for the application who does not ha
 
 as root (or preface each command with sudo)
 
-    `useradd viewtouch`
-    `passwd viewtouch`
+`useradd viewtouch`
+
+`useradd viewtouch`
+
+`passwd viewtouch`
 
 add user viewtouch to the sudoers file
 
-    `usermod -aG sudo viewtouch`
+`usermod -aG sudo viewtouch`
 
 create ViewTouch directories
 
-    `mkdir /usr/viewtouch`
-    `chown -R viewtouch.viewtouch /usr/viewtouch`
-    `chmod -R o+rw /usr/viewtouch`
+`mkdir /usr/viewtouch`
+
+`chown -R viewtouch.viewtouch /usr/viewtouch`
+
+`chmod -R o+rw /usr/viewtouch`
 
 switch to user viewtouch.  Do not preface commands with sudo.
 
-    `su viewtouch`
-    `mkdir /usr/viewtouch/src`
-    `mkdir /usr/viewtouch/bin`
-    `mkdir /usr/viewtouch/dat`
+`su viewtouch`
+
+`mkdir /usr/viewtouch/src`
+
+`mkdir /usr/viewtouch/bin`
+
+`mkdir /usr/viewtouch/dat`
 
 When ViewTouch runs, directories: `/usr/viewtouch/css` and `/usr/viewtouch/graphics` are automatically created.
 
@@ -75,15 +83,23 @@ Build and install binaries as user viewtouch.
 
 Cloning the entire source tree
 
-    `cd /usr/viewtouch/src`
-    `git clone https://github.com/ViewTouch/viewtouch.git`
-    `cd viewtouch`
-    `mkdir build`
-    `cd build`
-    `cmake ..`
-    `make`
-    `ln -s /usr/viewtouch/dat/ dat`
-    `make install`
+`cd /usr/viewtouch/src`
+
+`git clone https://github.com/ViewTouch/viewtouch.git`
+
+`cd viewtouch`
+
+`mkdir build`
+
+`cd build`
+
+`cmake ..`
+
+`make`
+
+`ln -s /usr/viewtouch/dat/ dat`
+
+`make install`
 
 ## Subsequent Builds:
 Pulling files which have been changed since first cloning:
