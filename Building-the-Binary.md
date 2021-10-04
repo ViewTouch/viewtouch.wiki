@@ -9,13 +9,13 @@ On the Raspberry Pi users can issue root user commands by using the command pref
 ## Building:
 Required Packages
 
-*  `G++`  (G++-8, G++-9, G++-10) or Clang
+*  `G++` or Clang
 *  `xorg-dev`
 *  `xfonts-base`
 *  `libmotif-dev`
 *  `libfreetype6-dev`
-*  `libcurl4-gnutls-dev` _**(required May 16, 2021)**_
-*  `libcurlpp-dev`  _**(required May 16, 2021)**_
+*  `libcurl4-gnutls-dev`
+*  `libcurlpp-dev`
 *  `make`
 *  `cmake`
 *  `git`
@@ -42,8 +42,6 @@ Required development libraries are automatically installed with the above packag
 A dedicated user (eg. 'viewtouch') is set up for the application who does not have admin privileges. This user is given a secure password and user is added to the sudoers file. This is helpful when remote access to the POS host occurs as this account can be used for SSH.  From an account with `sudo` privileges, or as root, create an initial directory structure for ViewTouch.  # is the root user prompt.  $ is viewtouch user prompt.
 
 as root (or preface each command with sudo)
-
-`useradd viewtouch`
 
 `useradd viewtouch`
 
