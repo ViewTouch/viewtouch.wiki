@@ -2,11 +2,11 @@ The Network graph is at https://github.com/ViewTouch/viewtouch/network
 ***
 Building has been tested on on a Debian 10 (Buster) AMD64, Ubuntu 20.04 LTS AMD64 and Raspian ARM.  ViewTouch binary files are designed for both 32 bit and 64 bit systems.
 
-_**This build, as of October 3, 2021, has a couple of additions to the previous build !!!  It also removes the need for GTK3 dependencies in the loader.**_
-
-On the Raspberry Pi users can issue root user commands by using the command prefix`sudo`.  Users can switch to root user with the command `sudo su`.
+This latest (October 3, 2021) build removes the dependencies on GTK3 which had been added to the loader a few years ago.  The removal was done because we can't have dependencies on external packages in ViewTouch if there's no demonstrable benefit to their presence.  This build maintains the additions of [libcurl4-gnutls-dev and libcurlpp-dev](https://www.curlpp.org/) in May, 2021.  The entirety of credit and congratulations for this year's code improvements is awarded to to Reinhold G. !
 
 ## Building:
+Note: On the Raspberry Pi users can issue root user commands by using the command prefix`sudo`.  Users can switch to root user with the command `sudo su`.
+
 Required Packages
 
 *  `G++` or Clang
@@ -22,13 +22,7 @@ Required Packages
 *  `xwit`
 *  `tzdata` (date is Howard Hinnant's highly optimized date library. [date.h](https://github.com/HowardHinnant/date))
 
-This command installs all of the above components and required development libraries:
-
-as root (or prefaced with sudo)
-
-    `apt install g++ xorg-dev libmotif-dev libfreetype6-dev libcurl4-gnutls-dev libcurlpp-dev make cmake git xwit xfonts-base xfonts-75dpi xfonts-100dpi tzdata`
-
-Required development libraries are automatically installed with the above packages.
+The following development libraries are required and are automatically installed with the above packages.
 
 *	libX11-dev
 *	libfontconfig1-dev
@@ -39,35 +33,27 @@ Required development libraries are automatically installed with the above packag
 *	libxpm-dev
 *	zlib1g-dev
     
-A dedicated user (eg. 'viewtouch') is set up for the application who does not have admin privileges. This user is given a secure password and user is added to the sudoers file. This is helpful when remote access to the POS host occurs as this account can be used for SSH.  From an account with `sudo` privileges, or as root, create an initial directory structure for ViewTouch.  # is the root user prompt.  $ is viewtouch user prompt.
+A dedicated user (eg. 'viewtouch') who does not have admin privileges is added. User viewtouch is given a secure password and is added to the sudoers file. Adding user viewtouch is helpful when remote access to the POS host is established as this account can be used for SSH.
 
-as root (or preface each command with sudo)
+as root (or preface each command with sudo).   # is the root user prompt.  $ is viewtouch user prompt.
 
-`useradd viewtouch`
+#`useradd viewtouch`
 
-`passwd viewtouch`
+#`passwd viewtouch`
 
-add user viewtouch to the sudoers file
+#`usermod -aG sudo viewtouch` add user viewtouch to the sudoers file.
 
-`usermod -aG sudo viewtouch`
+From an account with `sudo` privileges, or as root, initialize the directory structure for ViewTouch binary and data files then assign ownership of the directory structure to user viewtouch and set permissions.
 
-create ViewTouch directories
+#`mkdir /usr/viewtouch`
 
-`mkdir /usr/viewtouch`
+#`chown -R viewtouch.viewtouch /usr/viewtouch`
 
-`chown -R viewtouch.viewtouch /usr/viewtouch`
+#`chmod -R o+rw /usr/viewtouch`
 
-`chmod -R o+rw /usr/viewtouch`
+#`su viewtouch` switch to user viewtouch
 
-switch to user viewtouch.  Do not preface commands with sudo.
-
-`su viewtouch`
-
-`mkdir /usr/viewtouch/src`
-
-`mkdir /usr/viewtouch/bin`
-
-`mkdir /usr/viewtouch/dat`
+$`cd /usr/viewtouch && mkdir src bin dat` Do not preface with sudo !
 
 When ViewTouch runs, directories: `/usr/viewtouch/css` and `/usr/viewtouch/graphics` are automatically created.
 
@@ -79,40 +65,46 @@ Build and install binaries as user viewtouch.
 
 Cloning the entire source tree
 
-`cd /usr/viewtouch/src`
+$`cd /usr/viewtouch/src`
 
-`git clone https://github.com/ViewTouch/viewtouch.git`
+$`git clone https://github.com/ViewTouch/viewtouch.git`
 
-`cd viewtouch`
+$`cd viewtouch`
 
-`mkdir build`
+$`mkdir build`
 
-`cd build`
+$`cd build`
 
-`cmake ..`
+$`cmake ..`
 
-`make`
+$`make`
 
-`ln -s /usr/viewtouch/dat/ dat`
+$`ln -s /usr/viewtouch/dat/ dat`
 
-`make install`
+$`make install`
+
+Download http://www.viewtouch.com/vt_data to /usr/viewtouch/bin
+
+`/usr/viewtouch/bin/runonce`  Run ViewTouch Point of Sale
 
 ## Subsequent Builds:
 Pulling files which have been changed since first cloning:
 
-`cd /usr/viewtouch/src`
+$`cd /usr/viewtouch/src`
 
-`git pull`
+$`git pull`
 
-`cd build`
+$`cd build`
 
-`cmake ..`
+$`cmake ..`
 
-`make`
+$`make`
 
-`make install`
+$`make install`
 
-Download http://www.viewtouch.com/vt_data to /usr/viewtouch/bin
+Download the ViewTouch 'System Pages' graphical file to the ViewTouch binary directory
+
+$`cd /usr/viewtouch/bin && curl -O http://www.viewtouch.com/vt_data`
 
 ### Note:
 
@@ -126,7 +118,9 @@ cmake .. regenerates the cmake files. Regeneration is necessary if a new file is
 
 ## ViewTouch user interface files
 
-There are two types of user interface (Ux) data files in ViewTouch.  The first type is `/usr/viewtouch/bin/vt_data`; it cannot be customized. vt_data contains all of the graphical 'pages' needed by and common to all users.  The second type is files residing in the default directory for restaurant filesets (i.e., all of the user interface pages unique to any restaurant), `/usr/viewtouch/dat`; minimally populated 'seed' versions of these files are created automatically on startup if they don't exist.  The specific data files in /usr/viewtouch/dat unique to a hospitality menu (Graphical User Interface)
+There are two types of user interface (Ux) data files in ViewTouch.  The first type is `/usr/viewtouch/bin/vt_data`; it cannot normally be customized without forking it.  A special fork of vt_data allows for hospitality customers to use ViewTouch to enter their food & beverage order instead of relying on hospitality employees to enter their food & beverage order, as has been customary in the past.  Contact Gene (gene@viewtouch.com) for access to this customized vt_data file.
+
+vt_data contains all of the graphical 'pages' needed by and common to all users.  The second type is files residing in the default directory for restaurant filesets (i.e., all of the user interface pages unique to any restaurant), `/usr/viewtouch/dat`; minimally populated 'seed' versions of these files are created automatically on startup if they don't exist.  The specific data files in /usr/viewtouch/dat unique to a hospitality menu (Graphical User Interface)
 
 *  menu.dat
 *  zone_db.dat
@@ -138,14 +132,11 @@ There are two types of user interface (Ux) data files in ViewTouch.  The first t
 *  locale.dat
 *  media.dat
 
-For debugging the following development library may be required
-	libcurl4-gnutls-dev
-
 Other important or useful files or packages, but not required:
 *  fonts-liberation
 *  fonts-liberation2
 
-## OK, you've downloaded and compiled the code. what next?
+## OK, you've downloaded and compiled the code. The program is running. What next?
 
 ViewTouch has internal documentation accessible from a 'Documentation' button in the upper right corner of Page One.
 
@@ -159,7 +150,7 @@ From its outset in 1986, ViewTouch point of sale was a unique type of computer s
 
 The software tools must be intuitive and simple, for each end user, customer, to learn and to use to complete the interface. The 'Starter' Pages mentioned above are the beginning of the journey to do this.
 
-One is in pretty good shape with these files - the application will run - but it will be incomplete until the all of the Table and Menu Pages have been created, and when these Pages are populated with Table Buttons and Menu Item Buttons.  The function and usefulness of Menu Item Buttons is enhanced by Modifier (Descriptor) buttons and Qualifier Buttons. The analogy of nouns, adjectives and adverbs applies to these Button types. As nouns are enhanced by adjectives and verbs are enhanced by adverbs, so too are menu items enhanced by modifiers and modifiers are enhanced by qualifiers.
+One is in pretty good shape with these files - the application will run - but it will be incomplete until the all of the Table and Menu Pages have been created by someone logging is as 'Editor' and using the 'Edit' operations to create these Pages, populating them with Table Buttons and Menu Item Buttons.  The function and usefulness of Menu Item Buttons is enhanced by assigning them a sub-category as Modifier (Descriptor) buttons and Qualifier Buttons. The analogy of nouns, adjectives and adverbs applies to the assignment of identification as various Button types. As nouns are enhanced by adjectives and verbs are enhanced by adverbs, so too are menu items enhanced by modifiers and modifiers are enhanced by qualifiers.  The ViewTouch interface is designed to allow ViewTouch Pages and Buttons to mirror the structure of human language.  This design makes it possible for the ViewTouch interface to be intuitive to the point where it can be used with little or no training.
 
 The process of traversing ViewTouch Pages and selecting Buttons on Pages is a serial process which is quite similar to moving within a hierarchy of higher and lower levels. It is largely automatic but it is also somewhat, and crucially, dependent upon how the Menu Pages and Buttons are built. This is covered in the program's internal documentation.
 
