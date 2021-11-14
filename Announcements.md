@@ -6,7 +6,7 @@ The arrangements with [ChipSee](https://chipsee.com/) allow us to offer a custom
 
 A second display can be attached so that prep personnel can see what upcoming orders look like as they are being entered into the PoS.  When more than one ViewTouch PoS computer is in use only one of them actually runs the program and manages data in storage.  Successive ViewTouch PoS computers receive a graphical touchscreen session transparently over the network from the computer running the ViewTouch program.  There is no real-world limit to the number of ViewTouch PoS computers in a network.
 
-The ViewTouch PoS computer is only available from ViewTouch; it's priced at $399, plus shipping.  Shipping time is via FedEx and is one week.  ViewTouch software and 24/7 support is $49 monthly.  
+The ViewTouch PoS computer is only available from ViewTouch; it's priced at approximately $400, plus $100 FedEx shipping from Bejing, a nominal local bank wire fee and a $30 international bank fee.  Shipping time is via FedEx and is one week.  ViewTouch software and 24/7 support is $49 monthly.  
 
 ## September, 2021 - ViewTouch can now be used by hospitality customers to enter their food and beverages !
 
