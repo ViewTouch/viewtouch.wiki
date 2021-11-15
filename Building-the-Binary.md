@@ -100,6 +100,8 @@ $`cmake ..`
 
 $`make`
 
+make coffee or tea.  Yes, really.
+
 $`make install`
 
 Download the ViewTouch 'System Pages' graphical file to the ViewTouch binary directory
