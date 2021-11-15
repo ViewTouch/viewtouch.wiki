@@ -14,8 +14,8 @@ Required Packages
 *  `xfonts-base`
 *  `libmotif-dev`
 *  `libfreetype6-dev`
-*  `libcurl4-gnutls-dev`
 *  `libcurlpp-dev`
+*  `libcurl4-gnutls-dev` 
 *  `make`
 *  `cmake`
 *  `git`
