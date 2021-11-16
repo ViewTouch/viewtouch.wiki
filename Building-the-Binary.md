@@ -108,6 +108,12 @@ Download the ViewTouch 'System Pages' graphical file to the ViewTouch binary dir
 
 $`cd /usr/viewtouch/bin && curl -O http://www.viewtouch.com/vt_data`
 
+Run ViewTouch with this command
+
+/usr/viewtouch/bin/runonce
+
+the default logon for user Editor is 123456789.  You can change this > Hello Editor (Manager's Gateway) > Configuration, Editor's Password.
+
 ### Note:
 
 cmake .., make, and make install commands are entered from the ~/viewtouch/build directory.
