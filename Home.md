@@ -2,7 +2,7 @@ Welcome to the ViewTouch wiki!
 
 Topics at right  >>>
 
-Important GitHub GUI tip > Click on those three dots at right, then select 'Insights', then select 'Network Graph'.
+Important GitHub GUI tip > Click on those three dots at right, then select 'Insights', then select 'Network'.
 
 ***
 
@@ -16,5 +16,7 @@ The [Raspberry Pi image used in the ViewTouch Chipsee computer is available for 
 There is an icon (a blue sphere) on the ViewTouch RPi desktop which runs a bash script, pull.sh to download, compile, link and install the most recent source code which is available at Github.
 
 ViewTouch makes extensive use of the network transparency of the X Window System to drive multiple 'remote' graphical input displays by leverages the secure (i.e., SSH) remote display capabilities of 'X'.  The Raspberry Pi Zero W adequately drives a touchscreen as remote graphical terminals.
+
+The default logon ID for Editor is '123456789'.  This logon ID can be changed.
 
 Restaurateurs wishing training and 24/7 support should contact Gene through the information at http://www.viewtouch.com/contact.html
