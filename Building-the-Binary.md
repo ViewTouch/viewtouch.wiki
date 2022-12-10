@@ -1,11 +1,13 @@
 The Network graph is at https://github.com/ViewTouch/viewtouch/network
 ***
-Building has been tested on on a Debian 10 (Buster) AMD64, Ubuntu 20.04 LTS AMD64 and Raspian ARM.  ViewTouch binary files are designed for both 32 bit and 64 bit systems.
+Building has been tested on on a Debian 11 (Buster) AMD64, Ubuntu, AMD64 and Raspian OS.  ViewTouch binary files are designed for both 32 bit and 64 bit systems.
 
-This latest (October 3, 2021) build removes the dependencies on GTK3 which had been added to the loader a few years ago.  The removal was done because we can't have dependencies on external packages in ViewTouch if there's no demonstrable benefit to their presence.  This build maintains the additions of [libcurl4-gnutls-dev and libcurlpp-dev](https://www.curlpp.org/) in May, 2021.  The entirety of credit and congratulations for this year's code improvements is awarded to to Reinhold G. !
+This latest build removes the loader's dependencies on GTK3.  This build maintains the additions of [libcurl4-gnutls-dev and libcurlpp-dev](https://www.curlpp.org/) in May, 2021.  The entirety of credit and congratulations for the most recent code improvements is awarded to to Reinhold G. !
 
 ## Building:
-Note: On the Raspberry Pi users can issue root user commands by using the command prefix`sudo`.  Users can switch to root user with the command `sudo su`.
+Note: Adding the packages to your Debian or Raspberry Pi OS required for installing ViewTouch is most easily done by opening a terminal such as XFCE4-term and using the apt package maintenance program; apt is the high level command line interface for Debian package management.  Apt is designed to handle package relationships and dependency subsets.  _**Apt is run by user root**_; root user commands can be entered by by prefixing commands with `sudo`.  Commonly, users switch to root user with the command `sudo su`and using the exit command when a user no longer wants to be 'root'.
+
+# is the root user prompt.  $ is the user prompt; the user is viewtouch.
 
 Required Packages
 
@@ -20,9 +22,9 @@ Required Packages
 *  `cmake`
 *  `git`
 *  `xwit`
-*  `tzdata` (date is Howard Hinnant's highly optimized date library. [date.h](https://github.com/HowardHinnant/date))
+*  `tzdata` ([date.h](https://github.com/HowardHinnant/date) is Howard Hinnant's highly optimized date library.)
 
-The following development libraries are required and are automatically installed with the above packages.
+The following development libraries are required; apt automatically installs them with the above packages.
 
 *	libX11-dev
 *	libfontconfig1-dev
@@ -33,17 +35,17 @@ The following development libraries are required and are automatically installed
 *	libxpm-dev
 *	zlib1g-dev
     
-A dedicated user (eg. 'viewtouch') who does not have admin privileges is added. User viewtouch is given a secure password and is added to the sudoers file. Adding user viewtouch is helpful when remote access to the POS host is established as this account can be used for SSH.
-
-as root (or preface each command with sudo).   # is the root user prompt.  $ is viewtouch user prompt.
+A dedicated user, viewtouch is added and given a password.  User viewtouch is necessary for remote access; SSH protocol (aka, the Secure Shell) is how remote ViewTouch display sessions are attached to the ViewTouch Client Application on the host CPU.
 
 #`useradd viewtouch`
 
 #`passwd viewtouch`
 
-#`usermod -aG sudo viewtouch` add user viewtouch to the sudoers file.
+_**add user viewtouch to the sudoers file.**_
 
-From an account with `sudo` privileges, or as root, initialize the directory structure for ViewTouch binary and data files then assign ownership of the directory structure to user viewtouch and set permissions.
+#`usermod -aG sudo viewtouch`
+
+As root, initialize the directory structure for ViewTouch binary and data files then assign ownership of the directory structure to user viewtouch and set permissions.
 
 #`mkdir /usr/viewtouch`
 
@@ -51,21 +53,23 @@ From an account with `sudo` privileges, or as root, initialize the directory str
 
 #`chmod -R o+rw /usr/viewtouch`
 
-#`su viewtouch` switch to user viewtouch
+_**switch to user viewtouch**_
 
-$`cd /usr/viewtouch && mkdir src bin dat` Do not preface with sudo !
+#`su viewtouch`
 
-When ViewTouch runs, directories: `/usr/viewtouch/css` and `/usr/viewtouch/graphics` are automatically created.
+When ViewTouch runs, directories: `/usr/viewtouch/css` and `/usr/viewtouch/graphics` are automatically created.  It may seem tempting to set the `/usr/viewtouch` directory as the viewtouch user's home directory but is inadvisable as it may be necessary to delete and recreate it.
 
-It may seem tempting to set the `/usr/viewtouch` directory as the viewtouch user's home directory but is inadvisable as it may be necessary to delete and recreate it.
+**Note: the following commands are issued as user viewtouch, not as root !!**
 
-## The Initial Build
+##Prepare for the Initial Build
 
-Build and install binaries as user viewtouch.
-
-Cloning the entire source tree
+$`cd /usr/viewtouch && mkdir src bin dat`
 
 $`cd /usr/viewtouch/src`
+
+## The Initial Build and Installation of binaries
+
+Cloning the entire source tree
 
 $`git clone https://github.com/ViewTouch/viewtouch.git`
 
@@ -112,7 +116,9 @@ Run ViewTouch with this command
 
 /usr/viewtouch/bin/runonce
 
-the default logon for user Editor is 123456789.  You can change this > Hello Editor (Manager's Gateway) > Configuration, Editor's Password.
+the default logon for user Editor is 123456789, or 42.  You can change this by selecting > Hello Editor (Manager's Gateway) > Configuration, Editor's Password.
+
+ViewTouch Point of Sale has extensive documentation and 'how-to' tips inside of the program.  
 
 ### Note:
 
