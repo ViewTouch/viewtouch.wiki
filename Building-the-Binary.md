@@ -104,15 +104,9 @@ $`cmake ..`
 
 $`make`
 
-make coffee or tea.  Yes, really.
-
 $`make install`
 
-Download the ViewTouch 'System Pages' graphical file to the ViewTouch binary directory
-
-$`cd /usr/viewtouch/bin && curl -O http://www.viewtouch.com/vt_data`
-
-Run ViewTouch with this command
+Run ViewTouch
 
 /usr/viewtouch/bin/runonce
 
@@ -122,13 +116,11 @@ ViewTouch Point of Sale has extensive documentation and 'how-to' tips inside of 
 
 ### Note:
 
-cmake .., make, and make install commands are entered from the ~/viewtouch/build directory.
-
 Make uses the -j argument to speed its completion by launching jobs in all available processor cores.  Without the -j argument make uses one processor core.  To use all available cores on small project such as ViewTouch, one can use make -j, instructing make to launch an unlimited number of jobs.  To specify (i.e., limit) the number of jobs make can launch, use -j(n) where n is the number of processor cores.  The number of CPU processor cores is displayed with the nproc --all command.
 
 If necessary to do a make clean in cmake, remove viewtouch/build/CMakeCache.txt 
 
-cmake .. regenerates the cmake files. Regeneration is necessary if a new file is added to source folder that is selected by *.cc, for example.  While not a "clean" per se, the cmake files are 'cleaned' by regenerating the caches.
+'cmake ..' regenerates the cmake files. Regeneration is necessary if a new file is added to source folder that is selected by *.cc, for example.  While not a "clean" per se, the cmake files are 'cleaned' by regenerating the caches.
 
 ## ViewTouch user interface files
 
