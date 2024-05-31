@@ -49,7 +49,7 @@ As root, initialize the directory structure for ViewTouch binary and data files 
 
 #`mkdir /usr/viewtouch`
 
-#`chown -R viewtouch.viewtouch /usr/viewtouch`
+#`chown -R viewtouch:viewtouch /usr/viewtouch`
 
 #`chmod -R o+rw /usr/viewtouch`
 
@@ -87,7 +87,7 @@ $`ln -s /usr/viewtouch/dat/ dat`
 
 $`make install`
 
-Download http://www.viewtouch.com/vt_data to /usr/viewtouch/bin
+$`wget https://www.viewtouch.com/vt_data -P /usr/viewtouch/bin`
 
 `/usr/viewtouch/bin/runonce`  Run ViewTouch Point of Sale
 
