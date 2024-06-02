@@ -65,7 +65,7 @@ When ViewTouch runs, directories: `/usr/viewtouch/css` and `/usr/viewtouch/graph
 
 $`cd /usr/viewtouch && mkdir src bin dat`
 
-$`cd /usr/viewtouch/src`
+$`cd src`
 
 ## The Initial Build and Installation of binaries
 
