@@ -108,7 +108,7 @@ $`make install`
 
 Run ViewTouch
 
-/usr/viewtouch/bin/runonce
+/usr/viewtouch/bin/vtpos
 
 the default logon for user Editor is 123456789, or 42.  You can change this by selecting > Hello Editor (Manager's Gateway) > Configuration, Editor's Password.
 
