@@ -89,6 +89,8 @@ $`make install`
 
 $`wget -P /usr/viewtouch/bin https://www.viewtouch.com/vt_data`
 
+(use the up arrow to reload the command but change the filenames)
+
 $`wget -P /usr/viewtouch/dat https://www.viewtouch.com/tables.dat`
 
 $`wget -P /usr/viewtouch/dat https://www.viewtouch.com/menu.dat`
