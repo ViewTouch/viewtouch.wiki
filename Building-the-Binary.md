@@ -89,7 +89,7 @@ $`make install`
 
 $`wget -P /usr/viewtouch/bin https://www.viewtouch.com/vt_data`
 
-(use the up arrow to reload the command but change the filenames)
+(up arrow for the previous wget command, and change the filename)
 
 $`wget -P /usr/viewtouch/dat https://www.viewtouch.com/tables.dat`
 
