@@ -1,6 +1,6 @@
 The Network graph is at https://github.com/ViewTouch/viewtouch/network
 ***
-Building has been tested on on a Debian 11 (Buster) AMD64, Ubuntu, AMD64 and Raspian OS.  ViewTouch binary files are designed for both 32 bit and 64 bit systems.
+Building has been tested on Debian 12 (Bookworm) AMD64, Ubuntu, AMD64 and Raspian OS (May 2025).  ViewTouch binary files are designed for both 32 bit and 64 bit systems.
 
 This latest build removes the loader's dependencies on GTK3.  This build maintains the additions of [libcurl4-gnutls-dev and libcurlpp-dev](https://www.curlpp.org/) in May, 2021.  The entirety of credit and congratulations for the most recent code improvements is awarded to to Reinhold G. !
 
