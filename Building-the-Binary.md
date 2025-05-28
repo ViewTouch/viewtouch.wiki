@@ -9,7 +9,7 @@ Note: Adding the packages to your Debian or Raspberry Pi OS required for install
 
 # is the root user prompt.  $ is the user prompt; the user is viewtouch.
 
-Required Packages
+Required Packages. Install as root.
 
 *  `G++` or Clang
 *  `xorg-dev`
@@ -55,7 +55,7 @@ As root, initialize the directory structure for ViewTouch binary and data files 
 
 _**switch to user viewtouch**_
 
-#`su viewtouch`
+#`exit`
 
 When ViewTouch runs, directories: `/usr/viewtouch/css` and `/usr/viewtouch/graphics` are automatically created.  It may seem tempting to set the `/usr/viewtouch` directory as the viewtouch user's home directory but is inadvisable as it may be necessary to delete and recreate it.
 
@@ -87,7 +87,10 @@ $`ln -s /usr/viewtouch/dat/ dat`
 
 $`make install`
 
-$`wget https://www.viewtouch.com/vt_data -P /usr/viewtouch/bin`
+$`wget -P /usr/viewtouch/bin https://www.viewtouch.com/vt_data`
+$`wget -P /usr/viewtouch/dat https://www.viewtouch.com/tables.dat`
+$`wget -P /usr/viewtouch/dat https://www.viewtouch.com/menu.dat`
+$`wget -P /usr/viewtouch/dat https://www.viewtouch.com/zone_db.dat`
 
 `/usr/viewtouch/bin/runonce`  Run ViewTouch Point of Sale
 
