@@ -88,8 +88,11 @@ $`ln -s /usr/viewtouch/dat/ dat`
 $`make install`
 
 $`wget -P /usr/viewtouch/bin https://www.viewtouch.com/vt_data`
+
 $`wget -P /usr/viewtouch/dat https://www.viewtouch.com/tables.dat`
+
 $`wget -P /usr/viewtouch/dat https://www.viewtouch.com/menu.dat`
+
 $`wget -P /usr/viewtouch/dat https://www.viewtouch.com/zone_db.dat`
 
 `/usr/viewtouch/bin/runonce`  Run ViewTouch Point of Sale
