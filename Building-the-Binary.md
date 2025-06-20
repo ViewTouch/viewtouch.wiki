@@ -97,6 +97,8 @@ $`wget -P /usr/viewtouch/dat https://www.viewtouch.com/menu.dat`
 
 $`wget -P /usr/viewtouch/dat https://www.viewtouch.com/zone_db.dat`
 
+$`wget -P /usr/viewtouch/dat https://www.viewtouch.com/vt_data`
+
 `/usr/viewtouch/bin/runonce`  Run ViewTouch Point of Sale
 
 ## Subsequent Builds:
