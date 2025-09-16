@@ -1,0 +1,3 @@
+The year 2025 marks the launching of a dramatic new era at ViewTouch - the era of AI empowered v.  Spearheaded by the efforts of Ariel Brambila Pelayo, it can be seen that AI has made possible advancements in the development of ViewTouch and in its usefulness for restaurateurs worldwide.
+
+I wish to invite developers who would like to learn the advantages of AI empowered code development to join the ViewTouch team, and to use this new wiki page as a forum to share experiences and techniques from their involvement in ViewTouch code analysis, debugging, refactoring and feature enhancement.
