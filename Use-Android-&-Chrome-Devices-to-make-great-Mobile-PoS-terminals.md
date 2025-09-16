@@ -14,6 +14,6 @@ Open ViewTouch. Sign in as a user with permission to add or remove POS terminals
 
 Now select "Change View". Make sure the newly added Display is selected, and select the toggle (a toggle is an off/on switch) labeled "Turn Display On/Off". The device should first show 'Connecting' in Blue text, followed by 'On' in Green text, then the remote device's display should be displaying ViewTouch's login screen.
 
-As of June, 2016, the best Android tablet for food and beverage preparation areas, kitchens and bars, is the [18" Samsung Galaxy View sm-670](http://www.samsung.com/us/mobile/galaxy-tab/SM-T670NZKAXAR). Tablets of all sizes which are VESA mounting ready are available from many suppliers at [Alibaba](https://www.alibaba.com/showroom/android-tablet-with-vesa-mounting.html). There's a great selection of [VESA tablet mounting options](http://www.bhphotovideo.com/c/buy/tablet-wall-vesa-mounts/ci/24425/N/3711840790) at B&H.
+There's a great selection of [VESA tablet mounting options](http://www.bhphotovideo.com/c/buy/tablet-wall-vesa-mounts/ci/24425/N/3711840790) at B&H.
 
 If you're going to have kitchen printers then you select the toggle, 'Displays & Receipt Printers' to switch it to 'Kitchen, Bar, Expediting & Report Printers', where you can add such printers. Printer Name is human readable and Printer Queue Name must exactly match the CUPS Queue Name.  Good name choice here are 'Hot Line', 'Cold Line', Grill, and so forth.
