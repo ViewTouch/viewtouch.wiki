@@ -1,8 +1,6 @@
 #aka X
 
-Anyone familiar with The X Window System, also known as X, will find ViewTouch quite recognizable, but anyone not familiar with X will find themselves at the beginning of a learning curve.  There are many sites on the Web which explain what X is but in a simple sentence X can be described as a remote graphical display/input protocol which allows remote sessions of applications to be served up to users who are running the remote graphical display/input software - the X Server. X began at M.I.T. in 1984 so it's very mature and its use is widespread. X remains under continuing development after more than 30 years of growth and enhancement.
-
-This portion of the ViewTouch Wiki doesn't attempt to explain what X is or how it works but instead merely explains an aspect of the location of X files for the benefit of anyone attempting to build ViewTouch binaries on various Linux distributions.
+Anyone familiar with The X Window System, also known as X, will find ViewTouch quite recognizable, but anyone not familiar with X will find themselves at the beginning of a learning curve.  There are many sites on the Web which explain what X is but in a simple sentence X can be described as a remote graphical display/input protocol which allows remote sessions of applications to be served up to users who are running the remote graphical display/input software - the X Server. X began at M.I.T. in 1984 so it's very mature and its use is widespread. X remains under continuing development after decades of growth and enhancement.
 
 # Locations of X binary and library files
 
