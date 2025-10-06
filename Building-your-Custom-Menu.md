@@ -5,14 +5,21 @@ Every menu must have a Table Page, an Index Page, a Menu Page and a Modifier/Scr
 
 Every page must have Buttons.  Typically these are _**Menu Item Buttons**_ - placed on _**Menu Item Pages**_ and on _**Scripted Pages**_.  There are also _**Qualifier Buttons**_, explained in detail below.
 
-A _**Menu Item Button**_ can be one of six
-* **Item Types**:
-> 1. A _Normal Item Type_ might be: Hamburger, Macaroni & Cheese, Spaghetti, Pepsi, Cheesecake
+A _**Menu Type**_ can be one of six
+* **Menu Types**:
+> 1. A _Menu Item Type_ might be: Hamburger, Macaroni & Cheese, Spaghetti, Pepsi, Cheesecake
+> 1. A _Substitute Item Type_ might be any food or drink which can be served either as a _Normal_ or as a _Modifier Item Type_: English Muffin, Polish Sausage or, typically in a bar, Premium/Top Shelf liquor which makes possible a surcharge when Premium/Top Shelf liquor is used in a cocktail instead of the inexpensive, default liquor in 'The Well'.
 > 1. A _Modifier Item Type_ might be: Italian Dressing, Mustard, Cheddar, Well Done.  
 > 1. A _Non-Tracking Modifier_ might be: Salt, Pepper, Water, Napkin.
-> 1. A _Substitute Item Type_ might be any food or drink which can be served either as a _Normal_ or as a _Modifier Item Type_: English Muffin, Polish Sausage or, typically in a bar, Premium/Top Shelf liquor which makes possible a surcharge when Premium/Top Shelf liquor is used in a cocktail instead of the inexpensive, default liquor in 'The Well'.
-> 1. A _By the Pound Item Type_ might be any food or drink which is sold and priced by its weight.
+> 1. A _By the Pound Item Type_ might be any food or drink which is sold and priced by its weight: Deli Meat, Deli Salad
 > 1. A _Admission Item Type_ might be anything of a limited nature which is sold at a fixed price: a seat in a theater or a pool table.
+
+A _**Button Type**_ can be one of three typical
+* **Button Types**:
+> 1. A _Menu Item_ might be: Hamburger, Macaroni & Cheese, Spaghetti, Pepsi, Cheesecake
+> 1. A _Qualifier_ might be: No, Sub, On Side, Lite, Only, Extra, Double, Dry, Plain, Toast, UnToast, Crisp, Soft, Hard, Grill, < Left, Right >, Whole, Cut/2, Cut/3, Cut
+> 1. A _Table_ might be: 1, 2, 3, A, B, C, P1 (Patio)
+
 
 Henceforth, _Normal Item Type Buttons_ are referred to as 'Menu Items',  _Modifier Item Type Buttons_ are referred to as 'Modifiers'.  One may properly think of Menu Items as Nouns and of Modifiers as Adjectives.  _**Qualifier Buttons**_ are referred to as 'Qualifiers' and can be thought of as Adverbs.
 
