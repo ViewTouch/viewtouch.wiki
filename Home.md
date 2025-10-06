@@ -7,7 +7,7 @@ Important GitHub GUI tip > Click on those three dots at right, then select 'Insi
 ***
 
 
-In 1986 ViewTouch® was the world's first, original restaurant point of sale (PoS) solution on the Atari ST.  ViewTouch is currently based on [Debian](https://www.debian.org/) Linux and [The X Window System](https://x.org/wiki/). ViewTouch runs on the various and very popular [Raspberry Pi computers](https://www.raspberrypi.org/).  The official ViewTouch computer is the [ViewTouch/Chipsee all-in-one Raspberry Pi touchscreen computer](https://chipsee.com/product/aio-cm4-156/).
+In 1986 ViewTouch® was the world's first, original restaurant point of sale (PoS) solution on the Atari ST.  ViewTouch is currently based on [Debian](https://www.debian.org/) Linux and [The X Window System](https://x.org/wiki/). ViewTouch runs on the various and very popular [Raspberry Pi computers](https://www.raspberrypi.org/).  The official ViewTouch computer is the [ViewTouch/Chipsee all-in-one Raspberry Pi touchscreen computer](https://chipsee.com/product/ppc-cm5-156/).
 
 ViewTouch is a Point of Sale Window Manager for Linux with an integrated Graphical Toolkit so anyone can build a touchscreen interface (i.e., a complete hospitality point of sale and workgroup solution) with one's own unique menu and table layout.  Standard graphical resolution is Full High Definition (1920x1080).  The unique nature of point of sale software is that the user interface is unique for each user and can therefore only be completed by the end user.  This task is achieved by users and the integrated Graphical Toolkit. In ViewTouch, we invoke the Toolkit by logging in as user 'Editor' and toggling 'Edit Mode' with the F1 key.
 
