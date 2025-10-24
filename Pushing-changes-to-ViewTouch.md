@@ -1,38 +1,160 @@
-# Pushing ViewTouch Code Changes To GitHub
+# 🚀 Pushing ViewTouch Code Changes to GitHub
 
-A simple git tutorial for getting started:
-	http://rogerdudler.github.io/git-guide/   
-A more detailed understanding of git: 
-	https://git-scm.com/book/en/v2  
-Jack's favorite:
-	https://nuclearsquid.com/writings/git-tricks-tips-workflows/  
+## 📚 Git Learning Resources
 
-The following assumes one already has a local cloned repository and has made a source file modification.  
-.gitignore tells git to ignore the /build and /dat directories when pushing changes to GitHub. More about gitignore at https://help.github.com/articles/ignoring-files/  
+### 🏃‍♂️ Quick Start
+[A simple git tutorial for getting started](http://rogerdudler.github.io/git-guide/)
 
-git status -- lists changed source files and offers clues about what to do next  
-git diff -- shows code changes (optional)  
-git add (name) ... -- stage changed source files for committing  
+### 📖 In-Depth Understanding
+[A more detailed understanding of git](https://git-scm.com/book/en/v2)
 
-To undo staged (added) files:
-'git reset HEAD <file>...'   to unstage
-or  ``
-`git stash`  
-`git stash pop`  
+### 🎯 Jack's Favorite
+[Git tricks, tips & workflows](https://nuclearsquid.com/writings/git-tricks-tips-workflows/)
 
-`git commit` -- commit staged files
-	this opens the text editor to allow entry of a ‘message’ explaining the new code.  
-`git commit -m 'your message'` is an alternative to using a text editor.
+---
 
-Now you've updated your local copy (the "master" branch if you haven't forked new branches).  
-`git push`  
-		username:  
-		password:  
+## 📋 Prerequisites
 
-`git push origin master` -- updates your branch on the github server ("origin")  
-`git push main master` -- updates the main branch on the github server ("main") 
+This guide assumes you have:
+- ✅ A local cloned ViewTouch repository
+- ✅ Made source file modifications
+- 📝 `.gitignore` configured to ignore `/build` and `/dat` directories
 
-`git stash` is a pull that preserves any changes one has made but not yet pushed  
+> **Note:** Learn more about `.gitignore` at [GitHub's ignoring files guide](https://help.github.com/articles/ignoring-files/)
 
-Review the differences between origin and master  
-`git log HEAD..origin/master`
+---
+
+## 🔄 Step-by-Step Git Workflow
+
+### 1. 📊 Check Status
+```bash
+git status
+```
+**Purpose:** Lists changed source files and provides guidance on next steps
+
+### 2. 🔍 Review Changes (Optional)
+```bash
+git diff
+```
+**Purpose:** Shows detailed code changes before committing
+
+### 3. ➕ Stage Files for Commit
+```bash
+git add <filename>
+# Or add multiple files:
+git add file1.cc file2.hh
+# Or add all changes:
+git add .
+```
+**Purpose:** Stage changed source files for committing
+
+---
+
+## ↩️ Unstaging Files
+
+### Option A: Reset Specific Files
+```bash
+git reset HEAD <filename>
+```
+**Purpose:** Unstage specific files while keeping changes
+
+### Option B: Stash All Changes
+```bash
+git stash
+```
+**Purpose:** Temporarily save all changes (can restore later with `git stash pop`)
+
+---
+
+## 💾 Committing Changes
+
+### Method 1: Interactive Commit
+```bash
+git commit
+```
+**Opens text editor** for entering commit message explaining the changes
+
+### Method 2: One-Line Commit
+```bash
+git commit -m 'Your descriptive commit message'
+```
+**Direct commit** with message (preferred for simple changes)
+
+---
+
+## 📤 Pushing to GitHub
+
+### Update Local Repository
+You've now updated your **local copy** (typically the "master" branch).
+
+### Push to Remote
+```bash
+git push
+```
+**Prompts for:**
+- Username
+- Password (or personal access token)
+
+### Specific Push Commands
+```bash
+# Push to origin's master branch
+git push origin master
+
+# Push to main branch on GitHub
+git push origin main
+```
+
+---
+
+## 🎒 Stashing Changes
+
+```bash
+git stash
+```
+**Purpose:** 
+- Temporarily saves uncommitted changes
+- Allows clean `git pull` operations
+- Preserves work not yet ready to push
+
+**Restore stashed changes:**
+```bash
+git stash pop
+```
+
+---
+
+## 🔍 Reviewing Differences
+
+### Compare Local vs Remote
+```bash
+git log HEAD..origin/master
+```
+**Purpose:** Review differences between your local HEAD and the remote origin/master branch
+
+---
+
+## 📝 Best Practices for ViewTouch
+
+### 💬 Commit Messages
+- **Be descriptive** about what changed and why
+- **Reference issue numbers** if applicable (e.g., "Fix #123: Resolve memory leak in order processing")
+- **Keep first line under 50 characters**
+
+### 🌿 Branch Management
+- **Work in feature branches** for significant changes
+- **Merge to master/main** only after testing
+- **Use descriptive branch names** (e.g., `feature/kitchen-video-display`, `bugfix/printer-timeout`)
+
+### 🔄 Staying Updated
+- **Pull regularly** to stay current with upstream changes
+- **Resolve conflicts** locally before pushing
+- **Test builds** after pulling changes
+
+### 🐛 Before Pushing
+- ✅ **Build successfully** (`make`)
+- ✅ **Test functionality** 
+- ✅ **Run any existing tests**
+- ✅ **Check for linting errors**
+- ✅ **Review changes** with `git diff`
+
+This workflow ensures **clean, well-documented contributions** to the ViewTouch codebase while maintaining code quality and collaboration standards.
