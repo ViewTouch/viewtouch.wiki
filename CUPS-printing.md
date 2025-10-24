@@ -1,29 +1,127 @@
-**CUPS.org   Home   Administration   Classes   Help Jobs   Printers**
+# 🖨️ CUPS Printing in ViewTouch
 
-CUPS is the program which manages ViewTouch Printer operations.
+**CUPS.org | Home | Administration | Classes | Help | Jobs | Printers**
 
-Bixolon is the preferred and recommended brand for ViewTouch Point of Sale Printing.
+---
 
-PPD files for Bixolon printers are included in [the ViewTouch image file for the Raspberry Pi](http://www.viewtouch.com/RPi.viewtouch.img.zst). PPD files have been downloaded from [Bixolon's web site](http://www.bixolon.com/html/en/download/download_list.xhtml?all_yn=Y;) and installed on the image.
+## 📋 Overview
+**CUPS** (Common UNIX Printing System) is the program that manages ViewTouch printer operations.
 
-The best way to add Bixolon POS printers to a ViewTouch site is to make use of the Print Settings Icon which is available on the ViewTouch desktop.  Instructions for adding a printer using the Print Settings program can be found [here](https://www.viewtouch.com/installprinter.alt.html). When printers are added to a ViewTouch site, each printer is given a name using simple names as: receipt, kitchen, bar, receipt1, kitchen1, bar1, etc. An alternate, optional method for adding printers is to use the CUPS browser interface following [these instructions](https://www.viewtouch.com/installprinter.html). In a browser, under 'Administration' select 'Add Printers'.  The important thing when adding printers is to pay attention to the 'Name' field, also known as the 'Queue Name'.  This alternate method of using the browser to add or manage printers begins with setting the browser URL to localhost:631.
+**Bixolon** is the preferred and recommended brand for ViewTouch Point of Sale printing.
 
-If you are not using the ViewTouch image you must install the Bixolon PPD files yourself, else you must use the printer's raw printing capabilities.  Download Bixolon PPD driver files for your printers from http://www.bixolon.com/html/en/download/download_list.xhtml?all_yn=Y;
+---
 
-Note ! If CUPS print test works but ViewTouch print test doesn't work, it is necessary to download and install the cups-bsd file.  Use Synaptic Icon on the ViewTouch Blue Marble Desktop to do this.
+## 📦 PPD Files & Setup
 
-ViewTouch needs to know the 'Name' of any printers you have added. If you have tested your printers in the Print Settings or CUPS program and if ViewTouch knows the name(s) of your printer(s) then everything will work as it should. [This is the page](http://www.viewtouch.com/configure_display.html) in ViewTouch where the Name(s), also known as the **Printer Queue Name** of your printer(s) can be entered. Important: Receipt printer names are located in the definition of the terminal they are associated with. Remote Printers on Remote Displays and in food and beverage prep site locations are attached to the network and are not associated with any specific terminal and are therefore defined independently of any terminal.
+### 🖼️ ViewTouch Image
+PPD files for Bixolon printers are included in [the ViewTouch image file for the Raspberry Pi](http://www.viewtouch.com/RPi.viewtouch.img.zst).
 
-If you are located remotely to the ViewTouch PoS printer then you can still access the CUPS interface and do most everything as a local user can.  The ssh command with a port redirection argument makes it a simple matter to monitor and administer the Point of Sale printers at locations which are remote to you. The ssh command for this is `ssh -L 6310:localhost:631 ipaddress`.  After you have established your ssh connection, set your local browser URL to localhost:6310.
+- PPD files downloaded from [Bixolon's website](http://www.bixolon.com/html/en/download/download_list.xhtml?all_yn=Y)
+- Pre-installed on the ViewTouch image
 
-The link which allows ViewTouch to access the capabilities of CUPS (the Common UNIX Printing System) is the Name for a printer.
+### 🛠️ Adding Printers (Recommended Method)
+The best way to add Bixolon POS printers is using the **Print Settings Icon** on the ViewTouch desktop.
 
-A printer can be given multiple roles or tasks in ViewTouch by simply giving the printer more than one Name!  For example, a printer can be used as both a receipt printer and as a kitchen printer if it has two Names: receipt and kitchen.  CUPS manages the printer's physical properties and the printer interfaces.  ViewTouch manages the type of PoS task which the printer is assigned to do.
+**Instructions:** [Adding a printer using Print Settings](https://www.viewtouch.com/installprinter.alt.html)
 
-Cash Drawers (1 or 2) are connected to 6-pin RG-11 ports on Bixolon printers. Bixolon printers typically have interfaces for RG-11 cash drawer ports, RJ_45 (ethernet) ports, WiFi, USB and BlueTooth. The most commonly used Bixolon printer for receipts ships with a default DHCP address.
+When adding printers, use simple names:
+- `receipt`, `kitchen`, `bar`
+- `receipt1`, `kitchen1`, `bar1`, etc.
 
-Bixolon printers will divulge their IP address when a pin is entered into the pin hole adjacent to the Ethernet Interface on the rear of the printer IF the printer is connected to the network.
+### 🌐 Alternative Method: CUPS Browser Interface
+Use the CUPS web interface: [CUPS Browser Instructions](https://www.viewtouch.com/installprinter.html)
 
-Bixolon printers can be configured to any fixed ethernet or WiFi IP address.  Instructions for doing this are at the link mentioned above.  This can also be done using the Bixolon Net Configuration Tool, which runs on a Windows PC.  The Net Configuration Tool can also be downloaded from http://www.bixolon.com/html/en/download/download_category.xhtml?ca_id=114&large_cd=0012&small_cd=0008.
+**Setup:**
+1. Open browser and go to `localhost:631`
+2. Under **'Administration'** select **'Add Printers'**
+3. **Important:** Pay attention to the **'Name'** field (also called **'Queue Name'**)
 
-Call me (Gene) at 541-515-5913 if you need help.
+### ⚠️ Manual PPD Installation
+If **not** using the ViewTouch image, you must install Bixolon PPD files manually, otherwise use raw printing capabilities.
+
+**Download PPD drivers:** [http://www.bixolon.com/html/en/download/download_list.xhtml?all_yn=Y](http://www.bixolon.com/html/en/download/download_list.xhtml?all_yn=Y)
+
+---
+
+## 🔧 Troubleshooting
+
+### CUPS vs ViewTouch Printing
+**Issue:** CUPS print test works but ViewTouch print test doesn't work
+
+**Solution:** Download and install the `cups-bsd` package using the **Synaptic Icon** on the ViewTouch Blue Marble Desktop.
+
+---
+
+## ⚙️ ViewTouch Printer Configuration
+
+ViewTouch needs to know the **'Name'** of any printers you've added.
+
+**Requirements:**
+- ✅ Printers tested in Print Settings or CUPS program
+- ✅ ViewTouch knows the printer name(s)
+
+### 📍 Configuration Page
+[ViewTouch Printer Configuration Page](http://www.viewtouch.com/configure_display.html)
+
+**Important Notes:**
+- **Receipt printer names** are defined in the terminal they are associated with
+- **Remote Printers** on remote displays and prep locations are network-attached and defined independently of any terminal
+
+---
+
+## 🌐 Remote Access
+
+Access CUPS interface remotely using SSH port redirection:
+
+```bash
+# SSH command for remote CUPS access
+ssh -L 6310:localhost:631 ipaddress
+```
+
+After establishing the connection, set your local browser URL to: **`localhost:6310`**
+
+You can then monitor and administer Point of Sale printers remotely just like a local user.
+
+---
+
+## 🏷️ Printer Naming & Roles
+
+### 🔗 The Link Between CUPS and ViewTouch
+The **printer Name** allows ViewTouch to access CUPS capabilities.
+
+### 🎭 Multiple Roles
+A single printer can have **multiple roles/tasks** in ViewTouch by giving it multiple names!
+
+**Example:** One printer can be both a receipt printer and kitchen printer if it has names: `receipt` and `kitchen`
+
+- **CUPS** manages the printer's physical properties and interfaces
+- **ViewTouch** manages the type of PoS task the printer performs
+
+---
+
+## 💰 Cash Drawers
+
+- **Connection:** Cash drawers (1 or 2) connect to 6-pin RJ-11 ports on Bixolon printers
+- **Interfaces:** Bixolon printers typically include:
+  - RJ-11 (cash drawer ports)
+  - RJ-45 (Ethernet)
+  - WiFi
+  - USB
+  - Bluetooth
+
+### 🌐 Network Configuration
+- **Default:** Most Bixolon receipt printers ship with DHCP addressing
+- **IP Discovery:** Insert a pin into the pinhole next to the Ethernet interface (printer must be network-connected)
+- **Fixed IP:** Can be configured to any fixed Ethernet or WiFi IP address
+
+**Configuration Instructions:** See the link mentioned above, or use the **Bixolon Net Configuration Tool** (runs on Windows PC).
+
+**Download:** [http://www.bixolon.com/html/en/download/download_category.xhtml?ca_id=114&large_cd=0012&small_cd=0008](http://www.bixolon.com/html/en/download/download_category.xhtml?ca_id=114&large_cd=0012&small_cd=0008)
+
+---
+
+## 📞 Support
+
+Need help with printer setup?
+
+**Call Gene at: 541-515-5913**
