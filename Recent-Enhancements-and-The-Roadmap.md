@@ -1,10 +1,95 @@
-What lies ahead?  In 2019 we will see some work done to add a customer facing display, enhancement of the integrated customer database, refinements in the menu development tools and the addition of reverse ssh to simplify installation and improve support.  Some other work which may happen this year includes replacing the bitmapped fonts with outline fonts.
+# 🔮 ViewTouch Roadmap & Recent Developments
 
-Significant improvements recently have focused on allowing exceptional 'behavior' or, as I like to call it, ['more granular control', on individual displays](http://www.viewtouch.com/editterminal.html). The latest improvement allows a display in a restaurant's bar area to sells its bar drinks at a price which include sales tax when served to customers in the bar area while the displays in a restaurant's dining area sells those same bar drinks at a price which does not include sales tax when served to a table in the dining area. It's a significant convenience to not have to deal with coins when bar customers pay in cash.  [Tax Rates are configured here.](http://www.viewtouch.com/taxrates.html).
+## 🚀 What Lies Ahead (2019)
 
-By adding the -g flag to the cmake build file, setting Eclipse's build command to "make install" from the /build directory and pointing the Run command to /usr/viewtouch/bin, it's possible to actually both debug and install a live system interactively with everything in the proper directories. The graphical interface to gdb in Eclipse allows the precise object fields to be inspected and the events traced, which is a huge help.
+### 📅 Planned Improvements
+- 🖥️ **Customer Facing Display** - Add customer-facing order/display screens
+- 🗄️ **Enhanced Customer Database** - Improve integrated customer data management
+- 🛠️ **Menu Development Tools** - Refine interface building capabilities
+- 🔄 **Reverse SSH** - Simplify installation and improve support access
+- 🔤 **Font Upgrade** - Replace bitmapped fonts with scalable outline fonts
 
-A Personal Note:  There is still more software which I have and which I would like to make available here at GitHub but I'm not a programmer or even a script writer so I will need a bit of help to do this.  The availability of this 'Free' Point of Sale solution and of ViewTouch as a framework/platform for rapid development of touchscreen solutions in other markets and scenarios depends entirely upon my own financial resources and upon the willingness of others who have skills which I don't have to work with me to improve what is now available.  I have been able to make a difference, but there is more to do and I'm asking everyone to offer a bit of their time to increase the impact of Linux and free software in this world.  Until Linux and Free Software rule the world of end user solutions their promise will remain unrealized.  I've dedicated my life and my personal resources to this end and I hope that others will offer a bit of their time and experience to achieve this dream.  --Gene Mosher
+---
 
-# 2019
-NeroBurner has been on fire.  Beginning his work in June, '18 he has made vast strides in modernizing ViewTouch, replacing many instances of custom code with standard code.  I intend to come back here soon and go into some detail with regard to this but for now I say thank you to NeroBurner for making the ViewTouch code base much more standardized, modern, and certainly improved.   The current C++ standard which all community members should be working with is C++14 or later.
+## ✨ Recent Significant Improvements
+
+### 🎯 Granular Display Control
+Major work focused on allowing **exceptional 'behavior'** or **['more granular control' on individual displays](http://www.viewtouch.com/editterminal.html)**.
+
+#### 💰 Tax Handling Innovation
+The latest improvement enables:
+- **Bar Area Displays:** Sell drinks with sales tax included for bar customers
+- **Dining Area Displays:** Sell same drinks without sales tax for table service
+
+**Benefits:**
+- 💵 **Cash Convenience:** No coins needed when bar customers pay cash
+- 🎯 **Accurate Taxation:** Proper tax application based on service location
+
+**[Tax Rates Configuration](http://www.viewtouch.com/taxrates.html)**
+
+---
+
+## 🐛 Enhanced Debugging Capabilities
+
+### Eclipse IDE Integration
+By adding the `-g` flag to the cmake build file and configuring Eclipse:
+
+```bash
+# CMake build with debug symbols
+cmake -DCMAKE_BUILD_TYPE=Debug ..
+
+# Eclipse configuration
+Build command: make install (from /build directory)
+Run command: /usr/viewtouch/bin
+```
+
+**Benefits:**
+- 🐛 **Interactive Debugging:** Debug and install live systems
+- 📊 **Object Inspection:** Graphical gdb interface for precise object field inspection
+- 📈 **Event Tracing:** Track events and system behavior in real-time
+
+---
+
+## 💌 Personal Note from Gene Mosher
+
+> There is still more software which I have and which I would like to make available here at GitHub but I'm not a programmer or even a script writer so I will need a bit of their help to do this.
+
+> The availability of this 'Free' Point of Sale solution and of ViewTouch as a framework/platform for rapid development of touchscreen solutions in other markets and scenarios depends entirely upon my own financial resources and upon the willingness of others who have skills which I don't have to work with me to improve what is now available.
+
+> I have been able to make a difference, but there is more to do and I'm asking everyone to offer a bit of their time to increase the impact of Linux and free software in this world.
+
+> Until Linux and Free Software rule the world of end user solutions their promise will remain unrealized. I've dedicated my life and my personal resources to this end and I hope that others will offer a bit of their time and experience to achieve this dream.
+
+> **--Gene Mosher**
+
+---
+
+## 🏆 2019: NeroBurner's Revolutionary Contributions
+
+### 🔥 Outstanding Progress
+**NeroBurner has been on fire!** Beginning his work in June 2018, he has made **vast strides** in modernizing ViewTouch.
+
+### 🔄 Modernization Achievements
+- **Code Replacement:** Replaced many instances of custom code with standard implementations
+- **Standardization:** Made ViewTouch code base much more standardized and modern
+- **Quality Improvements:** Enhanced overall code quality and maintainability
+
+### 🙏 Recognition
+**Thank you to NeroBurner** for making the ViewTouch code base much more standardized, modern, and certainly improved.
+
+### 📋 Community Standard
+**Current C++ Standard:** All community members should be working with **C++14 or later**.
+
+---
+
+## 🎯 Call to Action
+
+ViewTouch's future success depends on **community contributions**. Whether you're a:
+- 👨‍💻 **Developer** - Help modernize and extend the codebase
+- 🧪 **Tester** - Report bugs and verify functionality
+- 📚 **Documenter** - Improve guides and tutorials
+- 💡 **Innovator** - Suggest new features and improvements
+
+**Your time and expertise can help realize the dream of Linux and Free Software dominance in end-user solutions!**
+
+*Join the ViewTouch community and help shape the future of open-source Point of Sale software.*
