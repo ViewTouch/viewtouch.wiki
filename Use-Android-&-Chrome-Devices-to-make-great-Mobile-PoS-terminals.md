@@ -1,19 +1,109 @@
-#Installing Viewtouch on Android & Chrome Devices
+# 📱 Installing ViewTouch on Android & Chrome Devices
 
-The sourcecode for running ViewTouch remote displays on Android devices is [here](https://sourceforge.net/projects/libsdl-android/files/apk/XServer-XSDL/).
+## 📋 Prerequisites
 
-Using Android and Chrome devices as terminals assumes that you already have Viewtouch functioning on a host machine.
+### 🔗 Source Code
+The source code for running ViewTouch remote displays on Android devices is available [here](https://sourceforge.net/projects/libsdl-android/files/apk/XServer-XSDL/).
 
-First, you must download the apk from the Viewtouch website [here](http://viewtouch.com/download.html).
+### ⚠️ Requirements
+- **Host Machine:** ViewTouch must already be functioning on a host machine
+- **Network:** ViewTouch Server and Android Client **MUST** communicate directly
 
-Browse to the APK in a file manager (or with Easy Installer) and install it. If it fails, go to Settings > Security and choose to allow Unknown Sources.
+---
 
-Once you have the app installed on the Android device, open the app. It will give you an address and port in address:port form. NOTE: The ViewTouch Server and Android Client MUST be able to communicate directly.
+## 📥 Android App Installation
 
-Open ViewTouch. Sign in as a user with permission to add or remove POS terminals (42, iirc) and select 'Start'. Next, select the 'Hello Developer' / 'Manager's Gateway' button to go to the administrative management page.  Now select "Displays, Printers". Then click "Create Display Definition". The important fields are: 'Terminal Name' (human readable - can be anything) and 'Display Address'. For Display Address, enter the address and port as seen on the Android Device. Add a name for the device. If you are to have a receipt printer then you add that in cups with a Queue Name such as 'receipt1', and enter that same exact Queue Name here, too.  Printer Model is usually Epson.
+### 1. Download APK
+Download the APK from the [ViewTouch website](http://viewtouch.com/download.html).
 
-Now select "Change View". Make sure the newly added Display is selected, and select the toggle (a toggle is an off/on switch) labeled "Turn Display On/Off". The device should first show 'Connecting' in Blue text, followed by 'On' in Green text, then the remote device's display should be displaying ViewTouch's login screen.
+### 2. Install APK
+- **File Manager:** Browse to APK and install
+- **Alternative:** Use Easy Installer
 
-There's a great selection of [VESA tablet mounting options](http://www.bhphotovideo.com/c/buy/tablet-wall-vesa-mounts/ci/24425/N/3711840790) at B&H.
+### 3. Security Settings (if installation fails)
 
-If you're going to have kitchen printers then you select the toggle, 'Displays & Receipt Printers' to switch it to 'Kitchen, Bar, Expediting & Report Printers', where you can add such printers. Printer Name is human readable and Printer Queue Name must exactly match the CUPS Queue Name.  Good name choice here are 'Hot Line', 'Cold Line', Grill, and so forth.
+### 4. Launch App
+- Open the installed app
+- **Note the connection info:** App displays `address:port` format
+
+---
+
+## ⚙️ ViewTouch Configuration
+
+### 1. Access Administrative Panel
+- Open ViewTouch on host machine
+- **Login:** User with permission to add/remove POS terminals (default: `42`)
+- **Navigate:** Select 'Start' → 'Hello Developer' / 'Manager's Gateway'
+
+### 2. Display Management
+- Select **"Displays, Printers"**
+- Click **"Create Display Definition"**
+
+### 3. Configure Display Settings
+**Required Fields:**
+- **Terminal Name:** Human-readable (any descriptive name)
+- **Display Address:** Enter `address:port` from Android device
+
+**Optional Fields:**
+- **Device Name:** Add a friendly name
+- **Receipt Printer:** Add CUPS Queue Name (e.g., `receipt1`)
+- **Printer Model:** Usually `Epson`
+
+---
+
+## 🔄 Activate Remote Display
+
+### 1. Change View
+- Select **"Change View"**
+- **Select Display:** Choose the newly added display
+
+### 2. Toggle Display On
+- Find toggle labeled **"Turn Display On/Off"**
+- **Status Progression:**
+  - 🔵 **Connecting** (Blue text)
+  - 🟢 **On** (Green text)
+  - 📱 **Login Screen** appears on Android device
+
+---
+
+## 🖨️ Printer Configuration
+
+### Receipt Printers
+- Configure in **"Displays & Receipt Printers"** section
+- **Printer Name:** Human-readable description
+- **Printer Queue Name:** Must exactly match CUPS Queue Name (e.g., `receipt1`)
+
+### Kitchen/Bar Printers
+1. Select toggle **'Displays & Receipt Printers'** → **'Kitchen, Bar, Expediting & Report Printers'**
+2. **Printer Name:** Human-readable (e.g., "Hot Line", "Cold Line", "Grill")
+3. **Printer Queue Name:** Must exactly match CUPS Queue Name
+
+---
+
+## 📐 Hardware Mounting Options
+
+### VESA Tablet Mounts
+Great selection available at [B&H Photo Video](http://www.bhphotovideo.com/c/buy/tablet-wall-vesa-mounts/ci/24425/N/3711840790)
+
+**Benefits:**
+- 📱 **Secure Mounting:** Tablets can be wall-mounted in kitchen/bar areas
+- 🖥️ **Professional Setup:** Integrated into existing workspace
+- 🔧 **VESA Standard:** Compatible with various mounting solutions
+
+---
+
+## 📋 Quick Setup Checklist
+
+- [ ] ✅ Host ViewTouch system running
+- [ ] 📱 Download and install Android APK
+- [ ] 🔓 Enable "Unknown Sources" if needed
+- [ ] 📋 Note Android device's address:port
+- [ ] 👤 Login to ViewTouch as admin (ID: 42)
+- [ ] ⚙️ Navigate to Displays, Printers
+- [ ] ➕ Create Display Definition
+- [ ] 🔗 Enter Display Address from Android device
+- [ ] 🖨️ Configure printers (optional)
+- [ ] 🔄 Toggle display ON
+- [ ] 📺 Verify Android shows ViewTouch login screen
+
+**Your Android device is now a fully functional ViewTouch remote terminal!**
