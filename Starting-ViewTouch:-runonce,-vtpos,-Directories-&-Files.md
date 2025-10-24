@@ -1,78 +1,145 @@
-The command to run ViewTouch the first time is
-`/usr/viewtouch/bin/vtpos`
-The command to run ViewTouch after the first time is
-`/usr/viewtouch/bin/runonce`
+# 🏃‍♂️ Running ViewTouch for the First Time
 
-These 5 files are created automatically in /usr/viewtouch/dat/ the first time vtpos runs.
-<ul>
-<li>error_log.txt</li>
-<li>media-archive.dat</li>
-<li>.restart_flag</li>
-<li>settings-archives.dat</li>
-<li>settings.dat</li>
-</ul>  
+## 🚀 Startup Commands
 
-These 14 directories and 2 files are created automatically in /usr/viewtouch/dat/ the first time runonce runs.
-<ul>
-<li>/accounts/</li>
-<li>/archive/</li>
-<li>/backups/</li>
-<li>/current/</li>
-<li>/customers/</li>
-<li>/expenses/</li>
-<li>/html/</li>
-<li>/labor/</li>
-<li>/languages/</li>
-<li>/pageexports/</li>
-<li>/pageimports/</li>
-<li>/stock/</li>
-<li>/text/</li>
-<li>/updates/</li>
-<li>debuglog</li>
-<li>runlog</li>
-</ul>  
+### Initial Launch
+```bash
+/usr/viewtouch/bin/vtpos
+```
 
-These directories must exist in /usr/viewtouch
-<ul>
-<li>bin</li>
-<li>css</li>
-<li>dat</li>
-<li>graphics</li>
-</ul>  
+### Subsequent Launches
+```bash
+/usr/viewtouch/bin/runonce
+```
 
-These directories should exist in /usr/viewtouch/dat/ and should be created if they do not exist.
-<ul>
-<li>/conf/</li>
-<li>/screensaver/</li>
-</ul>
+---
 
-These files at http://www.viewtouch.com/vt_data.html should be downloaded.
-<ul>
-<li>fastfood.ini  fees.ini  tax.ini</li>
-<li>exception.dat</li>
-<li>locale.dat</li>
-</ul>  
+## 📁 Automatic File Creation (First vtpos Run)
 
-These files are needed and their initial state must be downloaded.
-<ul>
-<li>vt_data</li>
-<li>tables.dat</li>
-<li>menu.dat</li>
-<li>zone_db.dat</li>
-</ul>
+**Location:** `/usr/viewtouch/dat/`
 
-`curl http://www.viewtouch.com/vt_data -o /usr/viewtouch/bin/vt_data`
-`curl http://www.viewtouch.com/tables.dat -o /usr/viewtouch/dat/tables.dat`
-`curl http://www.viewtouch.com/menu.dat -o /usr/viewtouch/dat/menu.dat`
-`curl http://www.viewtouch.com/zone_db.dat -o /usr/viewtouch/dat/zone_db.dat`
+**5 files created automatically:**
+- 📄 `error_log.txt`
+- 📦 `media-archive.dat`
+- 🔄 `.restart_flag`
+- ⚙️ `settings-archives.dat`
+- ⚙️ `settings.dat`
 
-These files are automatically created during the use of the program if needed.
-<ul>
-<li>cdustrings.dat</li>
-<li>employee.dat</li>
-<li>exception.dat</li>
-<li>inventory.dat</li>
-<li>media.dat</li>
-</ul>
+---
 
-All .dat files have two backups, .dat.bak and .dat.bak2
+## 📂 Automatic Directory & File Creation (First runonce Run)
+
+**Location:** `/usr/viewtouch/dat/`
+
+**14 directories and 2 files created automatically:**
+
+### 📁 Directories
+- 💰 `/accounts/`
+- 📚 `/archive/`
+- 💾 `/backups/`
+- 📅 `/current/`
+- 👥 `/customers/`
+- 💸 `/expenses/`
+- 🌐 `/html/`
+- 👷 `/labor/`
+- 🌍 `/languages/`
+- 📤 `/pageexports/`
+- 📥 `/pageimports/`
+- 📦 `/stock/`
+- 📝 `/text/`
+- 🔄 `/updates/`
+
+### 📄 Files
+- 🐛 `debuglog`
+- 📋 `runlog`
+
+---
+
+## ✅ Required Directory Structure
+
+**These directories MUST exist in `/usr/viewtouch`:**
+
+- 📦 `bin/` - Executable files
+- 🎨 `css/` - Stylesheets
+- 💾 `dat/` - Data files
+- 🖼️ `graphics/` - Image assets
+
+---
+
+## 📂 Recommended Directories
+
+**These should exist in `/usr/viewtouch/dat/` (create if missing):**
+
+- ⚙️ `/conf/` - Configuration files
+- 🖥️ `/screensaver/` - Screensaver assets
+
+---
+
+## 📥 Required Downloads
+
+**Download these files from [ViewTouch website](http://www.viewtouch.com/vt_data.html):**
+
+### Configuration Files
+- 🍔 `fastfood.ini`
+- 💰 `fees.ini`
+- 💸 `tax.ini`
+
+### Data Files
+- ⚠️ `exception.dat`
+- 🌍 `locale.dat`
+
+---
+
+## 🔧 Essential Files (Must Download)
+
+**These files are required and must be downloaded to their initial state:**
+
+- 🎛️ `vt_data` → `/usr/viewtouch/bin/vt_data`
+- 🪑 `tables.dat` → `/usr/viewtouch/dat/tables.dat`
+- 🍽️ `menu.dat` → `/usr/viewtouch/dat/menu.dat`
+- 🎯 `zone_db.dat` → `/usr/viewtouch/dat/zone_db.dat`
+
+### 📋 Download Commands
+```bash
+# Download essential configuration file
+curl http://www.viewtouch.com/vt_data -o /usr/viewtouch/bin/vt_data
+
+# Download core data files
+curl http://www.viewtouch.com/tables.dat -o /usr/viewtouch/dat/tables.dat
+curl http://www.viewtouch.com/menu.dat -o /usr/viewtouch/dat/menu.dat
+curl http://www.viewtouch.com/zone_db.dat -o /usr/viewtouch/dat/zone_db.dat
+```
+
+---
+
+## 🤖 Auto-Created Files
+
+**These files are automatically created during program use if needed:**
+
+- 💻 `cdustrings.dat`
+- 👤 `employee.dat`
+- ⚠️ `exception.dat`
+- 📦 `inventory.dat`
+- 📺 `media.dat`
+
+---
+
+## 💾 Backup System
+
+**All `.dat` files have two automatic backups:**
+- `.dat.bak` - First backup
+- `.dat.bak2` - Second backup
+
+This provides **triple redundancy** for critical data files, ensuring system reliability and data safety.
+
+---
+
+## 🛠️ Quick Setup Checklist
+
+- [ ] Run `vtpos` first time to create initial files
+- [ ] Run `runonce` to create directory structure
+- [ ] Verify required directories exist
+- [ ] Download essential files with curl commands
+- [ ] Confirm backup files are created automatically
+
+**Your ViewTouch installation is now ready for configuration and use!**
