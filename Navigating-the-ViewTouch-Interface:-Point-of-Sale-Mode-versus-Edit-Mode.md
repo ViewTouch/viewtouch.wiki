@@ -1,16 +1,118 @@
-There are two distinct modes in navigating the ViewTouch interface and, naturally, two distinct methods of navigating in each of the two modes.  The first mode, used 99+% of the time, one navigates the user interface in point of sale mode.  The second mode, only when building or editing the point of sale interface, one navigates as the 'Editor' when Edit mode is activated by the F1 key.
+# 🧭 ViewTouch Navigation Modes
 
-To log on as Editor, log on with the number 42 or a number which, for security, has been previously substituted for 42 by someone acting as Editor. When one is logged on as Editor but is navigating in Point of Sale mode then 'Training Mode' is indicated at top center of the display.   An Editor invokes 'Edit Mode' by pressing the F1 key.  When Editor activates Edit Mode, 'Edit Mode' is displayed at top center of the display and Edit mode navigation is in effect.
+## 🔄 Two Distinct Navigation Systems
 
-Table Pages and Table Buttons can only be edited while Editor is in Edit Mode on a Table page, while Menu Pages and Menu Item Buttons can only be edited while Editor is in Edit Mode on a Menu (or Index, or Scripted) Page.  Edits (i.e., changes) to any Table or Menu Page can be saved by selecting the F1 key to save one's edits and return to Editor's Training Mode.  Editing errors can be thrown away by reverting to the previous saved state by pressing the F11 key.  Editor switches between Point of Sale navigation and Editing navigation by toggling the F1 key in and out of Edit Mode.
+ViewTouch features **two distinct modes** for navigating the interface, each with its own navigation method:
 
-Each mode of navigation serves its purpose, either navigating in Point of Sale mode or in Edit mode.  Point of Sale mode is exclusively touchscreen driven and is linear while Edit mode is mouse and keyboard driven.  Point of Sale mode is quite intuitive while Edit mode requires the following explanation.  Editing requires use of both modes.
+### 💰 Point of Sale Mode (99% of usage)
+- **Primary mode** for daily restaurant operations
+- **Touchscreen-driven** and intuitive
+- **Linear navigation** flow
 
-While in Edit mode the ToolBar is available in the display's upper left corner.  The ToolBar can be moved to any position on the display.  Edit navigation mode provides the ability to Show the list of the Pages and their number IDs, to rapidly view and move to any Page in the application by merely clicking on it.  Edit navigation mode also provides the ability to move forward and backward in the list of Pages.  Each Page is identified by its Name and its Number when the Page List function is invoked.  
+### 🛠️ Edit Mode (Interface Building)
+- **Secondary mode** for creating/modifying the interface
+- **Mouse and keyboard driven**
+- **Advanced editing** capabilities
 
-The Page List function is often used in conjunction with the Copy Selected (Buttons) and Move Selected (Buttons) to, of course, copy or move buttons from one page to another.
+---
 
-It is quite common for an Editor to move in and out of Edit mode not merely to save edits but also to take advantage of the intuitive nature and benefits of Point of Sale mode navigation.
+## 🔐 Login & Mode Activation
 
+### 👤 Logging In as Editor
+- **Default ID:** `42`
+- **Custom ID:** Any number previously set for security
+- **Training Mode Indicator:** "Training Mode" appears at top center when logged in as Editor but in Point of Sale mode
 
+### 🔄 Mode Switching
+- **Enter Edit Mode:** Press **`F1`** (displays "Edit Mode" at top center)
+- **Exit Edit Mode:** Press **`F1`** again (returns to Training Mode)
+- **Quick Toggle:** Editor switches between modes by toggling F1
 
+---
+
+## ✏️ Editing Capabilities by Mode
+
+### 🏷️ Table Pages & Buttons
+- **Editable only** while in Edit Mode on a Table page
+- **Cannot edit** in Point of Sale mode
+
+### 🍽️ Menu Pages & Menu Item Buttons
+- **Editable only** while in Edit Mode on Menu (or Index, or Scripted) pages
+- **Cannot edit** in Point of Sale mode
+
+---
+
+## 💾 Saving & Reverting Changes
+
+### ✅ Saving Edits
+- Press **`F1`** to save changes and return to Editor's Training Mode
+- **Always save frequently** to avoid losing work
+
+### ↩️ Reverting Errors
+- Press **`F11`** to discard changes and revert to previously saved state
+- **Emergency undo** for editing mistakes
+
+---
+
+## 🎮 Navigation Method Comparison
+
+| Aspect | Point of Sale Mode | Edit Mode |
+|--------|-------------------|-----------|
+| **Input Method** | Touchscreen only | Mouse + Keyboard |
+| **Navigation Style** | Linear/Intuitive | Advanced/Technical |
+| **Primary Use** | Daily operations | Interface building |
+| **Accessibility** | Service staff | Editors only |
+| **Mode Indicator** | "Training Mode" | "Edit Mode" |
+
+---
+
+## 🔧 Edit Mode Features
+
+### 🛠️ ToolBar
+- **Location:** Upper left corner (movable)
+- **Purpose:** Provides editing tools and functions
+- **Flexibility:** Can be repositioned anywhere on screen
+
+### 📋 Page List Function
+- **Access:** Available in Edit mode
+- **Features:**
+  - Shows list of all Pages with IDs
+  - Click to rapidly view/move to any Page
+  - Navigate forward/backward through Page list
+  - Pages identified by Name and Number
+
+### 🎯 Button Manipulation
+**Page List commonly used with:**
+- **Copy Selected Buttons** - Duplicate buttons between pages
+- **Move Selected Buttons** - Relocate buttons between pages
+
+---
+
+## 🔄 Practical Workflow
+
+### 🏃‍♂️ Common Editing Pattern
+Editors frequently move **in and out** of Edit mode for several reasons:
+
+1. **Save Progress:** Toggle F1 to save edits
+2. **Test Changes:** Return to Point of Sale mode to verify changes work intuitively
+3. **Navigate Efficiently:** Use Point of Sale mode's intuitive navigation
+4. **Iterate Quickly:** Switch between editing and testing
+
+### 💡 Best Practice
+**Editing requires use of both modes:**
+- **Edit Mode:** Technical modifications and setup
+- **Point of Sale Mode:** Intuitive verification and navigation testing
+
+This dual-mode approach ensures interfaces are both **technically correct** and **user-friendly** for hospitality staff.
+
+---
+
+## 🎯 Key Takeaways
+
+- **F1:** Toggle between Edit Mode ↔ Training Mode
+- **F11:** Emergency revert (discard unsaved changes)
+- **Page List:** Quick navigation and button management
+- **Dual Navigation:** Edit mode for building, Point of Sale mode for testing
+- **Frequent Saving:** Use F1 often to prevent losing work
+
+Understanding these navigation modes is **essential** for effectively building and maintaining ViewTouch interfaces that serve both technical editors and frontline hospitality staff.
