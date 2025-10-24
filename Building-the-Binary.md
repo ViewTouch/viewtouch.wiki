@@ -1,174 +1,284 @@
-The Network graph is at https://github.com/ViewTouch/viewtouch/network
-***
-Building has been tested on Debian 12 (Bookworm) AMD64, Ubuntu, AMD64 and Raspian OS (May 2025).  ViewTouch binary files are designed for 64 bit systems.  The build maintains the additions of [libcurl4-gnutls-dev and libcurlpp-dev](https://www.curlpp.org/) in May, 2021.
+# 🏗️ Building ViewTouch
 
-## Building:
-Note: Adding the packages to your Debian or Raspberry Pi OS required for installing ViewTouch is most easily done by opening a terminal such as XFCE4-term and using the apt package maintenance program; apt is the high level command line interface for Debian package management.  Apt is designed to handle package relationships and dependency subsets.  _**Apt is run by user root**_; root user commands can be entered by by prefixing commands with `sudo`.  Commonly, users switch to root user with the command `sudo su`and using the exit command when a user no longer wants to be 'root'.
+The Network graph is at [https://github.com/ViewTouch/viewtouch/network](https://github.com/ViewTouch/viewtouch/network)
 
-# is the root prompt.  $ is the user prompt; the user is viewtouch.
+---
 
-Required Packages. Install as root.
+## ✅ Build Status
+Building has been tested on:
+- **Debian 12 (Bookworm) AMD64**
+- **Ubuntu AMD64**
+- **Raspbian OS** (May 2025)
 
-*  `G++` or Clang
-*  `xorg-dev`
-*  `xfonts-base`
-*  `libmotif-dev`
-*  `libfreetype6-dev`
-*  `libcurlpp-dev`
-*  `libcurl4-gnutls-dev` 
-*  `make`
-*  `cmake`
-*  `git`
-*  `xwit`
-*  `tzdata` ([date.h](https://github.com/HowardHinnant/date) is Howard Hinnant's highly optimized date library.)
+ViewTouch binary files are designed for **64-bit systems**. The build maintains the additions of [libcurl4-gnutls-dev and libcurlpp-dev](https://www.curlpp.org/) from May 2021.
 
-The following development libraries are required; apt automatically installs them with the above packages.
+---
 
-*	libX11-dev
-*	libfontconfig1-dev
-*	libxrender-dev
-*	libxt-dev
-*	libxft-dev
-*	libxmu-dev
-*	libxpm-dev
-*	zlib1g-dev
-    
-A dedicated user, viewtouch is added and given a password.  User viewtouch is necessary for remote access; SSH protocol (aka, the Secure Shell) is how remote ViewTouch display sessions are attached to the ViewTouch Client Application on the host CPU.
+## 🛠️ Building Requirements
 
-#`useradd viewtouch`
+> **Note:** Adding packages to your Debian or Raspberry Pi OS for installing ViewTouch is most easily done by opening a terminal such as XFCE4-term and using the `apt` package maintenance program. Apt is the high-level command-line interface for Debian package management, designed to handle package relationships and dependency subsets.
+> 
+> **⚠️ Important:** Apt is run by user `root`. Root user commands can be entered by prefixing commands with `sudo`. Commonly, users switch to root user with `sudo su` and use `exit` when no longer wanting to be root.
+> 
+> `#` is the root prompt. `$` is the user prompt (user is viewtouch).
 
-#`passwd viewtouch`
+### 📦 Required Packages (Install as root)
+```bash
+# Core compilers
+G++ or Clang
 
-_**add user viewtouch to the sudoers file.**_
+# X11 development
+xorg-dev
+xfonts-base
+libmotif-dev
+libfreetype6-dev
 
-#`usermod -aG sudo viewtouch`
+# Network libraries
+libcurlpp-dev
+libcurl4-gnutls-dev
 
-As root, initialize the directory structure for ViewTouch binary and data files then assign ownership of the directory structure to user viewtouch and set permissions.
+# Build tools
+make
+cmake
+git
+xwit
 
-#`mkdir /usr/viewtouch`
+# Time zone data
+tzdata  # (date.h is Howard Hinnant's highly optimized date library)
+```
 
-#`chown -R viewtouch:viewtouch /usr/viewtouch`
+### 🔧 Automatically Installed Development Libraries
+These are automatically installed with the above packages:
+- `libX11-dev`
+- `libfontconfig1-dev`
+- `libxrender-dev`
+- `libxt-dev`
+- `libxft-dev`
+- `libxmu-dev`
+- `libxpm-dev`
+- `zlib1g-dev`
 
-#`chmod -R o+rw /usr/viewtouch`
+---
 
-When ViewTouch runs, directories: `/usr/viewtouch/css` and `/usr/viewtouch/graphics` are automatically created.  It may seem tempting to set the `/usr/viewtouch` directory as the viewtouch user's home directory but is inadvisable as it may be necessary to delete and recreate it.
+## 👤 User Setup
 
-##Prepare for the Initial Build
+Create a dedicated user `viewtouch` for remote access. SSH protocol (Secure Shell) is how remote ViewTouch display sessions attach to the ViewTouch Client Application on the host CPU.
 
-#`cd /usr/viewtouch && mkdir src bin dat`
+```bash
+# Create user
+useradd viewtouch
 
-#`cd src`
+# Set password
+passwd viewtouch
 
-## The Initial Build and Installation of binaries
+# Add user to sudoers file
+usermod -aG sudo viewtouch
+```
 
-Cloning the entire source tree
+### 📁 Directory Structure Setup
+As root, initialize the directory structure for ViewTouch binary and data files, then assign ownership to user `viewtouch`:
 
-#`git clone https://github.com/ViewTouch/viewtouch.git`
+```bash
+# Create main directory
+mkdir /usr/viewtouch
 
-#`cd viewtouch`
+# Set ownership
+chown -R viewtouch:viewtouch /usr/viewtouch
 
-#`mkdir build`
+# Set permissions
+chmod -R o+rw /usr/viewtouch
+```
 
-#`cd build`
+> **Note:** When ViewTouch runs, directories `/usr/viewtouch/css` and `/usr/viewtouch/graphics` are automatically created. It may seem tempting to set `/usr/viewtouch` as the viewtouch user's home directory, but this is inadvisable as it may be necessary to delete and recreate it.
 
-#`cmake ..`
+---
 
-#`make`
+## 🚀 Initial Build and Installation
 
-#`ln -s /usr/viewtouch/dat/ dat`
+### Prepare Directory Structure
+```bash
+cd /usr/viewtouch && mkdir src bin dat
+cd src
+```
 
-#`make install`
+### Clone and Build
+```bash
+# Clone the entire source tree
+git clone https://github.com/ViewTouch/viewtouch.git
 
-#`wget -P /usr/viewtouch/bin https://www.viewtouch.com/vt_data`
+# Enter project directory
+cd viewtouch
 
-(up arrow for the previous wget command, and change the filename)
+# Create build directory
+mkdir build
+cd build
 
-#`wget -P /usr/viewtouch/dat https://www.viewtouch.com/tables.dat`
+# Configure with CMake
+cmake ..
 
-#`wget -P /usr/viewtouch/dat https://www.viewtouch.com/menu.dat`
+# Build
+make
 
-#`wget -P /usr/viewtouch/dat https://www.viewtouch.com/zone_db.dat`
+# Create data symlink
+ln -s /usr/viewtouch/dat/ dat
 
-#`wget -P /usr/viewtouch/dat https://www.viewtouch.com/vt_data`
+# Install
+make install
+```
 
-#`/usr/viewtouch/bin/runonce`  Run ViewTouch Point of Sale
+### 📥 Download Data Files
+```bash
+# Download configuration files
+wget -P /usr/viewtouch/bin https://www.viewtouch.com/vt_data
+wget -P /usr/viewtouch/dat https://www.viewtouch.com/tables.dat
+wget -P /usr/viewtouch/dat https://www.viewtouch.com/menu.dat
+wget -P /usr/viewtouch/dat https://www.viewtouch.com/zone_db.dat
+wget -P /usr/viewtouch/dat https://www.viewtouch.com/vt_data
+```
 
-## Subsequent Builds:
-Pulling files which have been changed since first cloning:
+### ▶️ Run ViewTouch Point of Sale
+```bash
+/usr/viewtouch/bin/runonce
+```
 
-#`cd /usr/viewtouch/src`
+---
 
-#`git pull`
+## 🔄 Subsequent Builds
+Pull files which have been changed since first cloning:
 
-#`cd build`
+```bash
+cd /usr/viewtouch/src
+git pull
+cd build
+cmake ..
+make
+make install
 
-#`cmake ..`
+# Run ViewTouch
+/usr/viewtouch/bin/runonce
+```
 
-#`make`
+> **Note:** The default logon for user `Editor` is `123456789` or `42`. You can change the Editor logon by selecting > Hello Editor (Manager's Gateway) > Configuration, Editor's Password.
 
-#`make install`
+---
 
-Run ViewTouch
+## 📋 ViewTouch User Interface Files
 
-$/usr/viewtouch/bin/runonce
+There are two types of user interface (UI) data files in ViewTouch:
 
-the default logon for user Editor is 123456789, or 42.  You can change the Editor logon by selecting > Hello Editor (Manager's Gateway) > Configuration, Editor's Password.
+### 🔧 System Files
+- **`/usr/viewtouch/bin/vt_data`** - Contains all graphical interface 'pages' needed by and common to all users
 
-ViewTouch Point of Sale has extensive documentation and 'how-to' tips inside of the program.  
+### 📊 User Data Files (in `/usr/viewtouch/dat`)
+Minimally populated 'seed' versions are created automatically on startup if they don't exist:
+- `menu.dat`
+- `zone_db.dat`
+- `tables.dat`
+- `settings.dat`
+- `employee.dat`
+- `exception.dat`
+- `inventory.dat`
+- `locale.dat`
+- `media.dat`
 
-### Note:
+---
 
-Make uses the -j argument to speed its completion by launching jobs in all available processor cores.  Without the -j argument make uses one processor core.  To use all available cores on small project such as ViewTouch, one can use make -j, instructing make to launch an unlimited number of jobs.  To specify (i.e., limit) the number of jobs make can launch, use -j(n) where n is the number of processor cores.  The number of CPU processor cores is displayed with the nproc --all command.
+## 🎯 Getting Started
 
-If necessary to do a make clean in cmake, remove viewtouch/build/CMakeCache.txt 
+**ViewTouch has extensive documentation and 'how-to' tips inside the program!**
 
-#'cmake ..' regenerates the cmake files. Regeneration is necessary if a new file is added to source folder that is selected by *.cc, for example.  While not a "clean" per se, the cmake files are 'cleaned' by regenerating the caches.
+### 📖 Accessing Documentation
+- **Edit Mode Documents** button in the upper left corner of Page One
+- **Copyright** button at top center of Page One
 
-## ViewTouch user interface files
+### 💡 Unique Design Philosophy
+From its outset in 1986, ViewTouch point of sale was a unique type of computer software:
 
-There are two types of user interface (Ux) data files in ViewTouch.  The first type is `/usr/viewtouch/bin/vt_data`
-vt_data. It contains all of the graphical interface 'pages' needed by and common to all users.  The second type of user interface data files reside in `/usr/viewtouch/dat`.  Minimally populated 'seed' versions of these files are created automatically on startup if they don't exist.
+- 🔸 In point of sale software, the user interface is **never complete** until the end user completes it
+- 🔸 The user interface **must be unique** in every case
+- 🔸 Point of sale software **must include tools** and instructions to enable users to complete the interface
 
-*  menu.dat
-*  zone_db.dat
-*  tables.dat
-*  settings.dat
-*  employee.dat
-*  exception.dat
-*  inventory.dat
-*  locale.dat
-*  media.dat
+### 🛠️ Interface Design
+The software tools must be intuitive and simple to allow each customer to learn, use, and complete the interface.
 
-## OK, you've downloaded and compiled the code. The program is running. What next?
+**Menu Item Buttons** are enhanced by assigning them sub-categories as:
+- **Modifier (Descriptor) buttons** - Like adjectives
+- **Qualifier Buttons** - Like adverbs
 
-ViewTouch has internal documentation accessible from a 'Edit Mode Documents' button in the upper left corner of Page One.
+The analogy of **nouns, adjectives, and adverbs** is analogous to the various Button types available. As nouns are enhanced by adjectives and verbs by adverbs, so too are menu items enhanced by modifiers, and modifiers enhanced by qualifiers.
 
-On Page One is a selectable Copyright button at top center.
+**The ViewTouch interface is designed to allow ViewTouch Pages and Buttons to mirror the structure of human language.** This design makes it possible for the ViewTouch interface to be intuitive to the point where it can be used with little or no training.
 
-From its outset in 1986, ViewTouch point of sale was a unique type of computer software.
+### 🧭 Navigation
+The process of traversing ViewTouch Pages and selecting Buttons is a serial process similar to moving within a hierarchy of higher and lower levels. It is largely automatic but also dependent upon how Menu Pages and Buttons are built. This is covered in the program's internal documentation.
 
-*  In point of sale software, the user interface is never complete until the end user, the customer, completes it
-*  the user interface which must be created by end users will be unique in every case.
-*  point of sale software must include tools and instructions which enable users to complete the interface.
+---
 
-The software tools must be intuitive and simple to allow each customer to learn, to use, and to complete the interface.
+## 📞 Contact Information
 
-The function and usefulness of Menu Item Buttons is enhanced by assigning them a sub-category as Modifier (Descriptor) buttons and Qualifier Buttons. The analogy of nouns, adjectives and adverbs is analogous to the various Button types available to you. As nouns are enhanced by adjectives and verbs are enhanced by adverbs, so too are menu items enhanced by modifiers and, in turn, modifiers are enhanced by qualifiers.  The ViewTouch interface is designed to allow ViewTouch Pages and Buttons to mirror the structure of human language.  This design makes it possible for the ViewTouch interface to be intuitive to the point where it can be used with little or no training.
+- 📱 **Phone:** 541-515-5913
+- 📧 **Email:** gene@viewtouch.com
+- 🌐 **Website:** [ViewTouch GitHub](https://github.com/ViewTouch/viewtouch)
 
-The process of traversing ViewTouch Pages and selecting Buttons on Pages is a serial process which is quite similar to moving within a hierarchy of higher and lower levels. It is largely automatic but it is also dependent upon how the Menu Pages and Buttons are built. This is covered in the program's internal documentation.
+**Thank you for your interest in ViewTouch!** Anyone may call Gene Mosher with comments, suggestions, questions, or help.
 
-My phone number is 541-515-5913, my email is gene@viewtouch.com.  The ViewTouch github web site answers many questions. Thank You for your interest in ViewTouch ! Anyone may call me, Gene Mosher, with comments, suggestions, questions or help.
+---
 
-## Start ViewTouch with this command or with a desktop (or panel) launcher containing this command `/usr/viewtouch/bin/runonce`. 
+## 🚀 Running ViewTouch
 
-The program vtpos is invoked when runonce is executed. vtpos can be run standalone to run ViewTouch with some special options.
+### Start Command
+```bash
+/usr/viewtouch/bin/runonce
+```
 
-`/usr/viewtouch/bin/vtpos -h`
+The program `vtpos` is invoked when `runonce` is executed. `vtpos` can be run standalone to run ViewTouch with special options:
 
-`/usr/viewtouch/bin/vtpos path /usr/viewtouch/your.directory`
+```bash
+# Show help
+/usr/viewtouch/bin/vtpos -h
 
-All loadable .css files reside in /usr/viewtouch/css.
+# Run with custom path
+/usr/viewtouch/bin/vtpos path /usr/viewtouch/your.directory
+```
 
+### 🎨 Styling
+All loadable `.css` files reside in `/usr/viewtouch/css`.
+
+### 🖥️ Desktop Launchers
 Desktop Launchers make running ViewTouch simple when using touchscreens.
 
-A ViewTouch pdf user manual by Alex Underwood can be found at http://www.viewtouch.com/ViewTouchManual.pdf.  This file is also found on the ViewTouch Raspberry Pi image.
+### 📚 Documentation
+A ViewTouch PDF user manual by Alex Underwood can be found at:
+**[http://www.viewtouch.com/ViewTouchManual.pdf](http://www.viewtouch.com/ViewTouchManual.pdf)**
+
+This file is also found on the ViewTouch Raspberry Pi image.
+
+---
+
+## ⚡ Build Optimization Tips
+
+### Multi-Core Building
+Make uses the `-j` argument to speed completion by launching jobs in all available processor cores:
+
+```bash
+# Use all available cores
+make -j
+
+# Limit to specific number of cores (replace N with number)
+make -jN
+
+# Check available cores
+nproc --all
+```
+
+### CMake Cache Management
+If necessary to do a "make clean" in CMake:
+```bash
+# Remove cache file
+rm viewtouch/build/CMakeCache.txt
+
+# Regenerate CMake files
+cmake ..
+```
+
+Regeneration is necessary if a new file is added to source folder that matches patterns like `*.cc`. While not a "clean" per se, the CMake files are 'cleaned' by regenerating the caches.
