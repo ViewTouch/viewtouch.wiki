@@ -23,7 +23,7 @@ ViewTouch is a **Point of Sale Window Manager** for Linux with an integrated Gra
 
 ## 🖥️ Prebuilt Raspberry Pi Image
 
-The Raspberry Pi image used in the ViewTouch Chipsee computer is available for download: **[Download ViewTouch Image](http://www.viewtouch.com/RPi.viewtouch.img.zst)**
+The Raspberry Pi image used in the ViewTouch Chipsee computer is available for download: **[Download ViewTouch Image](https://www.viewtouch.com/nc.html)**
 
 ### 📦 What's Included
 - 🖼️ ViewTouch Point of Sale desktop ([screenshot](http://www.viewtouch.com/Desktop.png))
