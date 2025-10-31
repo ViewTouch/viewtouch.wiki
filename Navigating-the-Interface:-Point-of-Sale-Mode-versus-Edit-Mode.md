@@ -22,6 +22,7 @@ ViewTouch features **two distinct modes** for navigating the interface, each wit
 - **Default ID:** `42`
 - **Custom ID:** Any number previously set for security
 - **Training Mode Indicator:** "Training Mode" appears at top center when logged in as Editor but in Point of Sale mode
+- **Set any custom Default ID:** in the Edit Mode Documents area
 
 ### 🔄 Mode Switching
 - **Enter Edit Mode:** Press **`F1`** (displays "Edit Mode" at top center)
@@ -51,6 +52,7 @@ ViewTouch features **two distinct modes** for navigating the interface, each wit
 ### ↩️ Reverting Errors
 - Press **`F11`** to discard changes and revert to previously saved state
 - **Emergency undo** for editing mistakes
+- **Double Toggle F1 often to save & continue. This prevents having to throw away too much good work if you need to revert.
 
 ---
 
@@ -58,7 +60,7 @@ ViewTouch features **two distinct modes** for navigating the interface, each wit
 
 | Aspect | Point of Sale Mode | Edit Mode |
 |--------|-------------------|-----------|
-| **Input Method** | Touchscreen only | Mouse + Keyboard |
+| **Input Method** | Touchscreen only | Mouse + Keyboard + Touchscreen |
 | **Navigation Style** | Linear/Intuitive | Advanced/Technical |
 | **Primary Use** | Daily operations | Interface building |
 | **Accessibility** | Service staff | Editors only |
@@ -70,16 +72,17 @@ ViewTouch features **two distinct modes** for navigating the interface, each wit
 
 ### 🛠️ ToolBar
 - **Location:** Upper left corner (movable)
-- **Purpose:** Provides editing tools and functions
-- **Flexibility:** Can be repositioned anywhere on screen
+- **Purpose:** Provides twelve editing tools and functions
+- **Flexibility:** Can drag to move anywhere on screen
+- **Exit Edit Mode:** F1 or Right click on ToolBar header
 
-### 📋 Page List Function
+### 📋 Page List Function (J)
 - **Access:** Available in Edit mode
 - **Features:**
   - Shows list of all Pages with IDs
   - Click to rapidly view/move to any Page
-  - Navigate forward/backward through Page list
-  - Pages identified by Name and Number
+  - Navigate (J)ump forward/backward through Page list
+  - Pages identified by a Name and Number which you assign
 
 ### 🎯 Button Manipulation
 **Page List commonly used with:**
@@ -93,7 +96,7 @@ ViewTouch features **two distinct modes** for navigating the interface, each wit
 ### 🏃‍♂️ Common Editing Pattern
 Editors frequently move **in and out** of Edit mode for several reasons:
 
-1. **Save Progress:** Toggle F1 to save edits
+1. **Save Progress:** Toggle F1 often to save edits - Toggle F11 to revert to recent previous save (discard an error)
 2. **Test Changes:** Return to Point of Sale mode to verify changes work intuitively
 3. **Navigate Efficiently:** Use Point of Sale mode's intuitive navigation
 4. **Iterate Quickly:** Switch between editing and testing
