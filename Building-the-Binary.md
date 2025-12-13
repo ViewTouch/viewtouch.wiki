@@ -33,6 +33,10 @@ xfonts-base
 libmotif-dev
 libfreetype6-dev
 
+# Videocore VII development (not yet needed, but likely starting in 2026)
+libvulkan-dev
+vulkan-tools
+
 # Network libraries
 libcurlpp-dev
 libcurl4-gnutls-dev
