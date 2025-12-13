@@ -162,7 +162,7 @@ make install
 /usr/viewtouch/bin/runonce
 ```
 
-> **Note:** The default logon for user `Editor` is `123456789` or `42`. You can change the Editor logon by selecting > Hello Editor (Manager's Gateway) > Configuration, Editor's Password.
+> **Note:** The default logon for user `Editor` is `123456789` or `42`. You can change the Editor logon on Page One by selecting 'Edit Mode Documents'.
 
 ---
 
@@ -170,10 +170,10 @@ make install
 
 There are two types of user interface (UI) data files in ViewTouch:
 
-### 🔧 System Files
-- **`/usr/viewtouch/bin/vt_data`** - Contains all graphical interface 'pages' needed by and common to all users
+### 🔧 System Files ('usr/viewtouch/bin')
+- **vt_data`** - Contains all graphical interface 'pages' needed by and common to all users
 
-### 📊 User Data Files (in `/usr/viewtouch/dat`)
+### 📊 User Files (`/usr/viewtouch/dat`)
 Minimally populated 'seed' versions are created automatically on startup if they don't exist:
 - `menu.dat`
 - `zone_db.dat`
@@ -184,7 +184,6 @@ Minimally populated 'seed' versions are created automatically on startup if they
 - `inventory.dat`
 - `locale.dat`
 - `media.dat`
-
 ---
 
 ## 🎯 Getting Started
@@ -200,7 +199,7 @@ From its outset in 1986, ViewTouch point of sale was a unique type of computer s
 
 - 🔸 In point of sale software, the user interface is **never complete** until the end user completes it
 - 🔸 The user interface **must be unique** in every case
-- 🔸 Point of sale software **must include tools** and instructions to enable users to complete the interface
+- 🔸 Point of sale software **must include tools** and instructions to enable users to complete the interface.  We are continuously enhancing and extending these tools and instructions !
 
 ### 🛠️ Interface Design
 The software tools must be intuitive and simple to allow each customer to learn, use, and complete the interface.
