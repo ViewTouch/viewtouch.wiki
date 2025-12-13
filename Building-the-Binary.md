@@ -6,17 +6,17 @@ The Network graph is at [https://github.com/ViewTouch/viewtouch/network](https:/
 
 ## ✅ Build Status
 Building has been tested on:
-- **Debian 12 (Bookworm) AMD64**
+- **Debian 13 (Trixie) AMD64**
 - **Ubuntu AMD64**
 - **Raspbian OS** (May 2025)
 
-ViewTouch binary files are designed for **64-bit systems**. The build maintains the additions of [libcurl4-gnutls-dev and libcurlpp-dev](https://www.curlpp.org/) from May 2021.
+ViewTouch binary files are designed for **64-bit systems**. The build maintains the additions of [libcurl4-gnutls-dev and libcurlpp-dev](https://www.curlpp.org/).
 
 ---
 
 ## 🛠️ Building Requirements
 
-> **Note:** Adding packages to your Debian or Raspberry Pi OS for installing ViewTouch is most easily done by opening a terminal such as XFCE4-term and using the `apt` package maintenance program. Apt is the high-level command-line interface for Debian package management, designed to handle package relationships and dependency subsets.
+> **Note:** Adding packages to your Debian or Raspberry Pi OS for installing ViewTouch is most easily done by opening a terminal such as Xfce4-term and using the `apt` package maintenance program. Apt is a high-level command-line interface for Debian package management; it is designed to handle package relationships and dependency subsets.
 > 
 > **⚠️ Important:** Apt is run by user `root`. Root user commands can be entered by prefixing commands with `sudo`. Commonly, users switch to root user with `sudo su` and use `exit` when no longer wanting to be root.
 > 
