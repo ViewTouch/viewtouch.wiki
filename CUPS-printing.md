@@ -1,23 +1,63 @@
 # 🖨️ CUPS Printing in ViewTouch
 
-**CUPS.org | Home | Administration | Classes | Help | Jobs | Printers**
+## 📋 Overview and determining the Network Addresses of Network Printers
+
+**ViewTouch features the Common UNIX Printing System(CUPS)** to support local (USB) and network attached printers.
+
+**Bixolon** is the recommended printer brand for ViewTouch.  The default model is SRP-332III with triple interface (Network, USB, cash drawer(s) (with y-type adapter). Wireless Network dongles are available from Panda and TP-Link. The Network Printer is a DHCP Client. When a Network Printer is attached to the Network and turned on, a upstream DHCP Server assigns a network address to it. Attach Network printers to the Internet Modem or unmanaged switch.
+
+The ViewTouch Desktop's System Monitor utility (Conky) discloses the Local Wired and Wireless Network Addresses of the ViewTouch computer, but not the Addresses of the Network printers. The Network Addresses Note the computer's Network Address and exit this utility.
+
+To disclose the IP Addresses of Network printers, run the ViewTouch Desktop's Zenmap (network mapping) utility. Enter the local IP address in the scheme xxx.xxx.xxx.xxx/24 as the Zenmap Target.  Select the 'Quick scan' Profile, then select Scan. After a momentary wait, each IP address on the network with a printer assigned to it will show a result for a printer's network address in the top line (Nmap scan report for ....) followed by a line with green text > '9100/tcp open jetdirect'.  Note these Network addresses and exit this utility.
+
+---
+### 🌐 Adding and Managing Network Printers with the CUPS Browser Interface
+
+Enter localhost:631/admin in the browser URL
+
+**OpenPrinting CUPS | Home | Administration | Classes | Help | Jobs | Printers**
+
+1. Under **'Administration'** select **Add Printer**
+2. Select **AppSocket/HP JetDirect**, Continue
+3. Connection, **socket://networkprinteraddress:9100**, Continue
+4. Name: type a simple name, such as *kitchen*. Note this Name.
+5. Description, Location: Optional, Human-readable means for your own benefit only.
+6. Add Printer. Make: BIXOLON, Continue.  Model: Bixolong SRP-332III, Add Printer.
+7. Printer kitchen has been added successfully. Set Printer Options, Set Default Options.
+8. Maintenance: Print Test Page. Show Completed Jobs. State: Completed. Select Printers. Status is Idle (ready).
+9. To add another network printer, select Administration.
+10. To change a printer's Network Address from Dynamic to Static, enter its Network Address in the Browser's URL and uncheck the DHCP mode option.
+11.  Exit the browser. It's time to inform ViewTouch that there is a working printer on the network with the name 'kitchen'.
+
+## ⚙️ ViewTouch Printer Configuration
+
+ViewTouch needs to know the **'Name'** of any printers you've added. Enter the Editor ID and Start. Select Manager's Gateway, then Settings, then Configure Network Displays & Printers.
+
+1. Select 'Show Network Printers'
+2. Select 'Add a Display or Network Printer' and Edit this Printer's Configuration.
+3. *This Printer is Identified as* ***Hot Line Printer***, for instance.
+4. *This Printer's Performance Assignment is (toggle to) ***Kitchen 1***. There may be as many as 4 kitchen printers !
+5. This Printer's Queue Name Is **kitchen** (the simple name noted in the Browser)
+6. This Printer's Output is Formatted for **Epson**.
+7. Kitchen Print Mode can be **Normal**, **Wide**, **Tall**, or **Wide & Tall**.
+8. The Header Margin of Requisition Tickets printed by this printer can be adjusted.
+9. Restart ViewTouch and Test Report Printers.
+10. In ViewTouch Settings, select Remote Targeting, then choose the Video & Printer Targets for all menu item families.
+
+**Requirements:**
+- ✅ Printers tested in Print Settings or CUPS program
+- ✅ ViewTouch knows the printer name(s)
+
+### 📍 Configuration Page
+[ViewTouch Printer Configuration Page](http://www.viewtouch.com/configure_display.html)
+
+**Important Notes:**
+- **Receipt printer names** are defined in the terminal they are associated with
+- **Remote Printers** on remote displays and prep locations are network-attached and defined independently of any terminal
 
 ---
 
-## 📋 Overview
-**CUPS** (Common UNIX Printing System) is the program that manages ViewTouch printer operations.
-
-**Bixolon** is the preferred and recommended brand for ViewTouch Point of Sale printing.
-
----
-
-## 📦 PPD Files & Setup
-
-### 🖼️ ViewTouch Image
-PPD files for Bixolon printers are included in [the ViewTouch image file for the Raspberry Pi](http://www.viewtouch.com/RPi.viewtouch.img.zst).
-
-- PPD files downloaded from [Bixolon's website](http://www.bixolon.com/html/en/download/download_list.xhtml?all_yn=Y)
-- Pre-installed on the ViewTouch image
+**Important:** The **'Name'** is also called **'Queue Name'**
 
 ### 🛠️ Adding Printers (Recommended Method)
 The best way to add Bixolon POS printers is using the **Print Settings Icon** on the ViewTouch desktop.
@@ -28,13 +68,16 @@ When adding printers, use simple names:
 - `receipt`, `kitchen`, `bar`
 - `receipt1`, `kitchen1`, `bar1`, etc.
 
-### 🌐 Alternative Method: CUPS Browser Interface
 Use the CUPS web interface: [CUPS Browser Instructions](https://www.viewtouch.com/installprinter.html)
 
-**Setup:**
-1. Open browser and go to `localhost:631`
-2. Under **'Administration'** select **'Add Printers'**
-3. **Important:** Pay attention to the **'Name'** field (also called **'Queue Name'**)
+
+## 📦 PPD Files & Setup
+
+### 🖼️ ViewTouch Image
+PPD files for Bixolon printers are included in [the ViewTouch image file for the Raspberry Pi](http://www.viewtouch.com/RPi.viewtouch.img.zst).
+
+- PPD files downloaded from [Bixolon's website](http://www.bixolon.com/html/en/download/download_list.xhtml?all_yn=Y)
+- Pre-installed on the ViewTouch image
 
 ### ⚠️ Manual PPD Installation
 If **not** using the ViewTouch image, you must install Bixolon PPD files manually, otherwise use raw printing capabilities.
@@ -52,22 +95,7 @@ If **not** using the ViewTouch image, you must install Bixolon PPD files manuall
 
 ---
 
-## ⚙️ ViewTouch Printer Configuration
 
-ViewTouch needs to know the **'Name'** of any printers you've added.
-
-**Requirements:**
-- ✅ Printers tested in Print Settings or CUPS program
-- ✅ ViewTouch knows the printer name(s)
-
-### 📍 Configuration Page
-[ViewTouch Printer Configuration Page](http://www.viewtouch.com/configure_display.html)
-
-**Important Notes:**
-- **Receipt printer names** are defined in the terminal they are associated with
-- **Remote Printers** on remote displays and prep locations are network-attached and defined independently of any terminal
-
----
 
 ## 🌐 Remote Access
 
