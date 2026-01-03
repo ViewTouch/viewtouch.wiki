@@ -4,9 +4,9 @@
 
 **ViewTouch features the Common UNIX Printing System(CUPS)** to support local (USB) and network attached printers.
 
-**Bixolon** is the recommended printer brand for ViewTouch.  The default model is SRP-332III with triple interface (Network, USB, cash drawer(s) (with y-type adapter). Wireless Network dongles are available from Panda and TP-Link. The Network Printer is a DHCP Client. When a Network Printer is attached to the Network and turned on, a upstream DHCP Server assigns a network address to it. Attach Network printers to the Internet Modem or unmanaged switch.
+**Bixolon** is the recommended printer brand for ViewTouch.  The default model is SRP-332III with triple interface (Network, USB, cash drawer(s) (with y-type adapter). Wireless Network dongles are available from Panda and TP-Link. The Network Printer is a DHCP Client. When a Network Printer is attached to the Network and turned on, an upstream DHCP Server assigns a network address to every printer connected to the Network. Network printers are always to the Internet Modem or unmanaged switch, either wired or with a wireless dongle (adapter).
 
-The ViewTouch Desktop's System Monitor utility (Conky) discloses the Local Wired and Wireless Network Addresses of the ViewTouch computer, but not the Addresses of the Network printers. The Network Addresses Note the computer's Network Address and exit this utility.
+The ViewTouch Desktop's System Monitor utility (Conky) discloses the Local Wired and Wireless Network Addresses of the computer, but not the Network Addresses of printers attached to the Network. Note the computer's Network Address and exit this utility.
 
 To disclose the IP Addresses of Network printers, run the ViewTouch Desktop's Zenmap (network mapping) utility. Enter the local IP address in the scheme xxx.xxx.xxx.xxx/24 as the Zenmap Target.  Select the 'Quick scan' Profile, then select Scan. After a momentary wait, each IP address on the network with a printer assigned to it will show a result for a printer's network address in the top line (Nmap scan report for ....) followed by a line with green text > '9100/tcp open jetdirect'.  Note these Network addresses and exit this utility.
 
@@ -22,7 +22,7 @@ Enter localhost:631/admin in the browser URL
 3. Connection, **socket://networkprinteraddress:9100**, Continue
 4. Name: type a simple name, such as *kitchen*. Note this Name.
 5. Description, Location: Optional, Human-readable means for your own benefit only.
-6. Add Printer. Make: BIXOLON, Continue.  Model: Bixolong SRP-332III, Add Printer.
+6. Add Printer. Make: BIXOLON, Continue.  Model: Bixolon SRP-332III, Add Printer.
 7. Printer kitchen has been added successfully. Set Printer Options, Set Default Options.
 8. Maintenance: Print Test Page. Show Completed Jobs. State: Completed. Select Printers. Status is Idle (ready).
 9. To add another network printer, select Administration.
@@ -52,7 +52,7 @@ ViewTouch needs to know the **'Name'** of any printers you've added. Enter the E
 [ViewTouch Printer Configuration Page](http://www.viewtouch.com/configure_display.html)
 
 **Important Notes:**
-- **Receipt printer names** are defined in the terminal they are associated with
+- **Receipt printer names** are defined in the configuration of the terminal they are associated with (connected to).
 - **Remote Printers** on remote displays and prep locations are network-attached and defined independently of any terminal
 
 ---
@@ -60,7 +60,17 @@ ViewTouch needs to know the **'Name'** of any printers you've added. Enter the E
 **Important:** The **'Name'** is also called **'Queue Name'**
 
 ### 🛠️ Adding Printers (Recommended Method)
-The best way to add Bixolon POS printers is using the **Print Settings Icon** on the ViewTouch desktop.
+An easy, simple way to add Bixolon POS printers using the **Print Settings Icon** on the ViewTouch desktop.
+
+1. Select *Add, > Network Printer, > AppSocket*
+2. *Host:* Enter Network Address of the printer, > *Forward*
+3. *Select printer from database > Bixolon > Forward* Choose Driver *SRP-332III > Forward*
+4. *Printer Name* type a simple name, such as **kitchen**. Note this Name.
+5. Description, Location: Optional, Human-readable means for your own benefit only. ***Apply***
+6. Print Test Page. ***OK***
+7. To add another network printer, select *Add*.
+8. To change a printer's Network Address from Dynamic to Static, run the Browser, enter its Network Address in the Browser's URL and uncheck the DHCP mode option.
+9.  Exit the browser. It's time to inform ViewTouch that there is a working printer on the network with the name 'kitchen'.
 
 **Instructions:** [Adding a printer using Print Settings](https://www.viewtouch.com/installprinter.alt.html)
 
