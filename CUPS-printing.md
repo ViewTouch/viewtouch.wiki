@@ -101,11 +101,9 @@ If **not** using the ViewTouch image, you must install Bixolon PPD files manuall
 ### CUPS vs ViewTouch Printing
 **Issue:** CUPS print test works but ViewTouch print test doesn't work
 
-**Solution:** Download and install the `cups-bsd` package using the **Synaptic Icon** on the ViewTouch Blue Marble Desktop.
+**Solution:** Download and install the `cups-bsd` package with **Update Software Packages** on ViewTouch's Blue Marble Desktop.
 
 ---
-
-
 
 ## 🌐 Remote Access
 
@@ -125,21 +123,21 @@ You can then monitor and administer Point of Sale printers remotely just like a 
 ## 🏷️ Printer Naming & Roles
 
 ### 🔗 The Link Between CUPS and ViewTouch
-The **printer Name** allows ViewTouch to access CUPS capabilities.
+The **printer Name**, sometimes called the Queue Name, allows ViewTouch to access CUPS capabilities.
 
 ### 🎭 Multiple Roles
-A single printer can have **multiple roles/tasks** in ViewTouch by giving it multiple names!
+A single printer can have **multiple roles/tasks** in ViewTouch by giving it multiple names (kitchen, bar)! A Network printer can thus print two requisition tickets - one for the kitchen and one for the bar.
 
-**Example:** One printer can be both a receipt printer and kitchen printer if it has names: `receipt` and `kitchen`
+A printer can be used both as a receipt printer and as a kitchen printer if it has names: `receipt` and `kitchen`
 
 - **CUPS** manages the printer's physical properties and interfaces
-- **ViewTouch** manages the type of PoS task the printer performs
+- **ViewTouch** Printer names are chosen to reflect their location, but also to describe the task the printer performs.
 
 ---
 
 ## 💰 Cash Drawers
 
-- **Connection:** Cash drawers (1 or 2) connect to 6-pin RJ-11 ports on Bixolon printers
+- **Connection:** Cash drawers (1 or 2) connect to 6-pin RJ-11 ports on Bixolon printers. A y-cable is needed for two.
 - **Interfaces:** Bixolon printers typically include:
   - RJ-11 (cash drawer ports)
   - RJ-45 (Ethernet)
@@ -148,9 +146,10 @@ A single printer can have **multiple roles/tasks** in ViewTouch by giving it mul
   - Bluetooth
 
 ### 🌐 Network Configuration
-- **Default:** Most Bixolon receipt printers ship with DHCP addressing
-- **IP Discovery:** Insert a pin into the pinhole next to the Ethernet interface (printer must be network-connected)
-- **Fixed IP:** Can be configured to any fixed Ethernet or WiFi IP address
+- **Default:** Most Bixolon receipt printers ship with DHCP addressing. Network Addresses are given when printers are turned on and attached to the Network by the DHCP Server which is integral to the upstream internet modem (or router).
+
+- **IP Discovery:** (may be deprecated) Insert a pin into the pinhole next to the Ethernet interface (printer must be network-connected). Newer printers open the lid, followed by a Form Feed press for 5 seconds to print the printer's information
+- **Fixed IP:** Can be configured to any fixed Ethernet or WiFi IP address.  Enter the printer's Network address into the browser's URL and uncheck *DHCP* to give the printer a static IP address.
 
 **Configuration Instructions:** See the link mentioned above, or use the **Bixolon Net Configuration Tool** (runs on Windows PC).
 
