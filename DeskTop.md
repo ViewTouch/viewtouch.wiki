@@ -7,7 +7,7 @@ The Raspberry Pi image for ViewTouch includes a **highly customized and useful**
 ### 1. 🎯 **ViewTouch Icon Launcher**
    - Main launcher for the ViewTouch Point of Sale system
 
-### 2. ℹ️ **Information Window**
+### 2. ℹ️ **System Monitor**
    - All about the computer (A Conky Script)
    - System monitoring and information display
 
@@ -31,52 +31,43 @@ The Raspberry Pi image for ViewTouch includes a **highly customized and useful**
 ### 8. ⚡ **Update Raspberry Pi Firmware**
    - Keep firmware current
 
-### 9. 🕐 **Timezone Data Configurator**
-   - Set system timezone
-
-### 10. 🖨️ **Printer Settings Configurator**
+### 9. 🖨️ **Print Settings**
     - Configure printing systems
 
-### 11. 🔧 **Hardware Information Display**
-    - View system hardware details
-
-### 12. 📡 **Network Connection Notification**
+### 10. 📡 **Network Connection Notification**
     - Network status monitoring
 
-### 13. 🌍 **Network Connection Manager**
+### 11. 🌍 **Network Connection Manager**
     - Configure network connections
 
-### 14. 🖧 **DNS Server Configurator**
+### 12. 🖧 **DNS Server Configurator**
     - Domain Name System settings
 
-### 15. 🎨 **ViewTouch System Graphics Updater (vt_data)**
+### 13. 🎨 **ViewTouch System Graphics Updater (vt_data)**
     - Update ViewTouch interface graphics
 
-### 16. 📦 **ViewTouch Source Code Updater**
+### 14. 📦 **ViewTouch Source Code Updater**
     - Compiler-Linker-Installer for source updates
 
-### 17. 💻 **Terminal Console (Bash)**
-    - Command line access
+### 15. 💻 **ViewTouch Command Line Interpreter**
+    - Terminal Emulator and executes Bash shell scripts
 
-### 18. 📥 **Synaptic Package Installer / Updater**
-    - Software package management
+### 16. 📥 **Update Software Packages**
+    - Synaptic package management for latest versions
 
-### 19. ⚙️ **Raspberry Pi Configurator**
-    - System configuration tool
+### 17. ⚙️ **System Options, WiFi, Locality, 🕐Time Zone**
+    - Raspberry Pi Software Configuration Tool
 
-### 20. 📦 **Raspberry Pi Package Updater**
+### 18. 📦 **Raspberry Pi Package Updater**
     - Update system packages
 
-### 21. 📄 **Evince PDF Viewer**
+### 19. 📄 **Evince PDF Viewer**
     - View all ViewTouch documentation
 
-### 22. 🌐 **Netsurf Browser**
-    - Lightweight web browser
-
-### 23. 📋 **Linux Kernel Messages**
+### 20. 📋 **Linux Kernel Messages**
     - System log viewer
 
-### 24. 💾 **Micro SD Card Copier**
+### 21. 💾 **Micro SD Card Copier**
     - Backup and copy SD cards
 
 ---
