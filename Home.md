@@ -41,13 +41,13 @@ The blue sphere 🔵 on the ViewTouch desktop is a bash script `pull.sh` to down
 
 ## 🌐 Networked Displays and the immense advantage of ViewTouch's client application - server design.
 
-ViewTouch makes extensive use of 'ssh' and the X Window System's **network transparency**.  This allows a single instance of the ViewTouch client application to serve more than 250 'remote' encrypted graphical displays for your hospitality workgroup.  This is significant because it avoid the pitfalls and inefficiencies of network congestion which would otherwise result from the redundancy of multiple instances of ViewTouch and of your data.
+ViewTouch is unique in a way which is critical for network efficiency; it implements 'ssh' and the X Window System **network transparency**.  A single instance of the ViewTouch client application can serve more than 250 'remote' encrypted graphical displays and network printers for your hospitality workgroup.
 
 ## 🔐 Credentials
 
 The default logon ID for Editor is: **`123456789`**
 
-*⚠️ The Editor logon ID can be easily changed.*
+*⚠️ The Editor Password (logon ID) is easily changed. On Page One, select 'Edit Mode Documents'.*
 
 ## 📞 Support and Training
 
