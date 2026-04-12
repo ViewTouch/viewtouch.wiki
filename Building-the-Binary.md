@@ -29,7 +29,6 @@ G++ or Clang
 
 # X11 development
 xorg-dev
-xfonts-base
 libmotif-dev
 libfreetype6-dev
 
@@ -137,7 +136,6 @@ wget -P /usr/viewtouch/bin https://www.viewtouch.com/vt_data
 wget -P /usr/viewtouch/dat https://www.viewtouch.com/tables.dat
 wget -P /usr/viewtouch/dat https://www.viewtouch.com/menu.dat
 wget -P /usr/viewtouch/dat https://www.viewtouch.com/zone_db.dat
-wget -P /usr/viewtouch/dat https://www.viewtouch.com/vt_data
 ```
 
 ### ▶️ Run ViewTouch Point of Sale
