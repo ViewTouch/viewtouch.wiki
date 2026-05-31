@@ -1,22 +1,22 @@
 # 🎨 Building Custom Pages and Buttons
 
 ## 🏠 Getting Started
-When you have the binary running, the first page you see is **'Page One'**, a logon page. Page One is one of many non-editable **'System Pages'** common to all users.
+When you have the binary running, the first page you see is **'Page One'**, a logon page. Page One is one of many non-editable **'System Pages'** common to all users. Most System Pages cannot be edited at all, but parts of many System Pages CAN be edited by user 'Editor'.
 
-The uniqueness of point of sale software is that it cannot be shipped to you with a complete interface - you must complete it to use it !  The essential task you must perform, therefore, is to complete the interface by building a **unique, customized restaurant/hospitality pages and buttons**.
+The uniqueness of point of sale software is that is shipped to or downloaded by you with an incomplete interface ! You must logon as an Editor to complete the Menu portion of the interface to use it !  An essential task you must perform, therefore, is to complete the interface by building a **unique, customized restaurant/hospitality pages and buttons** - the Menu.
 
 ### 🔐 Logging In
-- Log on with the numerical ID of the user **Developer/Editor**
-- Default IDs: `42` or `123456789`
-- IDs can be changed to any numerical value by selecting **Edit Mode Documents** on Page One where the Editor's Password can be seen and changed.
+- Log on with the numerical ID of the user **Editor**
+- The default Editor IDs are `42` or `123456789`. The Editor ID can be changed to any numerical value by selecting **Edit Mode Documents** on Page One where the Editor's Password can be seen and changed.
 
 ### 📋 Navigation After Login
 Upon login, select "Start" to navigate to the **'Table Page'**.
-- At bottom center of every Table Page is **'Manager's Gateway'** - The ViewTouch backend
+- At bottom center of every Table Page is **'Manager's Gateway'** button which accesses the ViewTouch backend System Pages.
 - Select any Table to enter your unique interface of **Custom menu pages**
 - You may Edit the area of the Table Page so that the layout of the Table Buttons faithfully represents the layout of the tables in your hospitality site.
+- Several Table Pages can be created, and there are two types: One shows tables only, while the other shows order entry detail for the currently selected table and a list of all currently open checks.
 
-## ✏️ Logon as Editor to enable Edit Mode
+## ✏️ Login as Editor to enable Edit Mode
 - Press **'F1'** to Enter Edit Mode
 - Press **'F1'** again to exit Edit Mode and Save your work !
 - Press **'F11'** to erase mistakes and revert to your last save point.
@@ -27,45 +27,43 @@ Upon login, select "Start" to navigate to the **'Table Page'**.
 
 ## 📄 Required Pages
 
-Every menu **must** have one or more of these four page types, and typically, many Menu Pages and Modifier Pages.:
+Every Menu **must** have one or more of each of these four page types and typically, many Menu Pages and Modifier Pages:
 
 1. **🏷️ Table Page** - Entry point to the menu when using tables or tabs (More than one is OK)
 2. **📑 Index Page** - Navigation hub and entry point to the menu when NOT using tables or tabs
 3. **🍽️ Menu Page** - Main menu items (typically multiple pages)
-4. **🔧 Modifier/Scripted Page** - Modifiers and scripted options (typically multiple pages)
-
-> **Note:** Scripted Pages, also known as Modifier Pages.
+4. **🔧 Modifier/Scripted Page** - Modifiers and scripted options (typically multiple pages). Scripted Pages also known as Modifier Pages. 
 
 ---
 
 ## 🔘 Required Buttons
 
-Every Page Type must have buttons which match the type of Page the buttons are found on. The following are the necessary and common Button Types:
+Every Page must have buttons matching the type of Page the buttons are found on. The following are the necessary and common **Button Types**:
 
 ### 🪑 Tables 
-Table identifiers: 1, 2, 3, A, B, C, P1 (Patio)
-
+- Tabled are identified by names or numbers: 1, 2, 3, A, B, C, Private 1, Patio 1
 
 ### 📑 Index Tabs
-- Placed only on **Index Pages**
-- Represent the Food and Beverage categories, also called Families
+- Placed only on **Index Pages** Multiple Index Pages allow 'time of day' availability of various Menu Pages
+- Are named to represent Food and Beverage categories, also called Families
 
 ### 🍔 Menu Items
-- Placed on **Menu Item Pages** and **Scripted Pages** optionally, but infrequently, on Index Pages
-- Represent the core Menu offerings and their prices.
+- Placed on **Menu Item Pages** and optionally, but infrequently on **Modifier/Scripted Pages**, or even on Index Pages
+- Names of the restaurant's core Menu offerings and their prices.
 
 ### 🔧 Modifiers
 - Placed on **Modifier/Scripted Pages** and optionally on **Menu Item Pages**
-- Represent details accompanying Menu Items which are necessary for proper Menu Item fulfillment. Prices are optional.
+- Attached to Menu Items when necessary for details needed by Menu Item fulfillment staff. Prices are optional.
 
 ### ⚡ Qualifiers
-- Modifier Enhancement. Qualifiers fortify Modifiers by refining them:
-No, Sub, On Side, Lite, Only, Extra, Double, Dry, Plain, Toast, UnToast, Crisp, Soft, Hard, Grill, Easy, Senior Split
-< Left, Right >, Whole, Cut/2, Cut/3, Cut/4
+- Attached to Modifiers to simulate how people talk . Qualifiers fortify Modifiers by refining them:
+No, Sub (substitute), On Side, Lite, Only, Extra, Double, Dry, Plain, Toast, UnToast, Crisp, Soft, Hard, Grill, Easy, Add, Senior Split, < Left, Right >, Whole, Cut/2, Cut/3, Cut/4
 
-- The value of the 'Double' Qualifier is adjustable. Arithmetic operations are used to define the meaning of the Double Qualifier. 
+- The value of the **Double** Qualifier is adjustable. Arithmetic operations are used to define the meaning of the Double Qualifier.  A Double Scotch Neat can have a price which is defined as multiplied by two, then decreased by one.
 
-*** 📊  Pro Tip: Frequently save your work with two presses of F1 to avoid losing progress!
+- The **On Side** qualifier is a very special Qualifier. If used as a prefix, can be attached to Menu Items, Modifiers and even to other qualifiers/
+
+*** 📊  Pro Tip: When Editing, frequently save your work with two presses of F1 to avoid losing progress! The second press returns you to Edit Mode. 
 
 ---
 
@@ -105,8 +103,8 @@ Buttons containing only text to guide or assist users
 
 Qualifiers can be placed on both **Menu Item Pages** and **Scripted Pages**.
 
-### 📋 All 21 Qualifiers:
-- `No`, `On Side`, `Lite`, `Only`, `Extra`, `Double`
+### 📋 All 24 Qualifiers:
+- `No`, `On Side`, `Lite`, `Only`, `Extra`, `Double`, 'Add', 'Easy', 'Senior Split'
 - `Dry`, `Plain`, `Toast`, `Untoast`, `Crisp`
 - `Soft`, `Hard`, `Grill`, `< Left`, `Right >`
 - `Whole`, `Cut/2`, `Cut/3`, `Cut/4`
