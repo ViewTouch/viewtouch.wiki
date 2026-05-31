@@ -3,91 +3,93 @@
 ## 🏠 Getting Started
 When you have the binary running, the first page you see is **'Page One'**, a logon page. Page One is one of many non-editable **'System Pages'** common to all users.
 
-The essential task unique to each hospitality location is building **unique, customized restaurant/hospitality pages**.
+The uniqueness of point of sale software is that it cannot be shipped to you with a complete interface - you must complete it to use it !  The essential task you must perform, therefore, is to complete the interface by building a **unique, customized restaurant/hospitality pages and buttons**.
 
 ### 🔐 Logging In
 - Log on with the numerical ID of the user **Developer/Editor**
 - Default IDs: `42` or `123456789`
-- IDs can be changed to any numerical value
+- IDs can be changed to any numerical value by selecting **Edit Mode Documents** on Page One where the Editor's Password can be seen and changed.
 
 ### 📋 Navigation After Login
-Upon login, you reach the **'Table Page'** which branches to either:
-- **'Gateway'** - The back end of ViewTouch
-- **Custom menu pages** - Your unique interface
+Upon login, select "Start" to navigate to the **'Table Page'**.
+- At bottom center of every Table Page is **'Manager's Gateway'** - The ViewTouch backend
+- Select any Table to enter your unique interface of **Custom menu pages**
+- You may Edit the area of the Table Page so that the layout of the Table Buttons faithfully represents the layout of the tables in your hospitality site.
 
-## ✏️ Edit Mode
-- **Enter Edit Mode**: Press **`F1`** as Developer/Editor user
-- **Exit & Save**: Press **`F1`** again
-- **Exit & Revert**: Press **`F11`** to erase mistakes and revert to last save point
+## ✏️ Logon as Editor to enable Edit Mode
+- Press **'F1'** to Enter Edit Mode
+- Press **'F1'** again to exit Edit Mode and Save your work !
+- Press **'F11'** to erase mistakes and revert to your last save point.
 
-> **💡 Pro Tip:** Frequently save your work with two presses of F1 to avoid losing progress!
+> **💡 Pro Tip:** Frequently save your work with two presses of F1 to avoid losing progress!  Save often so you don't lose anything more than your most recent editing efforts.  Two quick, successive presses of **'F1'** is all you need to do to undo some of your work, throw it away, and continue.
 
 ---
 
 ## 📄 Required Pages
 
-Every menu **must** have these four page types:
+Every menu **must** have one or more of these four page types, and typically, many Menu Pages and Modifier Pages.:
 
-1. **🏷️ Table Page** - Entry point to your menu system
-2. **📑 Index Page** - Navigation hub
+1. **🏷️ Table Page** - Entry point to the menu when using tables or tabs (More than one is OK)
+2. **📑 Index Page** - Navigation hub and entry point to the menu when NOT using tables or tabs
 3. **🍽️ Menu Page** - Main menu items (typically multiple pages)
 4. **🔧 Modifier/Scripted Page** - Modifiers and scripted options (typically multiple pages)
 
-> **Note:** Scripted Pages can properly be thought of as Modifier Pages.
+> **Note:** Scripted Pages, also known as Modifier Pages.
 
 ---
 
-## 🔘 Button Types
+## 🔘 Required Buttons
 
-Every page must have buttons. Here are the main types:
+Every Page Type must have buttons which match the type of Page the buttons are found on. The following are the necessary and common Button Types:
 
-### 🍔 Menu Item Buttons
-- Placed on **Menu Item Pages** and **Scripted Pages**
-- Represent the core offerings
+### 🪑 Tables 
+Table identifiers: 1, 2, 3, A, B, C, P1 (Patio)
 
-### ⚡ Qualifier Buttons
-- Detailed explanation below
-- Enhance menu items and modifiers
+
+### 📑 Index Tabs
+- Placed only on **Index Pages**
+- Represent the Food and Beverage categories, also called Families
+
+### 🍔 Menu Items
+- Placed on **Menu Item Pages** and **Scripted Pages** optionally, but infrequently, on Index Pages
+- Represent the core Menu offerings and their prices.
+
+### 🔧 Modifiers
+- Placed on **Modifier/Scripted Pages** and optionally on **Menu Item Pages**
+- Represent details accompanying Menu Items which are necessary for proper Menu Item fulfillment. Prices are optional.
+
+### ⚡ Qualifiers
+- Modifier Enhancement. Qualifiers fortify Modifiers by refining them:
+No, Sub, On Side, Lite, Only, Extra, Double, Dry, Plain, Toast, UnToast, Crisp, Soft, Hard, Grill, Easy, Senior Split
+< Left, Right >, Whole, Cut/2, Cut/3, Cut/4
+
+- The value of the 'Double' Qualifier is adjustable. Arithmetic operations are used to define the meaning of the Double Qualifier. 
+
+*** 📊  Pro Tip: Frequently save your work with two presses of F1 to avoid losing progress!
 
 ---
 
-## 📊 Menu Types (6 Categories)
+## 🎯 More less common, but also very useful Button Types
 
-### 1. 🍽️ Menu Item Type
-Standard items like: Hamburger, Macaroni & Cheese, Spaghetti, Pepsi, Cheesecake
-
-### 2. 🔄 Substitute Item Type
-Items that can be served as **Normal** or **Modifier**:
+### 🔄 Menu Item + Substitute
+Items that can serve as **Normal** or as **Modifier** substitutions, depending on context:
 - English Muffin, Polish Sausage
-- Premium/Top Shelf liquor (enables surcharges for cocktails)
+- Premium/Top Shelf alcohol brands (enables surcharges for substitution of premium brand alcohol in cocktails)
 
-### 3. 🧄 Modifier Item Type
-Enhancements like: Italian Dressing, Mustard, Cheddar, Well Done
+### 🚫 Non-Tracking Modifier
+Enhancement of Menu Items with no relevance to Inventory: Salt, Pepper, Water, Napkin
 
-### 4. 🚫 Non-Tracking Modifier
-Basic items like: Salt, Pepper, Water, Napkin
-
-### 5. ⚖️ By the Pound Item Type
+### ⚖️ Priced By Weight
 Weight-priced items: Deli Meat, Deli Salad
 
-### 6. 🎫 Admission Item Type
+### 🎫 Event Admission
 Fixed-price limited items: Theater seats, Pool table time
 
----
+### 💡 Image
+Yes, buttons that are images !
 
-## 🎯 Button Types (3 Categories)
-
-### 1. 🍕 Menu Item
-Standard offerings: Hamburger, Macaroni & Cheese, Spaghetti, Pepsi, Cheesecake
-
-### 2. 🎛️ Qualifier
-Modifiers that refine items:
-- No, Sub, On Side, Lite, Only, Extra, Double, Dry, Plain
-- Toast, UnToast, Crisp, Soft, Hard, Grill
-- < Left, Right >, Whole, Cut/2, Cut/3, Cut
-
-### 3. 🪑 Table
-Table identifiers: 1, 2, 3, A, B, C, P1 (Patio)
+### 🎨 Simple
+Buttons containing only text to guide or assist users
 
 ---
 
@@ -135,8 +137,8 @@ Qualifiers can be placed on both **Menu Item Pages** and **Scripted Pages**.
 
 ### 🎮 Built-in Control
 ViewTouch has **procedural (flow) control** built into both pages and buttons:
-- **Page flow control** is hardcoded (with one exception)
-- **Button flow control** can enhance or bypass hardcoded page control
+- **Page flow control** is hard coded (with one exception)
+- **Button flow control** can enhance or bypass hard coded page control
 
 ### ⚠️ Critical Design Rule
 **Menu Items belong on Menu Pages** and **Modifier Buttons belong on Scripted Pages**.
