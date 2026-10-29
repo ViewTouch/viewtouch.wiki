@@ -1,3 +1,5 @@
+> 📜 **This page is about the original ViewTouch** (X Window System, `vtpos`). For **ViewTouch Modern**, see **[Home](Home)**.
+
 # 🔮 ViewTouch Roadmap & Recent Developments
 
 ## 🚀 What Lies Ahead (2019)

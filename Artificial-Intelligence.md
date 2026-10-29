@@ -1,3 +1,5 @@
+> 📜 **This page is about the original ViewTouch** (X Window System, `vtpos`). For **ViewTouch Modern**, see **[Home](Home)**.
+
 # 🤖 The AI Era at ViewTouch (2025)
 
 ## Why Document Our AI Practice

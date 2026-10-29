@@ -1,3 +1,5 @@
+> 📜 **This page is about the original ViewTouch** (X Window System, `vtpos`). For **ViewTouch Modern**, see **[Home](Home)**.
+
 # 📺 Interactive Kitchen & Bar Video (K/BV)
 
 ## 🏆 Innovation History

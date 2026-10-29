@@ -1,3 +1,5 @@
+> 📜 **This page is about the original ViewTouch** (X Window System, `vtpos`). For **ViewTouch Modern**, see **[Home](Home)**.
+
 # 🏗️ Building ViewTouch
 
 The Network graph is at [https://github.com/ViewTouch/viewtouch/network](https://github.com/ViewTouch/viewtouch/network)

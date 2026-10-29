@@ -1,3 +1,5 @@
+> 📜 **This page is about the original ViewTouch** (X Window System, `vtpos`). For **ViewTouch Modern**, see **[Home](Home)**.
+
 # 📚 ViewTouch Integrated Documentation
 
 ViewTouch documentation is **contained within and integrated into** the application itself, ensuring it can always be presented in a context-sensitive manner.

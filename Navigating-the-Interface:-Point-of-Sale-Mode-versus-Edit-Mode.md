@@ -1,3 +1,5 @@
+> 📜 **This page is about the original ViewTouch** (X Window System, `vtpos`). For **ViewTouch Modern**, see **[Home](Home)**.
+
 # 🧭 ViewTouch Navigation Modes
 
 ## 🔄 Two Distinct Navigation Systems

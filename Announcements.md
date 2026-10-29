@@ -1,5 +1,19 @@
 # 🚀 What's New in ViewTouch
 
+## October 2026 🌟 ViewTouch Modern 0.10
+
+**ViewTouch Modern 0.10** is out. Store computers and tablets update to it on their own; the packages for installing by hand are on the **[releases page](https://github.com/ViewTouch/viewtouch/releases/latest)**, and the **[user manual (PDF)](https://github.com/ViewTouch/viewtouch/releases/download/modern-manual-0.10/ViewTouch-User-Manual.pdf)** is updated.
+
+- 🍔 **Restaurant, food truck or retail:** the setup guide asks how you serve; Store Settings changes it any time, for the store or one screen.
+- 🚚 **Food trucks:** no login, straight to ordering and paying. Orders are called by number and name (*#27 Maria*), with the number of the guest's pager; **Orders** calls them (*buzz pager 12*), and the customer display shows **Now serving**. A manager's PIN opens the Manager screens. One computer is enough.
+- 🛍️ **Retail:** logins kept, the menu first, a barcode scan rings an item in from any screen, nothing goes to a kitchen.
+- 🔤 **Words that fit on every screen:** every page and form was checked at five screen sizes, down to a 7" touch screen and phones, in Classic and Modern and four languages, and what didn't fit is fixed.
+- 👆 **Every screen by touch:** names, pagers and PINs come with the on-screen keyboard or number pad.
+
+See **[Food Trucks and Retail](Food-Trucks-and-Retail)** to get started.
+
+---
+
 ## October 2025 🌟
 
 The **ViewTouch All-in-One** has been upgraded with the **Raspberry Pi Compute Module 5**! 

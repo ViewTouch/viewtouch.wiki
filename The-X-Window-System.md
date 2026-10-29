@@ -1,3 +1,5 @@
+> 📜 **This page is about the original ViewTouch** (X Window System, `vtpos`). For **ViewTouch Modern**, see **[Home](Home)**.
+
 # 🖥️ X Window System (X) & ViewTouch
 
 ## 🎯 X in ViewTouch Context

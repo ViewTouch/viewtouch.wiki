@@ -1,54 +1,43 @@
 # 🎉 ViewTouch Wiki — Welcome
 
 *Topics at right >>>*
+
 ## 🌟 What is ViewTouch?
 
-**In 1986**, ViewTouch® was the world's first restaurant point of sale (PoS) solution on the Atari ST. Today, ViewTouch is based on [Debian](https://www.debian.org/) Linux and [The X Window System](https://x.org/wiki/). ViewTouch runs on the popular [Raspberry Pi computers](https://www.raspberrypi.org/). The official ViewTouch computer is the [ViewTouch/Chipsee all-in-one Raspberry Pi touchscreen computer](https://chipsee.com/product/ppc-cm5-156/).
+**In 1986**, ViewTouch® was the world's first graphical touchscreen restaurant point of sale, on the Atari ST. **ViewTouch Modern** is ViewTouch rebuilt from the ground up for today. It keeps ViewTouch's best idea, that **every screen is a page of buttons you design yourself**, and adds what a restaurant, a food truck or a shop needs now.
 
-### 🎨 Concept
-ViewTouch is a **Point of Sale Window Manager** for Linux with an integrated Graphical Toolkit that allows anyone to build a touchscreen interface — a complete hospitality point of sale and workgroup solution with their own unique menu and table layout.
+It runs **entirely on site**, on Linux computers, touch screens, Raspberry Pi, and Android tablets and phones. There are no monthly fees, and your data stays in your store.
 
-- 📺 **Standard graphical resolution:** Full High Definition (1920×1080)
-- 🎯 **Unique interfaces:** Each user interface is unique and must be completed by the end user
-- 🛠️ **Toolkit approach:** This is achieved using the integrated Graphical Toolkit
+The current version is **0.10**. Download it from the **[releases page](https://github.com/ViewTouch/viewtouch/releases/latest)**. The full **[user manual (PDF)](https://github.com/ViewTouch/viewtouch/releases/download/modern-manual-0.10/ViewTouch-User-Manual.pdf)** covers every screen.
 
-### 🚀 Toolkit Access for Building and Editing Hospitality Menus
-1. Log in as user: **`Editor`**
-2. Toggle Edit Mode with the **`F1`** key
+## 🍔 Restaurant, food truck or retail
 
-## 🖥️ Prebuilt Raspberry Pi bootable Image
+Choose how your store serves, in the setup guide or in **Store Settings → How you serve**:
 
-The downloadable file is at: **[Download ViewTouch Image](https://www.viewtouch.com/nc.html)**.  Write it to a 32GB, or larger, microsd.
+- 🍽️ **Restaurant:** staff log in, and the floor plan comes first.
+- 🚚 **Food truck:** nobody logs in. The screen opens on the menu, ready to ring up and take payment. Orders are called by number and name (*#27 Maria*), with the number of the pager you hand the guest.
+- 🛍️ **Retail:** staff log in and start on the menu. A barcode scan rings an item in from any screen.
 
-### 📦 The bootable ViewTouch image for the Raspberry Pi Includes:
-- 🖼️ The ViewTouch Window Manager and Point of Sale desktop ([screenshot](http://www.viewtouch.com/Desktop.png))
-- 📜 Script-based icons and Program Launchers
-- ⚙️ Utility Applications
-- 🔗 Links to various userland packages. These are explained in the [Desktop section](desktop) of the wiki.
+See **[Food Trucks and Retail](Food-Trucks-and-Retail)**.
 
-**Everything you need at your fingertips!** ✨
+## 🧭 Where to start
 
-### 🛠️ Setup Instructions for the bootable image
-- **Decompression** of the downloaded image requires: `dtrx` or 'zstd'
-- **Write the decompressed image to a 32GB microsd**:
-  - The Linux `lsblk` command determines that the external device /dev/sda (or sdx) is available, then the command 'ddrescue -f path/to/rpi.img /dev/sda' writes the image to the external device's microsd.  The microsd becomes the raspberry pi's bootable file system.
+| If you want to… | Read |
+|---|---|
+| Set up a new store or a new screen | [Getting Started](Getting-Started) |
+| Run a food truck or a shop | [Food Trucks and Retail](Food-Trucks-and-Retail) |
+| Choose computers, touch screens, printers and tablets | [Screens and Hardware](Screens-and-Hardware) |
+| Know how updates and new versions reach your store | [Updates and Releases](Updates-and-Releases) |
+| Fix something, or find help | [Help and Troubleshooting](Help-and-Troubleshooting) |
 
-  - [Raspberry Pi Imager](https://www.raspberrypi.com/software/) (available for all platforms)
+## 🎨 Your screens, your way
 
-## 🔄 Update to Latest Source at GitHub
+Every page is made of buttons you can move, resize and restyle. A manager presses **F1** (or **Ctrl+E**) to edit pages, with undo. Pick the **Classic** or **Modern** look for the whole store in **Store Settings → Screens → Style**.
 
-The blue sphere 🔵 on the ViewTouch desktop is a bash script `pull.sh` to download, compile, link, and install up-to-date executable files.
+## 📜 The original ViewTouch
 
-## 🌐 Networked Displays and the immense advantage of ViewTouch's client application - server design.
-
-ViewTouch is unique in a way which is critical for network efficiency; it implements 'ssh' and the X Window System **network transparency**.  A single instance of the ViewTouch client application can serve more than 250 'remote' encrypted graphical displays and network printers for your hospitality workgroup.
-
-## 🔐 Credentials
-
-The default logon ID for Editor is: **`123456789`**
-
-*⚠️ The Editor Password (logon ID) is easily changed. On Page One, select 'Edit Mode Documents'.*
+The original ViewTouch (X Window System, `vtpos`, the bootable Raspberry Pi image) is described in the pages under **The original ViewTouch** in the sidebar, starting with **[Original ViewTouch](Original-ViewTouch)**. Its code is on the [`legacy`](https://github.com/ViewTouch/viewtouch/tree/legacy) branch.
 
 ## 📞 Support and Training
 
-Restaurateurs wishing training and 24/7 support should contact Gene at: **[ViewTouch Contact](http://www.viewtouch.com/contact.html)**
+Restaurateurs wishing training and 24/7 support should contact Gene at: **[ViewTouch Contact](http://www.viewtouch.com/contact.html)**. You can also chat with us on [Discord](https://discord.com/invite/ySmH2U2Mzb).

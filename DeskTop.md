@@ -1,3 +1,5 @@
+> 📜 **This page is about the original ViewTouch** (X Window System, `vtpos`). For **ViewTouch Modern**, see **[Home](Home)**.
+
 # 🖥️ ViewTouch Raspberry Pi Desktop
 
 The Raspberry Pi image for ViewTouch includes a **highly customized and useful** [Desktop](http://www.viewtouch.com/Desktop.png). It contains large, colorful icon touchscreen **'Buttons'** with the following functions:

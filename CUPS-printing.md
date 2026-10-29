@@ -1,3 +1,5 @@
+> 📜 **This page is about the original ViewTouch** (X Window System, `vtpos`). For **ViewTouch Modern**, see **[Home](Home)**.
+
 # 🖨️ CUPS Printing in ViewTouch
 
 ## 📋 Overview and determining the Network Addresses of Network Printers
